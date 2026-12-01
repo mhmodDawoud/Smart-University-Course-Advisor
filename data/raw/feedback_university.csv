@@ -1,0 +1,2598 @@
+feedback_id,student_id,semester,facilities_rating,advising_rating,registration_system_rating,overall_satisfaction,comment,sentiment
+UF00001,ST0001,Fall-2025,1,2,2,1,Not enough study spaces.,negative
+UF00002,ST0002,Spring-2026,2,5,5,4,,positive
+UF00003,ST0003,Fall-2025,2,2,3,3,Registration was okay.,neutral
+UF00004,ST0003,Fall-2026,4,4,3,3,Campus facilities are good.,neutral
+UF00005,ST0003,Spring-2026,3,4,4,4,Facilities are acceptable.,positive
+UF00006,ST0004,Spring-2026,2,3,2,2,Advising was fine.,negative
+UF00007,ST0006,Fall-2025,5,3,3,4,The labs and study areas are well equipped.,positive
+UF00008,ST0006,Spring-2025,3,3,3,3,Facilities are acceptable.,neutral
+UF00009,ST0007,Fall-2023,3,4,3,4,Academic advising was helpful.,positive
+UF00010,ST0007,Fall-2024,2,4,4,3,The registration system worked well.,neutral
+UF00011,ST0007,Fall-2025,5,2,3,3,,neutral
+UF00012,ST0007,Fall-2026,4,4,4,4,Campus facilities are good.,positive
+UF00013,ST0008,Fall-2023,4,4,4,4,,positive
+UF00014,ST0008,Fall-2024,4,3,4,4,Campus facilities are good.,positive
+UF00015,ST0008,Fall-2026,1,1,3,2,,negative
+UF00016,ST0008,Spring-2026,3,3,4,3,,neutral
+UF00017,ST0009,Fall-2026,4,4,4,4,,positive
+UF00018,ST0009,Spring-2026,3,3,1,2,,negative
+UF00019,ST0010,Fall-2026,3,3,3,2,Registration was okay.,negative
+UF00020,ST0011,Fall-2023,4,5,4,4,Academic advising was helpful.,positive
+UF00021,ST0011,Fall-2024,4,3,5,3,,neutral
+UF00022,ST0011,Fall-2025,5,5,3,5,,positive
+UF00023,ST0011,Spring-2025,4,3,4,4,Advising was fine.,positive
+UF00024,ST0011,Spring-2026,3,3,3,3,Registration was okay.,neutral
+UF00025,ST0012,Fall-2024,4,3,4,4,Course registration was smooth and easy.,positive
+UF00026,ST0012,Fall-2025,5,4,5,4,Campus facilities are good.,positive
+UF00027,ST0012,Spring-2025,4,4,4,4,Academic advising was helpful.,positive
+UF00028,ST0013,Fall-2024,5,4,4,4,,positive
+UF00029,ST0013,Fall-2025,3,2,2,3,Facilities are acceptable.,neutral
+UF00030,ST0013,Fall-2026,4,4,4,5,Course registration was smooth and easy.,positive
+UF00031,ST0013,Spring-2025,2,4,2,3,Registration was confusing and I faced schedule conflicts.,neutral
+UF00032,ST0013,Spring-2026,3,3,4,3,,neutral
+UF00033,ST0014,Fall-2025,2,1,2,2,,negative
+UF00034,ST0014,Fall-2026,3,3,2,3,Facilities are acceptable.,neutral
+UF00035,ST0015,Fall-2026,3,3,4,3,The registration system worked well.,neutral
+UF00036,ST0016,Fall-2023,3,4,2,3,Registration was confusing and I faced schedule conflicts.,neutral
+UF00037,ST0016,Fall-2025,5,5,5,5,Advisors answered my questions clearly.,positive
+UF00038,ST0016,Fall-2026,4,4,4,4,The registration system worked well.,positive
+UF00039,ST0016,Spring-2024,4,4,4,4,,positive
+UF00040,ST0016,Spring-2025,4,3,4,4,The labs and study areas are well equipped.,positive
+UF00041,ST0018,Fall-2025,3,3,3,3,,neutral
+UF00042,ST0018,Fall-2026,4,4,5,5,Advisors answered my questions clearly.,positive
+UF00043,ST0020,Spring-2026,3,4,3,3,Facilities are acceptable.,neutral
+UF00044,ST0021,Fall-2025,4,3,5,4,Course registration was smooth and easy.,positive
+UF00045,ST0022,Spring-2025,3,4,1,2,Academic advising was helpful.,negative
+UF00046,ST0027,Fall-2026,4,5,4,4,Campus facilities are good.,positive
+UF00047,ST0027,Spring-2026,4,4,4,4,Academic advising was helpful.,positive
+UF00048,ST0028,Fall-2025,2,4,1,3,I needed a better way to plan my courses.,neutral
+UF00049,ST0028,Fall-2026,2,3,2,2,,negative
+UF00050,ST0029,Spring-2026,3,4,4,4,,positive
+UF00051,ST0030,Fall-2026,3,2,3,3,Hard to get an appointment with an advisor.,neutral
+UF00052,ST0031,Fall-2024,3,3,4,3,,neutral
+UF00053,ST0031,Fall-2026,3,3,3,3,Registration was okay.,neutral
+UF00054,ST0032,Fall-2026,3,3,2,3,Facilities are acceptable.,neutral
+UF00055,ST0033,Spring-2026,3,4,3,3,,neutral
+UF00056,ST0034,Fall-2024,4,3,2,3,,neutral
+UF00057,ST0034,Spring-2025,5,4,5,4,,positive
+UF00058,ST0035,Fall-2023,3,2,2,2,I needed a better way to plan my courses.,negative
+UF00059,ST0035,Fall-2025,3,3,3,3,Facilities are acceptable.,neutral
+UF00060,ST0035,Spring-2024,4,4,5,5,The registration system worked well.,positive
+UF00061,ST0035,Spring-2026,4,3,2,3,Campus facilities are good.,neutral
+UF00062,ST0036,Fall-2024,3,5,3,4,Registration was okay.,positive
+UF00063,ST0036,Fall-2026,3,3,5,4,,positive
+UF00064,ST0036,Spring-2025,2,3,4,3,The registration system worked well.,neutral
+UF00065,ST0036,Spring-2026,4,5,4,4,,positive
+UF00066,ST0037,Fall-2024,3,3,3,3,Registration was okay.,neutral
+UF00067,ST0037,Spring-2025,3,3,4,3,Course registration was smooth and easy.,neutral
+UF00068,ST0037,Spring-2026,2,1,2,1,Not enough study spaces.,negative
+UF00069,ST0038,Fall-2024,4,5,3,4,Campus facilities are good.,positive
+UF00070,ST0038,Fall-2025,3,4,2,3,Facilities are acceptable.,neutral
+UF00071,ST0038,Spring-2025,4,4,4,4,The registration system worked well.,positive
+UF00072,ST0040,Spring-2026,5,3,4,4,,positive
+UF00073,ST0041,Fall-2024,2,3,2,3,Facilities are crowded and need maintenance.,neutral
+UF00074,ST0041,Fall-2025,2,3,2,2,Advising was fine.,negative
+UF00075,ST0041,Fall-2026,3,4,2,3,Facilities are acceptable.,neutral
+UF00076,ST0041,Spring-2026,3,4,4,4,,positive
+UF00077,ST0042,Spring-2026,5,4,3,4,The labs and study areas are well equipped.,positive
+UF00078,ST0045,Fall-2025,3,4,3,3,Registration was okay.,neutral
+UF00079,ST0046,Fall-2024,3,3,4,3,Facilities are acceptable.,neutral
+UF00080,ST0046,Fall-2025,3,3,3,3,Advising was fine.,neutral
+UF00081,ST0046,Fall-2026,4,3,4,4,The labs and study areas are well equipped.,positive
+UF00082,ST0047,Spring-2026,3,4,3,3,Academic advising was helpful.,neutral
+UF00083,ST0048,Fall-2025,5,4,5,4,,positive
+UF00084,ST0048,Fall-2026,5,4,4,5,,positive
+UF00085,ST0048,Spring-2025,3,4,3,3,Facilities are acceptable.,neutral
+UF00086,ST0049,Fall-2025,3,3,3,3,,neutral
+UF00087,ST0049,Spring-2025,5,3,3,3,Campus facilities are good.,neutral
+UF00088,ST0049,Spring-2026,3,2,2,2,Advising was not helpful.,negative
+UF00089,ST0050,Fall-2024,4,4,3,4,,positive
+UF00090,ST0050,Fall-2026,3,4,3,4,Advisors answered my questions clearly.,positive
+UF00091,ST0050,Spring-2025,3,2,3,2,Hard to get an appointment with an advisor.,negative
+UF00092,ST0051,Spring-2025,4,4,5,4,The labs and study areas are well equipped.,positive
+UF00093,ST0051,Spring-2026,5,4,5,4,The labs and study areas are well equipped.,positive
+UF00094,ST0053,Fall-2023,5,4,3,4,Academic advising was helpful.,positive
+UF00095,ST0053,Fall-2024,2,2,3,2,Advising was not helpful.,negative
+UF00096,ST0053,Spring-2024,3,3,2,3,I needed a better way to plan my courses.,neutral
+UF00097,ST0053,Spring-2025,4,4,4,4,,positive
+UF00098,ST0054,Fall-2024,3,3,3,3,Registration was okay.,neutral
+UF00099,ST0054,Spring-2026,4,4,3,4,,positive
+UF00100,ST0055,Fall-2026,3,3,3,3,Registration was okay.,neutral
+UF00101,ST0056,Fall-2024,4,4,4,4,Academic advising was helpful.,positive
+UF00102,ST0056,Fall-2025,2,1,2,2,Facilities are crowded and need maintenance.,negative
+UF00103,ST0056,Fall-2026,3,4,3,3,,neutral
+UF00104,ST0056,Spring-2025,4,4,4,4,,positive
+UF00105,ST0057,Fall-2025,4,4,4,4,,positive
+UF00106,ST0057,Spring-2026,5,4,5,4,Campus facilities are good.,positive
+UF00107,ST0058,Fall-2026,3,3,4,4,Facilities are acceptable.,positive
+UF00108,ST0059,Fall-2026,5,3,4,4,Advising was fine.,positive
+UF00109,ST0061,Fall-2025,2,2,3,3,,neutral
+UF00110,ST0061,Fall-2026,3,3,4,4,The registration system worked well.,positive
+UF00111,ST0062,Fall-2024,3,4,3,3,Registration was okay.,neutral
+UF00112,ST0062,Fall-2026,3,2,2,2,,negative
+UF00113,ST0062,Spring-2025,3,3,1,2,Registration was confusing and I faced schedule conflicts.,negative
+UF00114,ST0064,Fall-2025,2,3,3,3,Not enough study spaces.,neutral
+UF00115,ST0064,Spring-2026,2,1,3,2,Facilities are crowded and need maintenance.,negative
+UF00116,ST0065,Spring-2025,2,3,2,3,I needed a better way to plan my courses.,neutral
+UF00117,ST0066,Fall-2024,3,3,4,3,Course registration was smooth and easy.,neutral
+UF00118,ST0066,Fall-2026,3,2,2,2,Facilities are acceptable.,negative
+UF00119,ST0066,Spring-2025,5,4,2,3,,neutral
+UF00120,ST0067,Fall-2025,4,4,2,4,The labs and study areas are well equipped.,positive
+UF00121,ST0067,Fall-2026,4,4,3,4,Academic advising was helpful.,positive
+UF00122,ST0067,Spring-2025,4,5,4,4,Course registration was smooth and easy.,positive
+UF00123,ST0067,Spring-2026,4,3,5,4,Course registration was smooth and easy.,positive
+UF00124,ST0068,Fall-2026,3,2,2,2,Registration was confusing and I faced schedule conflicts.,negative
+UF00125,ST0068,Spring-2026,3,3,3,3,Registration was okay.,neutral
+UF00126,ST0069,Fall-2026,4,3,5,4,,positive
+UF00127,ST0069,Spring-2026,3,2,3,3,Facilities are acceptable.,neutral
+UF00128,ST0070,Fall-2026,2,3,3,3,,neutral
+UF00129,ST0071,Fall-2025,3,4,5,4,,positive
+UF00130,ST0072,Fall-2025,4,3,5,4,,positive
+UF00131,ST0073,Fall-2024,4,3,2,3,,neutral
+UF00132,ST0073,Fall-2026,4,4,2,3,The labs and study areas are well equipped.,neutral
+UF00133,ST0073,Spring-2025,4,3,3,4,,positive
+UF00134,ST0073,Spring-2026,3,2,4,3,Facilities are acceptable.,neutral
+UF00135,ST0074,Fall-2023,3,3,4,3,Course registration was smooth and easy.,neutral
+UF00136,ST0074,Fall-2024,2,2,2,2,Hard to get an appointment with an advisor.,negative
+UF00137,ST0074,Fall-2026,4,5,4,4,Advisors answered my questions clearly.,positive
+UF00138,ST0074,Spring-2025,5,4,4,4,Course registration was smooth and easy.,positive
+UF00139,ST0075,Fall-2026,3,3,3,3,Advising was fine.,neutral
+UF00140,ST0075,Spring-2026,3,2,2,2,I needed a better way to plan my courses.,negative
+UF00141,ST0076,Fall-2025,4,4,4,4,The registration system worked well.,positive
+UF00142,ST0076,Spring-2024,4,4,3,3,Advisors answered my questions clearly.,neutral
+UF00143,ST0076,Spring-2025,3,2,3,3,,neutral
+UF00144,ST0076,Spring-2026,3,4,3,3,Advisors answered my questions clearly.,neutral
+UF00145,ST0077,Fall-2023,4,5,5,5,Campus facilities are good.,positive
+UF00146,ST0077,Fall-2024,4,4,4,4,Advisors answered my questions clearly.,positive
+UF00147,ST0077,Fall-2025,3,4,3,3,Facilities are acceptable.,neutral
+UF00148,ST0080,Fall-2025,3,2,1,2,I needed a better way to plan my courses.,negative
+UF00149,ST0080,Fall-2026,3,2,2,2,I needed a better way to plan my courses.,negative
+UF00150,ST0080,Spring-2025,3,2,3,3,Registration was okay.,neutral
+UF00151,ST0080,Spring-2026,3,3,2,2,I needed a better way to plan my courses.,negative
+UF00152,ST0081,Fall-2023,4,3,2,3,Advising was fine.,neutral
+UF00153,ST0081,Fall-2024,3,4,3,3,Registration was okay.,neutral
+UF00154,ST0081,Fall-2025,3,3,3,3,,neutral
+UF00155,ST0081,Fall-2026,3,3,2,3,Facilities are acceptable.,neutral
+UF00156,ST0081,Spring-2025,4,4,4,4,The registration system worked well.,positive
+UF00157,ST0082,Fall-2025,4,5,4,5,Course registration was smooth and easy.,positive
+UF00158,ST0083,Fall-2025,4,2,4,3,Hard to get an appointment with an advisor.,neutral
+UF00159,ST0084,Fall-2025,3,4,5,4,,positive
+UF00160,ST0084,Spring-2026,4,3,3,3,The labs and study areas are well equipped.,neutral
+UF00161,ST0085,Fall-2026,3,4,3,3,Academic advising was helpful.,neutral
+UF00162,ST0087,Fall-2026,4,3,3,4,Registration was okay.,positive
+UF00163,ST0087,Spring-2025,3,4,3,4,Registration was okay.,positive
+UF00164,ST0087,Spring-2026,4,3,2,3,Advising was fine.,neutral
+UF00165,ST0088,Fall-2026,3,4,4,4,Course registration was smooth and easy.,positive
+UF00166,ST0088,Spring-2026,2,3,2,2,,negative
+UF00167,ST0089,Fall-2023,4,4,4,4,Campus facilities are good.,positive
+UF00168,ST0089,Fall-2025,4,4,4,4,,positive
+UF00169,ST0089,Fall-2026,5,5,4,5,Course registration was smooth and easy.,positive
+UF00170,ST0089,Spring-2026,3,4,4,4,,positive
+UF00171,ST0090,Spring-2026,3,3,3,3,Registration was okay.,neutral
+UF00172,ST0092,Fall-2025,5,5,5,5,Academic advising was helpful.,positive
+UF00173,ST0092,Spring-2026,3,5,4,3,Facilities are acceptable.,neutral
+UF00174,ST0093,Fall-2026,3,4,4,4,Course registration was smooth and easy.,positive
+UF00175,ST0094,Fall-2026,3,3,4,4,The registration system worked well.,positive
+UF00176,ST0095,Fall-2025,5,4,5,4,Campus facilities are good.,positive
+UF00177,ST0095,Spring-2025,3,4,4,4,,positive
+UF00178,ST0098,Fall-2025,3,4,3,4,Academic advising was helpful.,positive
+UF00179,ST0098,Spring-2025,4,4,4,5,Advisors answered my questions clearly.,positive
+UF00180,ST0099,Fall-2025,5,4,5,5,Advisors answered my questions clearly.,positive
+UF00181,ST0099,Spring-2026,3,5,3,4,Advisors answered my questions clearly.,positive
+UF00182,ST0100,Fall-2024,3,3,2,3,Registration was confusing and I faced schedule conflicts.,neutral
+UF00183,ST0100,Spring-2025,4,3,4,4,The labs and study areas are well equipped.,positive
+UF00184,ST0101,Fall-2025,4,3,4,4,The labs and study areas are well equipped.,positive
+UF00185,ST0101,Spring-2024,4,5,2,4,I needed a better way to plan my courses.,positive
+UF00186,ST0102,Fall-2025,4,4,5,5,The registration system worked well.,positive
+UF00187,ST0102,Fall-2026,5,4,4,5,The labs and study areas are well equipped.,positive
+UF00188,ST0102,Spring-2026,3,4,3,3,Academic advising was helpful.,neutral
+UF00189,ST0104,Fall-2026,2,2,2,2,,negative
+UF00190,ST0105,Fall-2026,4,5,5,4,The labs and study areas are well equipped.,positive
+UF00191,ST0105,Spring-2026,5,4,3,4,Registration was okay.,positive
+UF00192,ST0106,Fall-2025,3,4,4,4,Facilities are acceptable.,positive
+UF00193,ST0106,Spring-2024,4,4,4,4,Academic advising was helpful.,positive
+UF00194,ST0106,Spring-2025,5,3,4,4,The labs and study areas are well equipped.,positive
+UF00195,ST0106,Spring-2026,3,4,4,4,Advisors answered my questions clearly.,positive
+UF00196,ST0107,Fall-2024,2,2,2,3,,neutral
+UF00197,ST0107,Spring-2024,2,3,2,3,Advising was fine.,neutral
+UF00198,ST0108,Fall-2026,2,1,3,2,Registration was okay.,negative
+UF00199,ST0110,Fall-2024,4,3,3,3,Registration was okay.,neutral
+UF00200,ST0110,Spring-2025,2,2,2,3,Advising was not helpful.,neutral
+UF00201,ST0111,Fall-2025,3,4,3,3,,neutral
+UF00202,ST0111,Spring-2026,4,4,5,5,Academic advising was helpful.,positive
+UF00203,ST0112,Spring-2026,4,4,4,4,The registration system worked well.,positive
+UF00204,ST0113,Fall-2025,3,3,4,3,Advising was fine.,neutral
+UF00205,ST0113,Spring-2026,3,2,3,3,Facilities are acceptable.,neutral
+UF00206,ST0114,Spring-2026,1,3,3,3,Facilities are crowded and need maintenance.,neutral
+UF00207,ST0115,Fall-2025,4,3,3,4,Registration was okay.,positive
+UF00208,ST0115,Fall-2026,2,2,1,2,I needed a better way to plan my courses.,negative
+UF00209,ST0115,Spring-2026,3,3,2,3,Advising was fine.,neutral
+UF00210,ST0117,Fall-2025,4,4,5,4,,positive
+UF00211,ST0117,Spring-2026,3,4,3,3,Facilities are acceptable.,neutral
+UF00212,ST0118,Fall-2025,4,2,3,3,,neutral
+UF00213,ST0118,Spring-2024,4,4,4,4,Advisors answered my questions clearly.,positive
+UF00214,ST0118,Spring-2026,2,3,3,3,,neutral
+UF00215,ST0120,Fall-2025,4,5,4,5,The labs and study areas are well equipped.,positive
+UF00216,ST0120,Spring-2026,3,3,3,3,Registration was okay.,neutral
+UF00217,ST0121,Fall-2026,3,2,3,2,Registration was okay.,negative
+UF00218,ST0122,Fall-2025,4,5,4,4,,positive
+UF00219,ST0122,Fall-2026,5,5,3,4,Registration was okay.,positive
+UF00220,ST0123,Fall-2026,4,4,4,4,Academic advising was helpful.,positive
+UF00221,ST0123,Spring-2026,3,3,2,2,Advising was fine.,negative
+UF00222,ST0124,Fall-2026,4,5,5,4,Academic advising was helpful.,positive
+UF00223,ST0124,Spring-2025,4,5,4,5,The registration system worked well.,positive
+UF00224,ST0125,Spring-2025,2,4,4,3,,neutral
+UF00225,ST0126,Fall-2024,3,5,3,3,Facilities are acceptable.,neutral
+UF00226,ST0126,Fall-2026,3,4,5,4,Facilities are acceptable.,positive
+UF00227,ST0126,Spring-2024,4,5,4,5,Course registration was smooth and easy.,positive
+UF00228,ST0126,Spring-2025,5,4,4,4,Academic advising was helpful.,positive
+UF00229,ST0128,Fall-2024,2,2,3,2,,negative
+UF00230,ST0128,Fall-2025,4,2,4,3,Advising was not helpful.,neutral
+UF00231,ST0128,Fall-2026,3,1,3,3,,neutral
+UF00232,ST0128,Spring-2026,4,3,4,3,Advising was fine.,neutral
+UF00233,ST0129,Fall-2026,4,3,5,4,Advising was fine.,positive
+UF00234,ST0130,Fall-2026,3,4,3,3,Academic advising was helpful.,neutral
+UF00235,ST0130,Spring-2025,4,4,4,4,Course registration was smooth and easy.,positive
+UF00236,ST0130,Spring-2026,2,3,4,3,,neutral
+UF00237,ST0131,Fall-2026,5,4,3,4,The labs and study areas are well equipped.,positive
+UF00238,ST0131,Spring-2024,3,4,3,3,Advisors answered my questions clearly.,neutral
+UF00239,ST0133,Fall-2024,2,4,3,3,,neutral
+UF00240,ST0133,Fall-2025,4,4,5,5,,positive
+UF00241,ST0133,Fall-2026,4,3,3,3,Advising was fine.,neutral
+UF00242,ST0133,Spring-2025,4,3,4,3,,neutral
+UF00243,ST0134,Fall-2026,4,3,4,4,The labs and study areas are well equipped.,positive
+UF00244,ST0135,Fall-2026,3,2,1,2,,negative
+UF00245,ST0136,Spring-2025,3,3,3,3,Advising was fine.,neutral
+UF00246,ST0136,Spring-2026,2,2,3,3,Not enough study spaces.,neutral
+UF00247,ST0138,Fall-2024,5,4,5,5,Advisors answered my questions clearly.,positive
+UF00248,ST0138,Fall-2025,4,3,3,4,The labs and study areas are well equipped.,positive
+UF00249,ST0138,Fall-2026,4,4,4,4,The labs and study areas are well equipped.,positive
+UF00250,ST0140,Fall-2026,3,3,4,3,Facilities are acceptable.,neutral
+UF00251,ST0142,Fall-2025,3,4,2,3,Facilities are acceptable.,neutral
+UF00252,ST0142,Spring-2026,4,4,3,3,,neutral
+UF00253,ST0143,Fall-2026,3,4,3,3,Facilities are acceptable.,neutral
+UF00254,ST0144,Fall-2026,3,4,3,4,,positive
+UF00255,ST0145,Fall-2025,3,3,3,3,Facilities are acceptable.,neutral
+UF00256,ST0145,Spring-2026,4,3,3,3,Advising was fine.,neutral
+UF00257,ST0146,Fall-2026,3,3,4,3,Facilities are acceptable.,neutral
+UF00258,ST0147,Spring-2026,4,3,2,3,The labs and study areas are well equipped.,neutral
+UF00259,ST0149,Fall-2024,4,5,5,4,Course registration was smooth and easy.,positive
+UF00260,ST0149,Fall-2025,3,1,4,3,,neutral
+UF00261,ST0149,Spring-2026,4,5,3,4,,positive
+UF00262,ST0150,Fall-2024,4,2,3,3,Hard to get an appointment with an advisor.,neutral
+UF00263,ST0150,Fall-2025,3,3,4,3,Advising was fine.,neutral
+UF00264,ST0150,Fall-2026,3,2,4,3,,neutral
+UF00265,ST0150,Spring-2025,3,2,4,3,Course registration was smooth and easy.,neutral
+UF00266,ST0151,Fall-2024,4,4,3,4,Registration was okay.,positive
+UF00267,ST0151,Fall-2026,3,3,3,3,Registration was okay.,neutral
+UF00268,ST0152,Fall-2023,4,2,2,2,I needed a better way to plan my courses.,negative
+UF00269,ST0152,Fall-2024,3,3,4,4,,positive
+UF00270,ST0152,Fall-2025,2,3,2,2,,negative
+UF00271,ST0152,Fall-2026,3,3,2,2,Advising was fine.,negative
+UF00272,ST0153,Fall-2026,4,4,3,4,Registration was okay.,positive
+UF00273,ST0154,Spring-2026,3,3,5,3,Course registration was smooth and easy.,neutral
+UF00274,ST0155,Fall-2026,4,3,3,3,Registration was okay.,neutral
+UF00275,ST0156,Fall-2023,4,3,5,4,,positive
+UF00276,ST0156,Fall-2024,4,5,4,4,Course registration was smooth and easy.,positive
+UF00277,ST0156,Spring-2024,4,1,4,3,,neutral
+UF00278,ST0156,Spring-2026,3,3,3,3,Facilities are acceptable.,neutral
+UF00279,ST0158,Fall-2026,3,3,4,3,,neutral
+UF00280,ST0159,Fall-2024,5,5,3,4,,positive
+UF00281,ST0159,Fall-2025,2,4,4,4,The registration system worked well.,positive
+UF00282,ST0159,Fall-2026,3,3,2,3,,neutral
+UF00283,ST0159,Spring-2024,3,2,3,2,,negative
+UF00284,ST0160,Fall-2024,3,3,5,3,Facilities are acceptable.,neutral
+UF00285,ST0160,Fall-2026,4,3,3,3,Advising was fine.,neutral
+UF00286,ST0160,Spring-2025,3,5,3,4,,positive
+UF00287,ST0160,Spring-2026,3,4,3,4,,positive
+UF00288,ST0161,Fall-2024,4,2,4,4,,positive
+UF00289,ST0161,Spring-2024,3,3,2,3,Facilities are acceptable.,neutral
+UF00290,ST0161,Spring-2026,5,3,4,4,,positive
+UF00291,ST0162,Fall-2023,4,4,4,4,,positive
+UF00292,ST0162,Fall-2024,3,5,4,4,,positive
+UF00293,ST0162,Fall-2025,3,4,4,4,Facilities are acceptable.,positive
+UF00294,ST0162,Fall-2026,3,3,3,3,Advising was fine.,neutral
+UF00295,ST0162,Spring-2025,4,3,3,4,,positive
+UF00296,ST0162,Spring-2026,3,4,4,4,Academic advising was helpful.,positive
+UF00297,ST0163,Fall-2025,4,4,4,4,,positive
+UF00298,ST0164,Fall-2025,4,5,5,5,The labs and study areas are well equipped.,positive
+UF00299,ST0164,Fall-2026,4,4,3,3,,neutral
+UF00300,ST0164,Spring-2026,2,3,3,2,Not enough study spaces.,negative
+UF00301,ST0167,Fall-2025,2,4,4,4,Academic advising was helpful.,positive
+UF00302,ST0167,Spring-2026,3,3,3,3,,neutral
+UF00303,ST0168,Spring-2026,3,4,5,5,Facilities are acceptable.,positive
+UF00304,ST0169,Fall-2025,3,3,3,3,Advising was fine.,neutral
+UF00305,ST0169,Fall-2026,4,4,4,4,,positive
+UF00306,ST0169,Spring-2026,4,5,5,5,,positive
+UF00307,ST0170,Fall-2023,4,4,4,4,The labs and study areas are well equipped.,positive
+UF00308,ST0170,Fall-2024,5,3,3,4,Advising was fine.,positive
+UF00309,ST0170,Fall-2026,4,3,3,3,Registration was okay.,neutral
+UF00310,ST0170,Spring-2025,4,5,5,5,The labs and study areas are well equipped.,positive
+UF00311,ST0170,Spring-2026,3,3,4,3,Facilities are acceptable.,neutral
+UF00312,ST0171,Fall-2023,3,5,4,4,,positive
+UF00313,ST0171,Fall-2024,5,5,5,5,,positive
+UF00314,ST0171,Fall-2026,3,3,4,3,Facilities are acceptable.,neutral
+UF00315,ST0171,Spring-2024,4,5,5,4,,positive
+UF00316,ST0171,Spring-2026,5,4,5,5,,positive
+UF00317,ST0173,Fall-2025,4,5,5,4,Advisors answered my questions clearly.,positive
+UF00318,ST0173,Fall-2026,5,5,4,4,Advisors answered my questions clearly.,positive
+UF00319,ST0174,Fall-2026,4,4,2,3,Academic advising was helpful.,neutral
+UF00320,ST0175,Fall-2026,3,2,2,3,I needed a better way to plan my courses.,neutral
+UF00321,ST0176,Fall-2026,2,2,4,3,,neutral
+UF00322,ST0178,Fall-2025,4,2,4,3,,neutral
+UF00323,ST0178,Fall-2026,1,3,2,2,,negative
+UF00324,ST0179,Spring-2026,3,3,2,3,,neutral
+UF00325,ST0180,Fall-2024,2,1,3,2,Advising was not helpful.,negative
+UF00326,ST0180,Fall-2025,3,3,2,3,Advising was fine.,neutral
+UF00327,ST0181,Fall-2025,5,4,4,4,,positive
+UF00328,ST0181,Spring-2026,3,4,4,4,,positive
+UF00329,ST0182,Fall-2023,3,2,2,3,,neutral
+UF00330,ST0182,Fall-2024,3,4,4,3,Academic advising was helpful.,neutral
+UF00331,ST0182,Spring-2024,3,2,3,3,,neutral
+UF00332,ST0182,Spring-2026,3,2,3,3,Registration was okay.,neutral
+UF00333,ST0184,Fall-2024,3,5,3,4,Academic advising was helpful.,positive
+UF00334,ST0184,Fall-2026,4,5,5,5,,positive
+UF00335,ST0184,Spring-2025,4,4,4,5,Advisors answered my questions clearly.,positive
+UF00336,ST0185,Fall-2025,4,3,4,4,,positive
+UF00337,ST0186,Fall-2026,4,4,3,4,Registration was okay.,positive
+UF00338,ST0187,Fall-2026,3,3,3,3,Facilities are acceptable.,neutral
+UF00339,ST0187,Spring-2024,3,3,5,4,Advising was fine.,positive
+UF00340,ST0187,Spring-2026,5,4,5,4,Campus facilities are good.,positive
+UF00341,ST0188,Fall-2026,1,2,1,1,Advising was not helpful.,negative
+UF00342,ST0188,Spring-2026,2,4,4,4,,positive
+UF00343,ST0189,Fall-2026,5,5,4,5,The registration system worked well.,positive
+UF00344,ST0189,Spring-2026,3,3,2,3,Advising was fine.,neutral
+UF00345,ST0190,Fall-2025,4,4,4,4,The registration system worked well.,positive
+UF00346,ST0190,Spring-2026,3,4,4,4,,positive
+UF00347,ST0192,Fall-2026,3,3,3,3,,neutral
+UF00348,ST0192,Spring-2026,2,2,3,2,,negative
+UF00349,ST0193,Fall-2025,3,2,2,3,Advising was not helpful.,neutral
+UF00350,ST0193,Spring-2026,2,2,2,2,Registration was confusing and I faced schedule conflicts.,negative
+UF00351,ST0195,Fall-2025,4,3,4,4,,positive
+UF00352,ST0195,Spring-2026,5,3,2,3,Campus facilities are good.,neutral
+UF00353,ST0196,Fall-2026,2,3,3,3,,neutral
+UF00354,ST0197,Fall-2026,4,2,1,3,Hard to get an appointment with an advisor.,neutral
+UF00355,ST0198,Fall-2023,3,4,4,4,Academic advising was helpful.,positive
+UF00356,ST0198,Fall-2025,3,4,4,3,,neutral
+UF00357,ST0198,Spring-2026,4,5,4,4,Course registration was smooth and easy.,positive
+UF00358,ST0200,Fall-2023,2,3,4,3,,neutral
+UF00359,ST0200,Fall-2025,3,1,2,2,Registration was confusing and I faced schedule conflicts.,negative
+UF00360,ST0200,Spring-2024,2,3,4,3,Advising was fine.,neutral
+UF00361,ST0201,Fall-2025,4,3,5,4,The registration system worked well.,positive
+UF00362,ST0202,Fall-2024,3,3,3,3,Facilities are acceptable.,neutral
+UF00363,ST0202,Fall-2025,3,3,5,4,The registration system worked well.,positive
+UF00364,ST0202,Spring-2025,2,2,1,2,I needed a better way to plan my courses.,negative
+UF00365,ST0202,Spring-2026,3,3,4,3,,neutral
+UF00366,ST0203,Fall-2024,5,5,5,5,,positive
+UF00367,ST0203,Fall-2025,3,3,3,3,Registration was okay.,neutral
+UF00368,ST0203,Fall-2026,3,3,2,3,Advising was fine.,neutral
+UF00369,ST0203,Spring-2025,4,4,5,5,,positive
+UF00370,ST0203,Spring-2026,4,2,3,3,Advising was not helpful.,neutral
+UF00371,ST0204,Spring-2026,4,3,3,3,,neutral
+UF00372,ST0205,Fall-2026,5,4,4,5,Course registration was smooth and easy.,positive
+UF00373,ST0209,Fall-2026,3,3,3,2,Registration was okay.,negative
+UF00374,ST0210,Fall-2025,4,2,3,3,,neutral
+UF00375,ST0210,Fall-2026,5,5,4,5,Academic advising was helpful.,positive
+UF00376,ST0212,Fall-2026,3,4,4,4,Facilities are acceptable.,positive
+UF00377,ST0213,Fall-2023,3,3,4,3,Advising was fine.,neutral
+UF00378,ST0213,Fall-2024,4,4,5,5,,positive
+UF00379,ST0213,Fall-2025,3,3,4,3,Advising was fine.,neutral
+UF00380,ST0213,Spring-2024,4,3,4,4,The labs and study areas are well equipped.,positive
+UF00381,ST0214,Fall-2026,2,2,4,2,,negative
+UF00382,ST0215,Fall-2026,5,3,4,4,Advising was fine.,positive
+UF00383,ST0215,Spring-2026,4,4,4,4,,positive
+UF00384,ST0216,Fall-2026,4,4,4,4,,positive
+UF00385,ST0217,Fall-2024,2,4,3,3,Registration was okay.,neutral
+UF00386,ST0217,Fall-2025,3,2,4,3,Course registration was smooth and easy.,neutral
+UF00387,ST0218,Fall-2024,3,4,3,3,Facilities are acceptable.,neutral
+UF00388,ST0218,Fall-2025,3,4,3,3,Registration was okay.,neutral
+UF00389,ST0218,Spring-2024,5,4,4,4,Course registration was smooth and easy.,positive
+UF00390,ST0218,Spring-2025,4,2,3,3,The labs and study areas are well equipped.,neutral
+UF00391,ST0219,Fall-2023,3,4,4,4,Facilities are acceptable.,positive
+UF00392,ST0219,Fall-2024,3,3,2,3,,neutral
+UF00393,ST0219,Fall-2025,4,4,4,4,,positive
+UF00394,ST0219,Fall-2026,4,3,3,4,Advising was fine.,positive
+UF00395,ST0219,Spring-2024,3,3,3,3,Registration was okay.,neutral
+UF00396,ST0219,Spring-2025,4,5,3,4,The labs and study areas are well equipped.,positive
+UF00397,ST0219,Spring-2026,2,2,3,3,Registration was okay.,neutral
+UF00398,ST0220,Fall-2026,5,4,5,4,,positive
+UF00399,ST0220,Spring-2026,5,5,5,5,Course registration was smooth and easy.,positive
+UF00400,ST0221,Fall-2026,4,4,3,4,Registration was okay.,positive
+UF00401,ST0221,Spring-2026,3,3,4,3,,neutral
+UF00402,ST0222,Fall-2026,3,3,4,3,Advising was fine.,neutral
+UF00403,ST0222,Spring-2025,5,4,4,4,,positive
+UF00404,ST0223,Fall-2024,2,3,3,3,Advising was fine.,neutral
+UF00405,ST0223,Fall-2026,3,3,3,2,Advising was fine.,negative
+UF00406,ST0223,Spring-2025,4,4,4,4,,positive
+UF00407,ST0223,Spring-2026,3,4,3,3,Academic advising was helpful.,neutral
+UF00408,ST0224,Fall-2023,5,4,5,5,The registration system worked well.,positive
+UF00409,ST0224,Fall-2026,3,3,3,3,Registration was okay.,neutral
+UF00410,ST0224,Spring-2024,4,3,4,4,,positive
+UF00411,ST0224,Spring-2026,5,3,5,4,The registration system worked well.,positive
+UF00412,ST0225,Fall-2026,4,5,5,4,,positive
+UF00413,ST0225,Spring-2026,3,3,2,2,I needed a better way to plan my courses.,negative
+UF00414,ST0226,Fall-2026,5,4,4,4,The registration system worked well.,positive
+UF00415,ST0226,Spring-2026,4,5,5,5,Campus facilities are good.,positive
+UF00416,ST0227,Spring-2024,3,1,3,2,Registration was okay.,negative
+UF00417,ST0229,Fall-2026,4,4,4,5,The labs and study areas are well equipped.,positive
+UF00418,ST0229,Spring-2026,3,3,2,3,Advising was fine.,neutral
+UF00419,ST0230,Fall-2026,3,3,3,3,,neutral
+UF00420,ST0232,Fall-2025,3,3,3,3,,neutral
+UF00421,ST0232,Spring-2026,3,3,3,3,,neutral
+UF00422,ST0233,Fall-2025,2,4,4,3,,neutral
+UF00423,ST0235,Spring-2026,4,4,4,5,The registration system worked well.,positive
+UF00424,ST0236,Fall-2024,4,4,4,4,,positive
+UF00425,ST0236,Spring-2025,4,4,4,4,Advisors answered my questions clearly.,positive
+UF00426,ST0236,Spring-2026,4,3,3,3,Advising was fine.,neutral
+UF00427,ST0237,Fall-2026,3,5,4,4,,positive
+UF00428,ST0238,Fall-2024,5,5,4,5,The labs and study areas are well equipped.,positive
+UF00429,ST0238,Fall-2025,3,4,5,4,,positive
+UF00430,ST0238,Fall-2026,4,4,4,4,The registration system worked well.,positive
+UF00431,ST0239,Fall-2025,3,3,2,2,,negative
+UF00432,ST0239,Fall-2026,3,3,2,3,Advising was fine.,neutral
+UF00433,ST0240,Fall-2026,2,3,3,3,Advising was fine.,neutral
+UF00434,ST0241,Fall-2026,3,3,4,3,,neutral
+UF00435,ST0241,Spring-2025,3,3,3,4,Registration was okay.,positive
+UF00436,ST0242,Fall-2025,3,3,3,3,Facilities are acceptable.,neutral
+UF00437,ST0242,Fall-2026,4,5,3,4,Registration was okay.,positive
+UF00438,ST0242,Spring-2026,3,4,3,3,,neutral
+UF00439,ST0243,Fall-2024,4,4,5,4,,positive
+UF00440,ST0243,Fall-2025,5,4,3,4,,positive
+UF00441,ST0243,Fall-2026,4,5,3,4,Campus facilities are good.,positive
+UF00442,ST0243,Spring-2024,4,5,4,4,The registration system worked well.,positive
+UF00443,ST0243,Spring-2025,4,5,3,4,,positive
+UF00444,ST0244,Fall-2026,4,4,4,3,,neutral
+UF00445,ST0245,Fall-2023,3,4,5,4,The registration system worked well.,positive
+UF00446,ST0245,Fall-2024,5,3,5,4,Advising was fine.,positive
+UF00447,ST0245,Spring-2024,4,3,3,3,,neutral
+UF00448,ST0245,Spring-2025,2,5,3,3,,neutral
+UF00449,ST0245,Spring-2026,5,4,4,5,Academic advising was helpful.,positive
+UF00450,ST0246,Fall-2025,3,3,2,2,,negative
+UF00451,ST0246,Fall-2026,3,2,1,2,Facilities are acceptable.,negative
+UF00452,ST0246,Spring-2026,3,2,3,2,,negative
+UF00453,ST0247,Fall-2025,3,3,3,3,Advising was fine.,neutral
+UF00454,ST0247,Fall-2026,3,1,2,2,Registration was confusing and I faced schedule conflicts.,negative
+UF00455,ST0248,Fall-2023,3,4,4,4,Academic advising was helpful.,positive
+UF00456,ST0248,Fall-2025,3,4,5,4,Advisors answered my questions clearly.,positive
+UF00457,ST0248,Fall-2026,4,4,4,4,,positive
+UF00458,ST0248,Spring-2025,4,4,4,4,,positive
+UF00459,ST0249,Fall-2024,5,4,4,4,Advisors answered my questions clearly.,positive
+UF00460,ST0249,Spring-2026,4,4,5,5,Advisors answered my questions clearly.,positive
+UF00461,ST0250,Fall-2026,4,4,3,4,Academic advising was helpful.,positive
+UF00462,ST0250,Spring-2026,4,3,3,3,,neutral
+UF00463,ST0251,Fall-2023,4,4,5,4,Academic advising was helpful.,positive
+UF00464,ST0251,Fall-2025,3,3,2,3,Facilities are acceptable.,neutral
+UF00465,ST0251,Fall-2026,4,3,3,4,,positive
+UF00466,ST0251,Spring-2026,3,3,4,4,Course registration was smooth and easy.,positive
+UF00467,ST0253,Fall-2025,3,2,2,2,Advising was not helpful.,negative
+UF00468,ST0253,Fall-2026,2,3,2,2,Advising was fine.,negative
+UF00469,ST0254,Fall-2026,4,4,4,4,Course registration was smooth and easy.,positive
+UF00470,ST0255,Fall-2026,2,3,4,3,,neutral
+UF00471,ST0256,Fall-2026,2,4,4,3,,neutral
+UF00472,ST0257,Spring-2026,3,3,2,2,,negative
+UF00473,ST0258,Fall-2026,2,1,3,2,Registration was okay.,negative
+UF00474,ST0259,Fall-2026,2,3,3,3,Registration was okay.,neutral
+UF00475,ST0259,Spring-2025,3,3,4,3,Facilities are acceptable.,neutral
+UF00476,ST0259,Spring-2026,3,3,3,3,Registration was okay.,neutral
+UF00477,ST0260,Fall-2025,3,4,3,3,Facilities are acceptable.,neutral
+UF00478,ST0260,Fall-2026,1,2,2,2,Facilities are crowded and need maintenance.,negative
+UF00479,ST0260,Spring-2026,2,1,2,2,,negative
+UF00480,ST0261,Fall-2026,3,3,4,3,Facilities are acceptable.,neutral
+UF00481,ST0263,Fall-2026,5,4,4,4,,positive
+UF00482,ST0263,Spring-2026,2,4,2,3,,neutral
+UF00483,ST0264,Fall-2025,5,4,5,4,Course registration was smooth and easy.,positive
+UF00484,ST0265,Fall-2023,4,4,4,4,The labs and study areas are well equipped.,positive
+UF00485,ST0265,Spring-2025,3,4,3,4,Registration was okay.,positive
+UF00486,ST0265,Spring-2026,4,4,4,4,,positive
+UF00487,ST0268,Fall-2025,3,5,5,4,Course registration was smooth and easy.,positive
+UF00488,ST0268,Fall-2026,3,2,2,2,,negative
+UF00489,ST0268,Spring-2026,3,4,3,3,Facilities are acceptable.,neutral
+UF00490,ST0269,Spring-2026,3,3,2,2,Registration was confusing and I faced schedule conflicts.,negative
+UF00491,ST0271,Fall-2026,4,3,3,3,Campus facilities are good.,neutral
+UF00492,ST0271,Spring-2026,3,2,3,3,Facilities are acceptable.,neutral
+UF00493,ST0273,Fall-2023,4,3,3,4,The labs and study areas are well equipped.,positive
+UF00494,ST0273,Fall-2025,4,4,3,4,Registration was okay.,positive
+UF00495,ST0273,Fall-2026,3,3,3,3,Advising was fine.,neutral
+UF00496,ST0273,Spring-2024,1,2,3,3,Advising was not helpful.,neutral
+UF00497,ST0273,Spring-2025,2,2,1,1,,negative
+UF00498,ST0273,Spring-2026,2,2,3,2,,negative
+UF00499,ST0275,Fall-2023,3,3,4,3,,neutral
+UF00500,ST0275,Fall-2024,4,3,5,4,The labs and study areas are well equipped.,positive
+UF00501,ST0275,Fall-2025,3,4,3,3,Facilities are acceptable.,neutral
+UF00502,ST0276,Fall-2025,3,3,4,3,,neutral
+UF00503,ST0276,Fall-2026,4,4,5,4,Advisors answered my questions clearly.,positive
+UF00504,ST0276,Spring-2025,4,3,4,4,Campus facilities are good.,positive
+UF00505,ST0277,Fall-2024,3,3,4,3,Course registration was smooth and easy.,neutral
+UF00506,ST0277,Fall-2026,5,4,5,5,,positive
+UF00507,ST0278,Fall-2025,3,4,4,4,Facilities are acceptable.,positive
+UF00508,ST0278,Fall-2026,5,5,4,5,Advisors answered my questions clearly.,positive
+UF00509,ST0279,Fall-2026,3,2,3,3,Hard to get an appointment with an advisor.,neutral
+UF00510,ST0280,Fall-2026,4,3,4,3,,neutral
+UF00511,ST0281,Fall-2024,5,5,5,5,,positive
+UF00512,ST0281,Fall-2026,3,3,3,3,Advising was fine.,neutral
+UF00513,ST0282,Fall-2026,2,3,2,3,Facilities are crowded and need maintenance.,neutral
+UF00514,ST0283,Fall-2024,3,4,3,3,Registration was okay.,neutral
+UF00515,ST0283,Spring-2026,4,4,4,4,Academic advising was helpful.,positive
+UF00516,ST0284,Fall-2023,4,4,1,3,Academic advising was helpful.,neutral
+UF00517,ST0284,Fall-2024,4,4,4,4,Course registration was smooth and easy.,positive
+UF00518,ST0284,Fall-2025,2,3,2,2,I needed a better way to plan my courses.,negative
+UF00519,ST0284,Spring-2024,2,3,3,3,Facilities are crowded and need maintenance.,neutral
+UF00520,ST0285,Fall-2024,2,3,3,3,,neutral
+UF00521,ST0285,Fall-2025,3,2,3,2,Advising was not helpful.,negative
+UF00522,ST0285,Fall-2026,3,4,4,4,,positive
+UF00523,ST0285,Spring-2024,2,2,3,2,Registration was okay.,negative
+UF00524,ST0286,Fall-2024,4,3,2,4,,positive
+UF00525,ST0286,Fall-2025,3,4,5,5,,positive
+UF00526,ST0286,Fall-2026,3,3,2,2,Advising was fine.,negative
+UF00527,ST0286,Spring-2026,4,2,3,4,Campus facilities are good.,positive
+UF00528,ST0287,Fall-2024,3,3,3,4,Facilities are acceptable.,positive
+UF00529,ST0287,Fall-2025,3,3,3,3,Advising was fine.,neutral
+UF00530,ST0287,Fall-2026,1,2,2,2,Registration was confusing and I faced schedule conflicts.,negative
+UF00531,ST0287,Spring-2025,2,3,2,3,Advising was fine.,neutral
+UF00532,ST0287,Spring-2026,4,3,3,3,The labs and study areas are well equipped.,neutral
+UF00533,ST0288,Fall-2026,3,3,2,3,Registration was confusing and I faced schedule conflicts.,neutral
+UF00534,ST0289,Fall-2024,3,2,4,3,Facilities are acceptable.,neutral
+UF00535,ST0289,Fall-2025,4,3,3,4,Advising was fine.,positive
+UF00536,ST0289,Spring-2024,3,2,2,2,Hard to get an appointment with an advisor.,negative
+UF00537,ST0289,Spring-2026,3,3,2,4,Advising was fine.,positive
+UF00538,ST0290,Fall-2025,4,4,4,4,,positive
+UF00539,ST0290,Fall-2026,5,5,5,5,Campus facilities are good.,positive
+UF00540,ST0290,Spring-2026,5,5,4,5,Campus facilities are good.,positive
+UF00541,ST0291,Fall-2023,3,4,2,2,,negative
+UF00542,ST0291,Spring-2024,4,4,3,4,,positive
+UF00543,ST0293,Fall-2025,5,5,3,5,Advisors answered my questions clearly.,positive
+UF00544,ST0293,Fall-2026,3,4,4,4,Facilities are acceptable.,positive
+UF00545,ST0293,Spring-2025,3,3,3,3,,neutral
+UF00546,ST0294,Fall-2024,3,4,4,4,,positive
+UF00547,ST0294,Fall-2025,4,4,4,4,The labs and study areas are well equipped.,positive
+UF00548,ST0294,Fall-2026,3,3,4,4,,positive
+UF00549,ST0294,Spring-2025,4,3,3,4,Campus facilities are good.,positive
+UF00550,ST0295,Fall-2023,5,5,5,4,,positive
+UF00551,ST0295,Fall-2024,4,4,4,4,,positive
+UF00552,ST0295,Fall-2026,4,3,4,3,Course registration was smooth and easy.,neutral
+UF00553,ST0295,Spring-2025,1,2,2,1,Advising was not helpful.,negative
+UF00554,ST0296,Fall-2025,4,3,5,4,The labs and study areas are well equipped.,positive
+UF00555,ST0296,Spring-2025,5,5,5,5,Campus facilities are good.,positive
+UF00556,ST0296,Spring-2026,5,5,5,5,The labs and study areas are well equipped.,positive
+UF00557,ST0297,Fall-2024,3,4,3,4,Facilities are acceptable.,positive
+UF00558,ST0297,Fall-2026,4,3,4,4,The registration system worked well.,positive
+UF00559,ST0298,Fall-2024,3,4,3,3,Academic advising was helpful.,neutral
+UF00560,ST0298,Fall-2025,3,4,4,4,Facilities are acceptable.,positive
+UF00561,ST0299,Fall-2025,3,3,3,3,Registration was okay.,neutral
+UF00562,ST0299,Fall-2026,3,4,4,4,The registration system worked well.,positive
+UF00563,ST0299,Spring-2026,3,4,5,4,,positive
+UF00564,ST0300,Fall-2026,3,3,3,3,,neutral
+UF00565,ST0301,Fall-2024,1,2,3,2,Registration was okay.,negative
+UF00566,ST0301,Spring-2026,2,3,2,2,Advising was fine.,negative
+UF00567,ST0302,Fall-2026,4,4,4,4,Advisors answered my questions clearly.,positive
+UF00568,ST0305,Fall-2024,5,5,5,5,Advisors answered my questions clearly.,positive
+UF00569,ST0305,Spring-2025,4,3,5,4,Advising was fine.,positive
+UF00570,ST0306,Fall-2024,3,3,3,3,,neutral
+UF00571,ST0306,Fall-2025,3,3,2,3,Advising was fine.,neutral
+UF00572,ST0306,Spring-2024,5,5,5,5,Course registration was smooth and easy.,positive
+UF00573,ST0306,Spring-2026,3,4,4,3,Advisors answered my questions clearly.,neutral
+UF00574,ST0307,Fall-2026,5,5,4,5,,positive
+UF00575,ST0309,Fall-2026,4,4,5,4,The registration system worked well.,positive
+UF00576,ST0310,Fall-2025,4,4,4,4,The registration system worked well.,positive
+UF00577,ST0310,Spring-2026,4,4,5,4,,positive
+UF00578,ST0311,Fall-2024,3,3,3,3,,neutral
+UF00579,ST0311,Fall-2025,3,4,5,4,Facilities are acceptable.,positive
+UF00580,ST0311,Spring-2025,4,3,3,3,Campus facilities are good.,neutral
+UF00581,ST0311,Spring-2026,3,4,4,4,Facilities are acceptable.,positive
+UF00582,ST0312,Fall-2025,5,4,5,4,Campus facilities are good.,positive
+UF00583,ST0312,Spring-2026,4,4,3,4,The labs and study areas are well equipped.,positive
+UF00584,ST0314,Fall-2023,4,4,3,4,Registration was okay.,positive
+UF00585,ST0314,Fall-2024,4,3,4,3,,neutral
+UF00586,ST0314,Fall-2026,3,4,3,3,Registration was okay.,neutral
+UF00587,ST0314,Spring-2024,4,3,4,4,,positive
+UF00588,ST0314,Spring-2025,2,3,2,2,Facilities are crowded and need maintenance.,negative
+UF00589,ST0314,Spring-2026,2,3,3,2,Registration was okay.,negative
+UF00590,ST0315,Fall-2026,3,3,3,3,Advising was fine.,neutral
+UF00591,ST0315,Spring-2025,3,2,2,2,Advising was not helpful.,negative
+UF00592,ST0315,Spring-2026,3,2,4,3,,neutral
+UF00593,ST0317,Fall-2026,2,4,3,3,,neutral
+UF00594,ST0317,Spring-2026,2,1,2,2,Advising was not helpful.,negative
+UF00595,ST0319,Fall-2025,4,3,4,4,,positive
+UF00596,ST0319,Fall-2026,5,4,4,4,Campus facilities are good.,positive
+UF00597,ST0320,Fall-2023,5,5,5,5,,positive
+UF00598,ST0320,Fall-2025,3,3,2,3,Registration was confusing and I faced schedule conflicts.,neutral
+UF00599,ST0320,Spring-2024,2,2,3,3,,neutral
+UF00600,ST0320,Spring-2025,3,3,4,3,,neutral
+UF00601,ST0320,Spring-2026,4,4,4,4,Course registration was smooth and easy.,positive
+UF00602,ST0321,Fall-2024,5,5,4,5,The labs and study areas are well equipped.,positive
+UF00603,ST0321,Spring-2024,4,5,4,5,Campus facilities are good.,positive
+UF00604,ST0321,Spring-2025,3,3,2,3,,neutral
+UF00605,ST0322,Spring-2025,3,4,5,4,Academic advising was helpful.,positive
+UF00606,ST0322,Spring-2026,5,3,5,5,,positive
+UF00607,ST0324,Fall-2026,3,4,4,3,,neutral
+UF00608,ST0324,Spring-2026,4,4,5,4,,positive
+UF00609,ST0326,Fall-2024,5,5,4,4,Course registration was smooth and easy.,positive
+UF00610,ST0326,Fall-2025,5,3,3,4,,positive
+UF00611,ST0326,Spring-2024,3,4,5,4,Facilities are acceptable.,positive
+UF00612,ST0326,Spring-2026,5,4,4,5,Course registration was smooth and easy.,positive
+UF00613,ST0328,Fall-2026,4,4,4,4,,positive
+UF00614,ST0329,Fall-2024,4,4,4,4,The registration system worked well.,positive
+UF00615,ST0329,Fall-2026,3,3,4,4,The registration system worked well.,positive
+UF00616,ST0329,Spring-2024,4,5,3,4,Registration was okay.,positive
+UF00617,ST0329,Spring-2026,5,5,4,5,,positive
+UF00618,ST0330,Fall-2026,4,3,4,3,,neutral
+UF00619,ST0331,Fall-2025,5,4,4,5,Course registration was smooth and easy.,positive
+UF00620,ST0331,Fall-2026,3,4,4,4,,positive
+UF00621,ST0331,Spring-2026,3,3,3,3,Registration was okay.,neutral
+UF00622,ST0332,Fall-2025,4,3,4,4,The labs and study areas are well equipped.,positive
+UF00623,ST0332,Fall-2026,3,2,3,3,,neutral
+UF00624,ST0332,Spring-2026,3,2,2,3,I needed a better way to plan my courses.,neutral
+UF00625,ST0333,Fall-2023,4,4,3,4,Registration was okay.,positive
+UF00626,ST0333,Fall-2025,3,3,5,4,,positive
+UF00627,ST0333,Fall-2026,4,4,4,4,Campus facilities are good.,positive
+UF00628,ST0333,Spring-2025,3,4,4,3,,neutral
+UF00629,ST0333,Spring-2026,3,3,3,3,Registration was okay.,neutral
+UF00630,ST0334,Fall-2025,4,3,4,4,Advising was fine.,positive
+UF00631,ST0334,Fall-2026,3,4,5,4,Facilities are acceptable.,positive
+UF00632,ST0334,Spring-2026,4,3,3,3,,neutral
+UF00633,ST0335,Fall-2026,3,3,4,4,The registration system worked well.,positive
+UF00634,ST0336,Fall-2025,3,5,4,4,Course registration was smooth and easy.,positive
+UF00635,ST0336,Spring-2026,3,4,3,4,Facilities are acceptable.,positive
+UF00636,ST0337,Fall-2025,3,4,3,4,Advisors answered my questions clearly.,positive
+UF00637,ST0338,Fall-2025,4,5,5,5,Course registration was smooth and easy.,positive
+UF00638,ST0339,Fall-2023,5,4,3,4,Registration was okay.,positive
+UF00639,ST0339,Fall-2024,4,4,4,4,The labs and study areas are well equipped.,positive
+UF00640,ST0339,Fall-2025,5,4,4,4,Course registration was smooth and easy.,positive
+UF00641,ST0339,Spring-2025,4,4,5,4,Academic advising was helpful.,positive
+UF00642,ST0340,Fall-2026,5,4,3,4,,positive
+UF00643,ST0341,Fall-2025,5,5,4,4,Academic advising was helpful.,positive
+UF00644,ST0341,Fall-2026,4,4,3,4,Registration was okay.,positive
+UF00645,ST0341,Spring-2024,4,3,3,4,Advising was fine.,positive
+UF00646,ST0342,Fall-2026,3,3,4,3,,neutral
+UF00647,ST0342,Spring-2026,3,3,3,3,,neutral
+UF00648,ST0344,Fall-2024,5,4,4,4,The registration system worked well.,positive
+UF00649,ST0344,Fall-2026,3,3,3,3,Advising was fine.,neutral
+UF00650,ST0344,Spring-2026,3,2,3,3,Hard to get an appointment with an advisor.,neutral
+UF00651,ST0345,Fall-2026,4,4,3,3,Advisors answered my questions clearly.,neutral
+UF00652,ST0346,Fall-2026,3,3,3,3,,neutral
+UF00653,ST0347,Fall-2024,2,4,5,3,Course registration was smooth and easy.,neutral
+UF00654,ST0348,Fall-2026,4,5,5,5,The labs and study areas are well equipped.,positive
+UF00655,ST0348,Spring-2026,5,5,5,5,,positive
+UF00656,ST0349,Fall-2024,3,4,3,3,Facilities are acceptable.,neutral
+UF00657,ST0349,Fall-2026,4,4,4,4,Advisors answered my questions clearly.,positive
+UF00658,ST0350,Fall-2025,2,3,3,3,Registration was okay.,neutral
+UF00659,ST0352,Fall-2024,5,5,3,4,Advisors answered my questions clearly.,positive
+UF00660,ST0352,Fall-2025,5,4,4,4,Course registration was smooth and easy.,positive
+UF00661,ST0352,Spring-2026,4,5,3,4,Registration was okay.,positive
+UF00662,ST0353,Fall-2023,3,3,5,3,Advising was fine.,neutral
+UF00663,ST0353,Fall-2026,3,4,4,4,,positive
+UF00664,ST0353,Spring-2025,5,5,5,5,Advisors answered my questions clearly.,positive
+UF00665,ST0353,Spring-2026,5,5,5,5,,positive
+UF00666,ST0354,Fall-2026,3,3,3,3,Registration was okay.,neutral
+UF00667,ST0355,Fall-2025,4,3,4,3,,neutral
+UF00668,ST0355,Fall-2026,3,3,3,3,Registration was okay.,neutral
+UF00669,ST0356,Fall-2026,4,4,4,4,Campus facilities are good.,positive
+UF00670,ST0356,Spring-2026,3,4,4,4,Advisors answered my questions clearly.,positive
+UF00671,ST0357,Fall-2024,5,3,3,4,Advising was fine.,positive
+UF00672,ST0357,Fall-2025,4,4,5,4,,positive
+UF00673,ST0357,Fall-2026,2,3,3,2,,negative
+UF00674,ST0357,Spring-2026,4,5,3,4,Campus facilities are good.,positive
+UF00675,ST0359,Fall-2026,2,4,4,3,Course registration was smooth and easy.,neutral
+UF00676,ST0360,Fall-2026,2,2,3,3,Registration was okay.,neutral
+UF00677,ST0360,Spring-2026,4,4,4,4,Advisors answered my questions clearly.,positive
+UF00678,ST0361,Fall-2025,4,3,3,3,Campus facilities are good.,neutral
+UF00679,ST0361,Fall-2026,3,3,3,3,,neutral
+UF00680,ST0361,Spring-2025,3,2,2,2,Advising was not helpful.,negative
+UF00681,ST0362,Fall-2024,4,4,4,4,,positive
+UF00682,ST0362,Fall-2025,4,3,4,4,Course registration was smooth and easy.,positive
+UF00683,ST0362,Fall-2026,4,3,3,3,Registration was okay.,neutral
+UF00684,ST0363,Fall-2026,3,3,3,3,Registration was okay.,neutral
+UF00685,ST0364,Fall-2025,4,4,5,4,,positive
+UF00686,ST0365,Spring-2026,4,4,4,4,,positive
+UF00687,ST0369,Fall-2023,4,3,4,3,Campus facilities are good.,neutral
+UF00688,ST0369,Fall-2024,4,4,4,4,,positive
+UF00689,ST0369,Fall-2025,4,2,3,3,,neutral
+UF00690,ST0369,Spring-2024,2,3,3,3,Facilities are crowded and need maintenance.,neutral
+UF00691,ST0369,Spring-2025,2,3,3,3,Registration was okay.,neutral
+UF00692,ST0369,Spring-2026,3,4,4,5,Academic advising was helpful.,positive
+UF00693,ST0370,Fall-2026,3,3,3,3,Registration was okay.,neutral
+UF00694,ST0371,Fall-2023,3,2,3,3,,neutral
+UF00695,ST0372,Fall-2025,3,3,3,3,Facilities are acceptable.,neutral
+UF00696,ST0372,Fall-2026,4,5,5,4,,positive
+UF00697,ST0374,Fall-2025,4,4,5,5,,positive
+UF00698,ST0374,Spring-2026,3,1,2,2,,negative
+UF00699,ST0375,Fall-2025,4,3,3,3,,neutral
+UF00700,ST0375,Fall-2026,4,3,4,3,Campus facilities are good.,neutral
+UF00701,ST0375,Spring-2025,3,2,3,3,Advising was not helpful.,neutral
+UF00702,ST0376,Fall-2024,2,1,1,1,Registration was confusing and I faced schedule conflicts.,negative
+UF00703,ST0376,Spring-2024,4,3,3,3,Advising was fine.,neutral
+UF00704,ST0376,Spring-2025,4,3,3,3,The labs and study areas are well equipped.,neutral
+UF00705,ST0376,Spring-2026,2,3,2,2,,negative
+UF00706,ST0377,Fall-2026,5,4,5,4,Academic advising was helpful.,positive
+UF00707,ST0378,Fall-2026,4,4,4,4,The registration system worked well.,positive
+UF00708,ST0379,Fall-2023,4,4,5,4,Campus facilities are good.,positive
+UF00709,ST0379,Fall-2025,4,3,4,4,Course registration was smooth and easy.,positive
+UF00710,ST0379,Spring-2025,4,4,4,4,Course registration was smooth and easy.,positive
+UF00711,ST0379,Spring-2026,4,5,3,4,Registration was okay.,positive
+UF00712,ST0380,Fall-2026,4,5,4,4,Advisors answered my questions clearly.,positive
+UF00713,ST0381,Fall-2026,4,3,3,3,Advising was fine.,neutral
+UF00714,ST0381,Spring-2024,3,4,2,4,Advisors answered my questions clearly.,positive
+UF00715,ST0381,Spring-2026,3,4,4,4,,positive
+UF00716,ST0382,Fall-2024,4,4,5,5,Campus facilities are good.,positive
+UF00717,ST0382,Fall-2025,2,3,3,2,,negative
+UF00718,ST0383,Fall-2024,4,2,3,4,,positive
+UF00719,ST0383,Fall-2025,3,4,2,3,Advisors answered my questions clearly.,neutral
+UF00720,ST0383,Spring-2025,5,3,4,4,Course registration was smooth and easy.,positive
+UF00721,ST0384,Fall-2023,4,3,4,4,,positive
+UF00722,ST0384,Spring-2024,3,4,3,3,Registration was okay.,neutral
+UF00723,ST0386,Fall-2026,4,4,3,4,,positive
+UF00724,ST0386,Spring-2026,5,3,3,3,,neutral
+UF00725,ST0388,Fall-2025,3,3,4,3,,neutral
+UF00726,ST0388,Spring-2025,3,3,3,3,Facilities are acceptable.,neutral
+UF00727,ST0389,Fall-2023,4,4,4,4,Campus facilities are good.,positive
+UF00728,ST0389,Fall-2026,4,3,3,3,,neutral
+UF00729,ST0389,Spring-2024,4,4,4,4,Academic advising was helpful.,positive
+UF00730,ST0389,Spring-2025,4,3,3,4,Campus facilities are good.,positive
+UF00731,ST0389,Spring-2026,5,4,4,4,Course registration was smooth and easy.,positive
+UF00732,ST0390,Fall-2025,4,3,3,4,,positive
+UF00733,ST0390,Spring-2025,2,3,3,3,Advising was fine.,neutral
+UF00734,ST0391,Spring-2025,3,3,5,3,Course registration was smooth and easy.,neutral
+UF00735,ST0391,Spring-2026,3,4,3,3,,neutral
+UF00736,ST0392,Fall-2025,4,4,5,4,Advisors answered my questions clearly.,positive
+UF00737,ST0392,Fall-2026,4,3,4,3,,neutral
+UF00738,ST0392,Spring-2026,5,4,5,5,Advisors answered my questions clearly.,positive
+UF00739,ST0393,Fall-2023,4,4,4,4,,positive
+UF00740,ST0393,Fall-2024,3,3,3,3,,neutral
+UF00741,ST0393,Spring-2024,3,2,1,2,,negative
+UF00742,ST0394,Fall-2023,4,3,4,3,,neutral
+UF00743,ST0394,Fall-2025,4,4,4,4,Campus facilities are good.,positive
+UF00744,ST0394,Fall-2026,4,4,5,4,The labs and study areas are well equipped.,positive
+UF00745,ST0394,Spring-2025,4,3,4,4,,positive
+UF00746,ST0394,Spring-2026,4,2,3,3,,neutral
+UF00747,ST0395,Fall-2023,4,3,4,4,,positive
+UF00748,ST0395,Fall-2024,3,3,4,3,Facilities are acceptable.,neutral
+UF00749,ST0395,Fall-2025,3,2,2,2,I needed a better way to plan my courses.,negative
+UF00750,ST0395,Spring-2024,1,1,2,1,I needed a better way to plan my courses.,negative
+UF00751,ST0395,Spring-2025,3,4,3,4,,positive
+UF00752,ST0395,Spring-2026,3,2,3,2,,negative
+UF00753,ST0396,Spring-2025,4,3,3,3,Campus facilities are good.,neutral
+UF00754,ST0396,Spring-2026,2,4,2,3,Academic advising was helpful.,neutral
+UF00755,ST0397,Fall-2025,3,2,4,4,Advising was not helpful.,positive
+UF00756,ST0397,Spring-2026,3,3,3,3,Registration was okay.,neutral
+UF00757,ST0398,Fall-2026,3,3,3,3,Facilities are acceptable.,neutral
+UF00758,ST0398,Spring-2024,4,4,4,4,Academic advising was helpful.,positive
+UF00759,ST0398,Spring-2025,3,2,3,3,Facilities are acceptable.,neutral
+UF00760,ST0398,Spring-2026,3,4,3,3,,neutral
+UF00761,ST0399,Fall-2025,3,5,3,4,Registration was okay.,positive
+UF00762,ST0399,Spring-2025,2,3,5,4,Not enough study spaces.,positive
+UF00763,ST0399,Spring-2026,3,1,2,2,I needed a better way to plan my courses.,negative
+UF00764,ST0401,Fall-2026,4,4,3,4,Campus facilities are good.,positive
+UF00765,ST0404,Fall-2026,5,4,4,4,,positive
+UF00766,ST0405,Spring-2026,3,3,2,3,I needed a better way to plan my courses.,neutral
+UF00767,ST0406,Fall-2024,5,4,5,4,,positive
+UF00768,ST0406,Fall-2025,4,5,4,4,Academic advising was helpful.,positive
+UF00769,ST0406,Spring-2025,3,3,4,3,Facilities are acceptable.,neutral
+UF00770,ST0406,Spring-2026,2,2,3,3,Facilities are crowded and need maintenance.,neutral
+UF00771,ST0407,Fall-2024,4,4,4,4,Course registration was smooth and easy.,positive
+UF00772,ST0407,Fall-2026,3,3,3,3,,neutral
+UF00773,ST0408,Spring-2026,4,5,5,5,,positive
+UF00774,ST0409,Fall-2025,3,4,4,4,Facilities are acceptable.,positive
+UF00775,ST0409,Spring-2026,3,4,4,4,,positive
+UF00776,ST0410,Fall-2026,4,4,4,4,,positive
+UF00777,ST0411,Fall-2026,4,5,5,5,The labs and study areas are well equipped.,positive
+UF00778,ST0414,Spring-2026,4,3,5,4,,positive
+UF00779,ST0416,Fall-2024,3,3,4,3,Facilities are acceptable.,neutral
+UF00780,ST0416,Spring-2025,3,3,2,2,,negative
+UF00781,ST0417,Fall-2024,3,4,3,4,Facilities are acceptable.,positive
+UF00782,ST0417,Fall-2026,3,4,2,3,,neutral
+UF00783,ST0417,Spring-2025,3,3,3,3,Advising was fine.,neutral
+UF00784,ST0417,Spring-2026,4,3,3,3,,neutral
+UF00785,ST0418,Fall-2024,2,3,3,3,,neutral
+UF00786,ST0418,Fall-2025,4,3,4,3,Advising was fine.,neutral
+UF00787,ST0418,Fall-2026,4,4,5,4,Advisors answered my questions clearly.,positive
+UF00788,ST0418,Spring-2026,1,3,3,2,Registration was okay.,negative
+UF00789,ST0419,Fall-2026,4,4,3,4,The labs and study areas are well equipped.,positive
+UF00790,ST0420,Fall-2026,4,4,4,4,The labs and study areas are well equipped.,positive
+UF00791,ST0421,Fall-2026,3,3,3,4,Facilities are acceptable.,positive
+UF00792,ST0422,Fall-2024,4,4,4,3,The labs and study areas are well equipped.,neutral
+UF00793,ST0422,Fall-2025,4,4,3,4,Academic advising was helpful.,positive
+UF00794,ST0422,Spring-2026,5,5,4,5,,positive
+UF00795,ST0423,Fall-2023,4,2,4,3,,neutral
+UF00796,ST0423,Fall-2025,4,5,4,4,The registration system worked well.,positive
+UF00797,ST0423,Fall-2026,4,4,3,4,Advisors answered my questions clearly.,positive
+UF00798,ST0424,Fall-2024,2,2,4,2,Facilities are crowded and need maintenance.,negative
+UF00799,ST0424,Fall-2025,4,4,4,4,Campus facilities are good.,positive
+UF00800,ST0424,Fall-2026,4,3,3,3,Registration was okay.,neutral
+UF00801,ST0424,Spring-2024,4,5,5,4,The registration system worked well.,positive
+UF00802,ST0425,Fall-2026,3,3,3,3,,neutral
+UF00803,ST0426,Fall-2026,3,5,2,3,Facilities are acceptable.,neutral
+UF00804,ST0426,Spring-2026,5,4,5,4,The registration system worked well.,positive
+UF00805,ST0427,Spring-2026,3,3,2,3,Advising was fine.,neutral
+UF00806,ST0428,Fall-2024,3,3,2,3,,neutral
+UF00807,ST0428,Fall-2025,1,2,2,2,Not enough study spaces.,negative
+UF00808,ST0428,Fall-2026,2,2,2,2,I needed a better way to plan my courses.,negative
+UF00809,ST0428,Spring-2026,4,3,3,3,Registration was okay.,neutral
+UF00810,ST0429,Fall-2026,4,5,4,4,,positive
+UF00811,ST0431,Fall-2024,4,4,5,4,Academic advising was helpful.,positive
+UF00812,ST0431,Fall-2025,4,3,3,4,Campus facilities are good.,positive
+UF00813,ST0431,Fall-2026,5,4,4,4,,positive
+UF00814,ST0431,Spring-2024,5,5,5,5,Advisors answered my questions clearly.,positive
+UF00815,ST0431,Spring-2025,5,4,3,4,,positive
+UF00816,ST0431,Spring-2026,3,4,4,4,,positive
+UF00817,ST0432,Fall-2026,3,3,5,4,Advising was fine.,positive
+UF00818,ST0433,Fall-2024,2,2,2,3,Advising was not helpful.,neutral
+UF00819,ST0433,Fall-2025,3,2,3,3,,neutral
+UF00820,ST0433,Spring-2026,3,2,3,3,Facilities are acceptable.,neutral
+UF00821,ST0434,Fall-2026,4,4,4,4,The labs and study areas are well equipped.,positive
+UF00822,ST0435,Fall-2026,3,3,4,3,,neutral
+UF00823,ST0437,Fall-2024,2,3,3,3,Advising was fine.,neutral
+UF00824,ST0437,Fall-2026,4,4,4,4,,positive
+UF00825,ST0437,Spring-2025,3,3,2,2,Facilities are acceptable.,negative
+UF00826,ST0437,Spring-2026,3,3,3,3,Advising was fine.,neutral
+UF00827,ST0438,Spring-2025,3,4,5,4,Facilities are acceptable.,positive
+UF00828,ST0438,Spring-2026,5,4,3,4,,positive
+UF00829,ST0439,Fall-2025,4,4,4,4,Academic advising was helpful.,positive
+UF00830,ST0439,Spring-2026,4,4,5,4,The registration system worked well.,positive
+UF00831,ST0440,Fall-2023,2,3,3,2,,negative
+UF00832,ST0440,Fall-2024,4,3,5,4,Advising was fine.,positive
+UF00833,ST0440,Fall-2025,4,4,2,3,Academic advising was helpful.,neutral
+UF00834,ST0440,Spring-2024,5,4,4,4,Academic advising was helpful.,positive
+UF00835,ST0440,Spring-2025,4,3,3,4,,positive
+UF00836,ST0441,Fall-2024,3,4,4,4,Facilities are acceptable.,positive
+UF00837,ST0441,Fall-2026,3,2,2,2,Facilities are acceptable.,negative
+UF00838,ST0441,Spring-2026,2,5,3,3,Facilities are crowded and need maintenance.,neutral
+UF00839,ST0442,Spring-2026,2,3,3,3,,neutral
+UF00840,ST0443,Spring-2026,3,3,3,3,Facilities are acceptable.,neutral
+UF00841,ST0444,Fall-2025,4,5,4,4,,positive
+UF00842,ST0444,Fall-2026,3,4,3,3,Registration was okay.,neutral
+UF00843,ST0444,Spring-2026,3,3,3,3,Registration was okay.,neutral
+UF00844,ST0445,Fall-2023,4,4,4,4,The registration system worked well.,positive
+UF00845,ST0445,Fall-2024,5,5,4,5,,positive
+UF00846,ST0445,Fall-2025,5,5,3,4,,positive
+UF00847,ST0445,Fall-2026,4,3,5,4,Course registration was smooth and easy.,positive
+UF00848,ST0445,Spring-2025,2,3,3,2,Facilities are crowded and need maintenance.,negative
+UF00849,ST0446,Fall-2023,4,4,3,4,Academic advising was helpful.,positive
+UF00850,ST0446,Fall-2024,3,3,5,4,,positive
+UF00851,ST0446,Spring-2024,3,3,3,3,Registration was okay.,neutral
+UF00852,ST0446,Spring-2025,4,3,3,4,,positive
+UF00853,ST0446,Spring-2026,2,2,2,2,Registration was confusing and I faced schedule conflicts.,negative
+UF00854,ST0447,Fall-2025,3,2,2,2,Advising was not helpful.,negative
+UF00855,ST0447,Fall-2026,2,1,1,2,Advising was not helpful.,negative
+UF00856,ST0448,Fall-2024,3,2,3,3,,neutral
+UF00857,ST0448,Fall-2025,2,2,2,2,Not enough study spaces.,negative
+UF00858,ST0448,Spring-2026,4,4,3,4,,positive
+UF00859,ST0449,Fall-2025,4,3,3,4,,positive
+UF00860,ST0449,Fall-2026,3,4,4,4,Advisors answered my questions clearly.,positive
+UF00861,ST0450,Fall-2026,2,3,3,3,Facilities are crowded and need maintenance.,neutral
+UF00862,ST0451,Fall-2023,4,4,2,3,I needed a better way to plan my courses.,neutral
+UF00863,ST0451,Spring-2025,4,3,3,3,,neutral
+UF00864,ST0451,Spring-2026,4,3,3,3,,neutral
+UF00865,ST0452,Fall-2026,2,4,4,3,Academic advising was helpful.,neutral
+UF00866,ST0453,Spring-2025,3,4,4,3,,neutral
+UF00867,ST0455,Fall-2025,4,4,4,4,Advisors answered my questions clearly.,positive
+UF00868,ST0457,Spring-2025,2,4,2,3,Not enough study spaces.,neutral
+UF00869,ST0458,Fall-2026,3,4,3,3,Advisors answered my questions clearly.,neutral
+UF00870,ST0458,Spring-2025,5,4,3,4,,positive
+UF00871,ST0458,Spring-2026,4,4,3,4,Campus facilities are good.,positive
+UF00872,ST0459,Fall-2025,3,3,2,3,I needed a better way to plan my courses.,neutral
+UF00873,ST0460,Fall-2025,3,3,4,3,,neutral
+UF00874,ST0460,Fall-2026,3,3,3,4,Advising was fine.,positive
+UF00875,ST0460,Spring-2025,3,3,3,3,Registration was okay.,neutral
+UF00876,ST0462,Fall-2024,3,3,3,3,Registration was okay.,neutral
+UF00877,ST0462,Fall-2025,2,3,2,2,I needed a better way to plan my courses.,negative
+UF00878,ST0462,Spring-2025,4,3,2,3,Registration was confusing and I faced schedule conflicts.,neutral
+UF00879,ST0463,Fall-2024,3,4,2,3,Academic advising was helpful.,neutral
+UF00880,ST0464,Fall-2025,1,3,3,2,Advising was fine.,negative
+UF00881,ST0466,Fall-2024,3,2,3,3,,neutral
+UF00882,ST0466,Fall-2025,4,3,3,3,,neutral
+UF00883,ST0466,Spring-2026,3,3,2,2,Facilities are acceptable.,negative
+UF00884,ST0467,Fall-2026,2,2,2,2,Not enough study spaces.,negative
+UF00885,ST0469,Fall-2025,3,3,3,3,Advising was fine.,neutral
+UF00886,ST0469,Fall-2026,3,3,3,3,Facilities are acceptable.,neutral
+UF00887,ST0471,Fall-2024,3,4,4,4,Facilities are acceptable.,positive
+UF00888,ST0471,Fall-2026,5,4,4,4,,positive
+UF00889,ST0471,Spring-2025,4,3,5,4,Advising was fine.,positive
+UF00890,ST0471,Spring-2026,4,3,3,3,Registration was okay.,neutral
+UF00891,ST0472,Fall-2026,4,3,3,3,Advising was fine.,neutral
+UF00892,ST0473,Fall-2025,5,4,5,5,,positive
+UF00893,ST0473,Spring-2025,4,2,3,3,,neutral
+UF00894,ST0474,Fall-2023,5,5,4,5,Academic advising was helpful.,positive
+UF00895,ST0474,Fall-2024,4,4,4,4,Campus facilities are good.,positive
+UF00896,ST0474,Fall-2025,5,4,5,5,The labs and study areas are well equipped.,positive
+UF00897,ST0474,Spring-2024,4,4,4,4,The labs and study areas are well equipped.,positive
+UF00898,ST0474,Spring-2025,5,3,5,4,,positive
+UF00899,ST0475,Fall-2023,3,3,4,3,The registration system worked well.,neutral
+UF00900,ST0475,Fall-2025,3,2,1,2,Hard to get an appointment with an advisor.,negative
+UF00901,ST0476,Spring-2026,2,3,3,2,Advising was fine.,negative
+UF00902,ST0477,Fall-2025,3,3,3,4,,positive
+UF00903,ST0477,Fall-2026,5,5,5,5,,positive
+UF00904,ST0478,Spring-2026,2,2,2,2,,negative
+UF00905,ST0481,Fall-2025,4,3,2,3,The labs and study areas are well equipped.,neutral
+UF00906,ST0483,Fall-2024,2,3,3,2,,negative
+UF00907,ST0483,Fall-2025,3,3,3,3,,neutral
+UF00908,ST0483,Spring-2026,2,3,3,3,,neutral
+UF00909,ST0484,Fall-2024,5,4,4,5,Academic advising was helpful.,positive
+UF00910,ST0484,Fall-2026,4,4,4,4,Course registration was smooth and easy.,positive
+UF00911,ST0484,Spring-2024,3,4,4,3,Facilities are acceptable.,neutral
+UF00912,ST0484,Spring-2026,4,3,4,4,,positive
+UF00913,ST0485,Fall-2026,3,4,4,4,Facilities are acceptable.,positive
+UF00914,ST0486,Fall-2026,4,3,4,4,,positive
+UF00915,ST0488,Spring-2026,4,5,5,4,,positive
+UF00916,ST0489,Fall-2024,4,3,4,4,The labs and study areas are well equipped.,positive
+UF00917,ST0489,Fall-2025,3,3,3,3,Advising was fine.,neutral
+UF00918,ST0489,Spring-2025,5,5,5,5,,positive
+UF00919,ST0489,Spring-2026,5,4,5,5,Campus facilities are good.,positive
+UF00920,ST0490,Spring-2026,3,4,4,4,Facilities are acceptable.,positive
+UF00921,ST0491,Spring-2025,4,4,3,3,,neutral
+UF00922,ST0491,Spring-2026,5,5,4,4,The registration system worked well.,positive
+UF00923,ST0492,Fall-2023,3,3,3,3,Facilities are acceptable.,neutral
+UF00924,ST0492,Fall-2025,3,3,3,3,Facilities are acceptable.,neutral
+UF00925,ST0492,Spring-2024,3,3,3,3,Advising was fine.,neutral
+UF00926,ST0492,Spring-2025,3,4,4,3,,neutral
+UF00927,ST0492,Spring-2026,3,4,2,3,Advisors answered my questions clearly.,neutral
+UF00928,ST0493,Fall-2026,4,2,4,3,Campus facilities are good.,neutral
+UF00929,ST0495,Spring-2024,2,3,3,3,Facilities are crowded and need maintenance.,neutral
+UF00930,ST0496,Fall-2026,4,4,4,4,,positive
+UF00931,ST0497,Fall-2026,3,4,5,4,Facilities are acceptable.,positive
+UF00932,ST0498,Fall-2024,4,5,5,5,Advisors answered my questions clearly.,positive
+UF00933,ST0498,Spring-2025,3,3,3,3,,neutral
+UF00934,ST0498,Spring-2026,2,2,3,2,Registration was okay.,negative
+UF00935,ST0500,Fall-2026,4,4,4,4,Course registration was smooth and easy.,positive
+UF00936,ST0501,Fall-2026,4,4,4,4,Campus facilities are good.,positive
+UF00937,ST0502,Fall-2024,2,2,2,2,Registration was confusing and I faced schedule conflicts.,negative
+UF00938,ST0503,Fall-2026,4,4,5,4,Campus facilities are good.,positive
+UF00939,ST0504,Spring-2026,4,4,3,3,Campus facilities are good.,neutral
+UF00940,ST0505,Fall-2023,4,4,4,4,The labs and study areas are well equipped.,positive
+UF00941,ST0505,Spring-2024,3,4,3,3,Facilities are acceptable.,neutral
+UF00942,ST0505,Spring-2025,3,3,4,4,,positive
+UF00943,ST0506,Fall-2025,2,2,3,2,Facilities are crowded and need maintenance.,negative
+UF00944,ST0506,Spring-2024,3,4,4,4,,positive
+UF00945,ST0506,Spring-2026,2,4,2,3,Facilities are crowded and need maintenance.,neutral
+UF00946,ST0508,Fall-2025,4,4,5,4,Advisors answered my questions clearly.,positive
+UF00947,ST0508,Spring-2025,3,4,4,4,Advisors answered my questions clearly.,positive
+UF00948,ST0510,Fall-2024,3,2,3,3,Registration was okay.,neutral
+UF00949,ST0510,Spring-2026,4,3,4,3,The registration system worked well.,neutral
+UF00950,ST0511,Fall-2023,3,3,4,3,Facilities are acceptable.,neutral
+UF00951,ST0511,Fall-2025,4,3,5,4,,positive
+UF00952,ST0511,Fall-2026,3,4,3,3,,neutral
+UF00953,ST0512,Fall-2026,2,3,3,3,Advising was fine.,neutral
+UF00954,ST0513,Fall-2026,2,3,3,3,Not enough study spaces.,neutral
+UF00955,ST0514,Fall-2024,4,3,4,3,Campus facilities are good.,neutral
+UF00956,ST0514,Spring-2025,3,4,3,3,,neutral
+UF00957,ST0515,Fall-2026,4,4,4,4,Academic advising was helpful.,positive
+UF00958,ST0515,Spring-2026,3,3,4,3,The registration system worked well.,neutral
+UF00959,ST0516,Fall-2026,3,3,2,3,,neutral
+UF00960,ST0517,Fall-2026,4,3,3,3,Campus facilities are good.,neutral
+UF00961,ST0518,Fall-2026,4,4,5,4,Academic advising was helpful.,positive
+UF00962,ST0519,Fall-2025,4,4,3,4,Academic advising was helpful.,positive
+UF00963,ST0519,Fall-2026,2,1,2,1,,negative
+UF00964,ST0519,Spring-2025,4,4,3,3,Registration was okay.,neutral
+UF00965,ST0519,Spring-2026,3,4,3,3,Academic advising was helpful.,neutral
+UF00966,ST0521,Fall-2025,2,3,3,3,,neutral
+UF00967,ST0521,Fall-2026,4,3,3,3,,neutral
+UF00968,ST0521,Spring-2026,3,3,3,3,Facilities are acceptable.,neutral
+UF00969,ST0522,Fall-2026,4,4,2,4,,positive
+UF00970,ST0523,Fall-2026,3,3,3,3,Advising was fine.,neutral
+UF00971,ST0524,Fall-2023,3,3,3,3,Facilities are acceptable.,neutral
+UF00972,ST0524,Fall-2024,4,2,5,4,,positive
+UF00973,ST0524,Fall-2025,3,4,4,4,Advisors answered my questions clearly.,positive
+UF00974,ST0524,Fall-2026,3,3,2,3,,neutral
+UF00975,ST0524,Spring-2024,3,3,3,4,,positive
+UF00976,ST0525,Fall-2026,4,4,3,3,Registration was okay.,neutral
+UF00977,ST0526,Fall-2025,2,2,1,2,,negative
+UF00978,ST0527,Fall-2024,3,3,3,3,,neutral
+UF00979,ST0527,Fall-2026,4,3,4,3,The registration system worked well.,neutral
+UF00980,ST0527,Spring-2025,2,4,3,3,Facilities are crowded and need maintenance.,neutral
+UF00981,ST0528,Fall-2026,3,4,4,4,Academic advising was helpful.,positive
+UF00982,ST0528,Spring-2026,3,4,3,3,Advisors answered my questions clearly.,neutral
+UF00983,ST0531,Fall-2026,3,3,4,3,Course registration was smooth and easy.,neutral
+UF00984,ST0533,Spring-2026,4,4,4,4,The labs and study areas are well equipped.,positive
+UF00985,ST0534,Fall-2024,4,2,4,3,The labs and study areas are well equipped.,neutral
+UF00986,ST0534,Spring-2025,3,3,4,4,The registration system worked well.,positive
+UF00987,ST0535,Spring-2026,2,3,3,3,Not enough study spaces.,neutral
+UF00988,ST0537,Fall-2026,2,3,3,3,Advising was fine.,neutral
+UF00989,ST0537,Spring-2025,3,3,3,3,Registration was okay.,neutral
+UF00990,ST0537,Spring-2026,3,5,3,3,Academic advising was helpful.,neutral
+UF00991,ST0538,Fall-2026,2,3,5,3,The registration system worked well.,neutral
+UF00992,ST0539,Fall-2024,4,4,3,4,Academic advising was helpful.,positive
+UF00993,ST0539,Spring-2025,5,5,4,5,Campus facilities are good.,positive
+UF00994,ST0539,Spring-2026,4,4,4,4,The labs and study areas are well equipped.,positive
+UF00995,ST0540,Fall-2024,4,5,5,4,,positive
+UF00996,ST0540,Fall-2025,5,5,4,5,Advisors answered my questions clearly.,positive
+UF00997,ST0541,Fall-2025,3,3,3,3,Registration was okay.,neutral
+UF00998,ST0541,Fall-2026,5,3,4,4,The registration system worked well.,positive
+UF00999,ST0542,Fall-2023,3,2,3,3,,neutral
+UF01000,ST0542,Fall-2024,5,4,5,4,The labs and study areas are well equipped.,positive
+UF01001,ST0542,Fall-2025,4,2,3,3,The labs and study areas are well equipped.,neutral
+UF01002,ST0542,Fall-2026,3,2,2,2,Advising was not helpful.,negative
+UF01003,ST0542,Spring-2024,3,3,3,3,,neutral
+UF01004,ST0542,Spring-2025,3,3,2,3,Facilities are acceptable.,neutral
+UF01005,ST0542,Spring-2026,4,3,4,3,Advising was fine.,neutral
+UF01006,ST0544,Fall-2026,3,4,4,4,,positive
+UF01007,ST0544,Spring-2026,4,4,4,4,,positive
+UF01008,ST0545,Fall-2026,3,4,5,4,Facilities are acceptable.,positive
+UF01009,ST0547,Fall-2024,3,4,4,4,Advisors answered my questions clearly.,positive
+UF01010,ST0547,Spring-2025,2,3,1,2,,negative
+UF01011,ST0547,Spring-2026,4,3,5,4,Advising was fine.,positive
+UF01012,ST0548,Fall-2023,4,4,4,4,Course registration was smooth and easy.,positive
+UF01013,ST0548,Fall-2024,3,5,5,4,Course registration was smooth and easy.,positive
+UF01014,ST0548,Fall-2026,4,3,4,3,The registration system worked well.,neutral
+UF01015,ST0548,Spring-2024,4,4,4,4,Advisors answered my questions clearly.,positive
+UF01016,ST0548,Spring-2025,3,4,3,4,Registration was okay.,positive
+UF01017,ST0548,Spring-2026,4,5,4,4,,positive
+UF01018,ST0549,Fall-2025,5,4,5,5,Course registration was smooth and easy.,positive
+UF01019,ST0549,Fall-2026,5,4,3,4,Academic advising was helpful.,positive
+UF01020,ST0550,Spring-2026,2,2,4,2,Facilities are crowded and need maintenance.,negative
+UF01021,ST0551,Fall-2024,4,2,3,3,,neutral
+UF01022,ST0551,Fall-2026,4,3,4,4,,positive
+UF01023,ST0554,Fall-2024,2,4,3,2,Registration was okay.,negative
+UF01024,ST0554,Fall-2026,5,4,4,4,Course registration was smooth and easy.,positive
+UF01025,ST0554,Spring-2025,4,5,4,4,The labs and study areas are well equipped.,positive
+UF01026,ST0556,Fall-2023,4,4,3,3,Registration was okay.,neutral
+UF01027,ST0556,Fall-2024,4,5,4,4,The registration system worked well.,positive
+UF01028,ST0556,Fall-2025,4,4,4,5,,positive
+UF01029,ST0556,Fall-2026,5,4,5,4,,positive
+UF01030,ST0556,Spring-2024,5,5,5,4,Course registration was smooth and easy.,positive
+UF01031,ST0556,Spring-2025,4,5,4,4,Advisors answered my questions clearly.,positive
+UF01032,ST0556,Spring-2026,3,4,4,4,Course registration was smooth and easy.,positive
+UF01033,ST0559,Fall-2025,5,4,3,4,,positive
+UF01034,ST0559,Fall-2026,3,4,3,3,Advisors answered my questions clearly.,neutral
+UF01035,ST0560,Fall-2025,3,2,4,3,Advising was not helpful.,neutral
+UF01036,ST0561,Fall-2023,3,3,4,3,Advising was fine.,neutral
+UF01037,ST0561,Fall-2025,2,3,3,3,,neutral
+UF01038,ST0561,Spring-2024,5,5,5,5,Academic advising was helpful.,positive
+UF01039,ST0561,Spring-2025,3,5,3,4,,positive
+UF01040,ST0562,Fall-2024,3,3,4,4,Advising was fine.,positive
+UF01041,ST0562,Spring-2026,4,3,5,5,Advising was fine.,positive
+UF01042,ST0563,Fall-2025,4,4,3,3,Academic advising was helpful.,neutral
+UF01043,ST0563,Fall-2026,3,3,4,3,,neutral
+UF01044,ST0563,Spring-2026,5,5,2,4,Campus facilities are good.,positive
+UF01045,ST0564,Fall-2026,4,4,4,4,Advisors answered my questions clearly.,positive
+UF01046,ST0567,Fall-2026,3,3,3,3,Facilities are acceptable.,neutral
+UF01047,ST0568,Fall-2025,3,4,4,4,Facilities are acceptable.,positive
+UF01048,ST0568,Fall-2026,3,4,4,4,,positive
+UF01049,ST0569,Fall-2026,5,5,5,5,Advisors answered my questions clearly.,positive
+UF01050,ST0570,Fall-2023,4,4,3,4,Registration was okay.,positive
+UF01051,ST0570,Spring-2024,5,3,5,4,Advising was fine.,positive
+UF01052,ST0570,Spring-2025,4,3,3,3,Advising was fine.,neutral
+UF01053,ST0570,Spring-2026,3,3,2,3,,neutral
+UF01054,ST0575,Fall-2023,3,3,3,3,Advising was fine.,neutral
+UF01055,ST0575,Fall-2024,3,4,3,3,Academic advising was helpful.,neutral
+UF01056,ST0575,Fall-2025,4,4,4,3,Campus facilities are good.,neutral
+UF01057,ST0575,Fall-2026,5,4,4,4,Course registration was smooth and easy.,positive
+UF01058,ST0575,Spring-2024,3,3,5,3,Advising was fine.,neutral
+UF01059,ST0575,Spring-2025,2,2,3,2,Hard to get an appointment with an advisor.,negative
+UF01060,ST0575,Spring-2026,2,2,4,2,Course registration was smooth and easy.,negative
+UF01061,ST0578,Fall-2024,5,5,5,5,Course registration was smooth and easy.,positive
+UF01062,ST0578,Fall-2025,5,4,5,5,,positive
+UF01063,ST0578,Spring-2025,3,4,5,4,,positive
+UF01064,ST0581,Fall-2026,4,4,4,4,Course registration was smooth and easy.,positive
+UF01065,ST0582,Fall-2026,5,4,4,5,The labs and study areas are well equipped.,positive
+UF01066,ST0583,Fall-2025,5,4,3,4,Academic advising was helpful.,positive
+UF01067,ST0583,Fall-2026,4,4,4,4,Course registration was smooth and easy.,positive
+UF01068,ST0583,Spring-2025,4,4,4,4,,positive
+UF01069,ST0583,Spring-2026,3,2,2,3,Advising was not helpful.,neutral
+UF01070,ST0584,Fall-2023,2,2,1,2,Not enough study spaces.,negative
+UF01071,ST0584,Fall-2026,3,3,4,3,Course registration was smooth and easy.,neutral
+UF01072,ST0584,Spring-2024,5,3,5,5,Advising was fine.,positive
+UF01073,ST0585,Fall-2025,3,5,4,4,Facilities are acceptable.,positive
+UF01074,ST0586,Spring-2025,4,3,4,4,Advising was fine.,positive
+UF01075,ST0586,Spring-2026,4,2,4,4,Campus facilities are good.,positive
+UF01076,ST0587,Fall-2023,4,3,4,4,Advising was fine.,positive
+UF01077,ST0587,Fall-2024,4,3,3,3,Campus facilities are good.,neutral
+UF01078,ST0587,Fall-2026,4,4,4,4,The labs and study areas are well equipped.,positive
+UF01079,ST0587,Spring-2026,3,3,4,3,Facilities are acceptable.,neutral
+UF01080,ST0588,Fall-2023,3,3,4,3,,neutral
+UF01081,ST0588,Fall-2025,4,4,4,4,,positive
+UF01082,ST0588,Fall-2026,2,3,3,3,,neutral
+UF01083,ST0588,Spring-2024,4,2,3,3,The labs and study areas are well equipped.,neutral
+UF01084,ST0589,Fall-2025,3,4,4,3,,neutral
+UF01085,ST0591,Fall-2025,3,3,3,3,Advising was fine.,neutral
+UF01086,ST0591,Fall-2026,2,2,2,2,Facilities are crowded and need maintenance.,negative
+UF01087,ST0591,Spring-2025,3,4,3,4,,positive
+UF01088,ST0591,Spring-2026,3,2,4,3,Course registration was smooth and easy.,neutral
+UF01089,ST0592,Fall-2025,2,3,3,2,Registration was okay.,negative
+UF01090,ST0592,Spring-2026,1,3,3,3,Registration was okay.,neutral
+UF01091,ST0593,Spring-2026,4,4,3,4,Academic advising was helpful.,positive
+UF01092,ST0594,Fall-2024,3,3,3,3,Advising was fine.,neutral
+UF01093,ST0594,Fall-2026,4,2,3,3,,neutral
+UF01094,ST0594,Spring-2025,4,4,3,3,Registration was okay.,neutral
+UF01095,ST0594,Spring-2026,1,3,3,2,Not enough study spaces.,negative
+UF01096,ST0595,Fall-2024,5,4,4,4,Campus facilities are good.,positive
+UF01097,ST0595,Fall-2026,3,2,2,2,I needed a better way to plan my courses.,negative
+UF01098,ST0595,Spring-2026,3,4,4,4,,positive
+UF01099,ST0596,Fall-2025,3,3,3,3,,neutral
+UF01100,ST0596,Spring-2025,2,3,2,2,I needed a better way to plan my courses.,negative
+UF01101,ST0597,Fall-2026,2,2,1,1,Not enough study spaces.,negative
+UF01102,ST0598,Fall-2025,3,3,4,3,Course registration was smooth and easy.,neutral
+UF01103,ST0598,Fall-2026,4,3,3,3,Registration was okay.,neutral
+UF01104,ST0598,Spring-2026,3,2,3,4,Advising was not helpful.,positive
+UF01105,ST0600,Fall-2024,4,4,4,4,Advisors answered my questions clearly.,positive
+UF01106,ST0600,Spring-2025,4,3,5,4,Campus facilities are good.,positive
+UF01107,ST0601,Fall-2023,3,2,3,2,Advising was not helpful.,negative
+UF01108,ST0601,Fall-2025,3,2,2,2,Facilities are acceptable.,negative
+UF01109,ST0601,Spring-2025,3,3,2,2,Registration was confusing and I faced schedule conflicts.,negative
+UF01110,ST0601,Spring-2026,3,2,2,2,Facilities are acceptable.,negative
+UF01111,ST0602,Fall-2026,3,3,3,3,,neutral
+UF01112,ST0604,Fall-2024,4,3,4,4,,positive
+UF01113,ST0604,Spring-2025,3,3,3,3,,neutral
+UF01114,ST0605,Fall-2023,2,2,3,3,Hard to get an appointment with an advisor.,neutral
+UF01115,ST0605,Fall-2025,3,3,2,2,Facilities are acceptable.,negative
+UF01116,ST0605,Spring-2024,4,3,3,3,Advising was fine.,neutral
+UF01117,ST0605,Spring-2026,3,2,3,2,Facilities are acceptable.,negative
+UF01118,ST0607,Fall-2023,4,3,5,3,,neutral
+UF01119,ST0607,Fall-2025,2,2,3,2,Hard to get an appointment with an advisor.,negative
+UF01120,ST0607,Fall-2026,3,3,4,4,,positive
+UF01121,ST0607,Spring-2025,3,3,3,4,Registration was okay.,positive
+UF01122,ST0608,Fall-2026,3,4,5,4,Academic advising was helpful.,positive
+UF01123,ST0609,Fall-2024,4,3,3,4,Registration was okay.,positive
+UF01124,ST0609,Fall-2026,1,2,2,2,,negative
+UF01125,ST0609,Spring-2025,3,2,3,3,,neutral
+UF01126,ST0609,Spring-2026,2,3,3,3,Registration was okay.,neutral
+UF01127,ST0610,Fall-2024,4,3,4,4,,positive
+UF01128,ST0610,Fall-2025,3,4,4,3,Academic advising was helpful.,neutral
+UF01129,ST0610,Spring-2025,4,3,3,3,Campus facilities are good.,neutral
+UF01130,ST0611,Fall-2025,3,4,3,4,Facilities are acceptable.,positive
+UF01131,ST0611,Spring-2025,2,5,4,3,Course registration was smooth and easy.,neutral
+UF01132,ST0612,Fall-2026,4,5,4,4,The labs and study areas are well equipped.,positive
+UF01133,ST0612,Spring-2026,4,3,5,4,The labs and study areas are well equipped.,positive
+UF01134,ST0613,Fall-2025,4,5,4,4,,positive
+UF01135,ST0613,Fall-2026,3,3,5,4,Advising was fine.,positive
+UF01136,ST0613,Spring-2026,3,3,3,3,Facilities are acceptable.,neutral
+UF01137,ST0615,Fall-2026,4,5,3,4,Campus facilities are good.,positive
+UF01138,ST0615,Spring-2026,3,2,2,2,,negative
+UF01139,ST0616,Fall-2025,3,4,3,3,Facilities are acceptable.,neutral
+UF01140,ST0616,Spring-2026,3,3,4,3,,neutral
+UF01141,ST0617,Fall-2023,3,2,3,3,Registration was okay.,neutral
+UF01142,ST0617,Fall-2026,3,3,4,4,,positive
+UF01143,ST0617,Spring-2025,4,4,3,3,Registration was okay.,neutral
+UF01144,ST0618,Spring-2026,3,3,3,3,,neutral
+UF01145,ST0619,Fall-2025,4,2,3,3,Hard to get an appointment with an advisor.,neutral
+UF01146,ST0619,Spring-2026,3,3,3,3,Facilities are acceptable.,neutral
+UF01147,ST0621,Fall-2023,5,5,3,4,Registration was okay.,positive
+UF01148,ST0621,Fall-2024,4,3,3,3,,neutral
+UF01149,ST0621,Fall-2025,3,2,3,3,,neutral
+UF01150,ST0621,Spring-2025,2,3,3,3,Facilities are crowded and need maintenance.,neutral
+UF01151,ST0621,Spring-2026,2,3,3,3,,neutral
+UF01152,ST0623,Fall-2024,3,2,3,2,Registration was okay.,negative
+UF01153,ST0623,Fall-2026,4,4,4,4,Advisors answered my questions clearly.,positive
+UF01154,ST0623,Spring-2025,4,3,3,3,Advising was fine.,neutral
+UF01155,ST0623,Spring-2026,2,4,3,3,Registration was okay.,neutral
+UF01156,ST0624,Fall-2024,3,3,4,3,Advising was fine.,neutral
+UF01157,ST0624,Fall-2025,3,3,3,3,,neutral
+UF01158,ST0625,Fall-2023,4,4,4,3,Campus facilities are good.,neutral
+UF01159,ST0625,Fall-2024,3,4,4,3,Course registration was smooth and easy.,neutral
+UF01160,ST0625,Spring-2025,4,3,4,3,The registration system worked well.,neutral
+UF01161,ST0625,Spring-2026,3,5,4,4,,positive
+UF01162,ST0626,Fall-2026,3,4,2,3,Facilities are acceptable.,neutral
+UF01163,ST0627,Fall-2025,2,2,3,3,Hard to get an appointment with an advisor.,neutral
+UF01164,ST0627,Fall-2026,4,5,3,4,Registration was okay.,positive
+UF01165,ST0627,Spring-2025,3,3,5,4,Advising was fine.,positive
+UF01166,ST0628,Fall-2024,4,4,4,4,,positive
+UF01167,ST0628,Fall-2026,4,4,4,4,The registration system worked well.,positive
+UF01168,ST0628,Spring-2025,4,3,2,3,Advising was fine.,neutral
+UF01169,ST0629,Fall-2024,4,4,3,4,Advisors answered my questions clearly.,positive
+UF01170,ST0629,Spring-2026,3,3,3,3,Registration was okay.,neutral
+UF01171,ST0630,Fall-2024,5,3,3,4,Registration was okay.,positive
+UF01172,ST0630,Spring-2026,5,4,4,5,Academic advising was helpful.,positive
+UF01173,ST0631,Fall-2026,5,4,3,4,The labs and study areas are well equipped.,positive
+UF01174,ST0631,Spring-2026,5,5,4,5,,positive
+UF01175,ST0632,Fall-2026,3,4,2,3,Facilities are acceptable.,neutral
+UF01176,ST0632,Spring-2026,2,2,2,2,,negative
+UF01177,ST0633,Fall-2026,3,4,3,4,Registration was okay.,positive
+UF01178,ST0634,Fall-2026,4,3,3,3,The labs and study areas are well equipped.,neutral
+UF01179,ST0636,Fall-2024,1,2,3,2,Registration was okay.,negative
+UF01180,ST0636,Fall-2025,2,2,2,2,,negative
+UF01181,ST0636,Spring-2026,3,3,1,2,,negative
+UF01182,ST0637,Fall-2025,4,5,4,4,,positive
+UF01183,ST0637,Fall-2026,3,2,2,2,Advising was not helpful.,negative
+UF01184,ST0637,Spring-2026,3,3,3,3,Registration was okay.,neutral
+UF01185,ST0638,Fall-2025,4,4,4,3,,neutral
+UF01186,ST0638,Fall-2026,3,2,3,2,Hard to get an appointment with an advisor.,negative
+UF01187,ST0638,Spring-2026,2,2,2,2,Hard to get an appointment with an advisor.,negative
+UF01188,ST0640,Spring-2026,4,5,3,4,Registration was okay.,positive
+UF01189,ST0645,Fall-2025,4,3,4,3,Campus facilities are good.,neutral
+UF01190,ST0646,Fall-2026,3,3,2,3,Registration was confusing and I faced schedule conflicts.,neutral
+UF01191,ST0647,Fall-2025,3,3,3,3,,neutral
+UF01192,ST0647,Fall-2026,3,5,5,4,Facilities are acceptable.,positive
+UF01193,ST0648,Fall-2024,2,5,2,3,Registration was confusing and I faced schedule conflicts.,neutral
+UF01194,ST0648,Fall-2025,5,5,3,5,Academic advising was helpful.,positive
+UF01195,ST0648,Fall-2026,3,3,2,3,Advising was fine.,neutral
+UF01196,ST0648,Spring-2026,2,3,3,2,Advising was fine.,negative
+UF01197,ST0649,Fall-2026,3,3,5,3,Course registration was smooth and easy.,neutral
+UF01198,ST0650,Fall-2025,4,4,3,4,Academic advising was helpful.,positive
+UF01199,ST0650,Fall-2026,3,3,4,3,,neutral
+UF01200,ST0652,Fall-2024,2,3,3,2,Not enough study spaces.,negative
+UF01201,ST0652,Fall-2025,3,3,2,3,Registration was confusing and I faced schedule conflicts.,neutral
+UF01202,ST0652,Fall-2026,3,3,2,2,Registration was confusing and I faced schedule conflicts.,negative
+UF01203,ST0654,Fall-2025,5,4,4,4,The registration system worked well.,positive
+UF01204,ST0654,Fall-2026,3,5,3,4,Advisors answered my questions clearly.,positive
+UF01205,ST0655,Fall-2026,3,3,3,3,Advising was fine.,neutral
+UF01206,ST0657,Fall-2023,2,1,3,2,Not enough study spaces.,negative
+UF01207,ST0657,Fall-2024,2,2,3,3,Registration was okay.,neutral
+UF01208,ST0657,Fall-2025,3,3,3,4,Facilities are acceptable.,positive
+UF01209,ST0657,Fall-2026,4,3,2,2,Campus facilities are good.,negative
+UF01210,ST0657,Spring-2025,2,2,2,2,Advising was not helpful.,negative
+UF01211,ST0658,Fall-2023,5,4,3,4,,positive
+UF01212,ST0658,Fall-2024,5,5,4,5,,positive
+UF01213,ST0658,Spring-2024,5,5,5,5,The labs and study areas are well equipped.,positive
+UF01214,ST0658,Spring-2025,5,5,4,5,Advisors answered my questions clearly.,positive
+UF01215,ST0660,Fall-2025,3,3,3,3,Registration was okay.,neutral
+UF01216,ST0660,Spring-2026,3,4,3,3,Registration was okay.,neutral
+UF01217,ST0661,Fall-2026,3,3,3,3,Registration was okay.,neutral
+UF01218,ST0662,Fall-2024,4,3,4,4,The labs and study areas are well equipped.,positive
+UF01219,ST0662,Fall-2025,4,4,3,4,,positive
+UF01220,ST0662,Fall-2026,3,2,3,3,Advising was not helpful.,neutral
+UF01221,ST0662,Spring-2025,3,3,3,3,,neutral
+UF01222,ST0663,Fall-2023,4,4,3,3,,neutral
+UF01223,ST0663,Fall-2024,3,3,3,3,Registration was okay.,neutral
+UF01224,ST0664,Fall-2025,2,3,3,3,,neutral
+UF01225,ST0664,Fall-2026,4,3,5,4,The registration system worked well.,positive
+UF01226,ST0665,Spring-2026,4,5,3,4,,positive
+UF01227,ST0666,Fall-2026,3,3,3,3,,neutral
+UF01228,ST0668,Fall-2026,5,3,4,4,Advising was fine.,positive
+UF01229,ST0669,Fall-2026,2,3,2,2,Not enough study spaces.,negative
+UF01230,ST0669,Spring-2026,2,4,2,3,Not enough study spaces.,neutral
+UF01231,ST0670,Fall-2026,4,5,5,5,Academic advising was helpful.,positive
+UF01232,ST0671,Fall-2024,3,4,4,4,,positive
+UF01233,ST0671,Fall-2026,4,4,4,4,Advisors answered my questions clearly.,positive
+UF01234,ST0671,Spring-2025,3,3,4,4,,positive
+UF01235,ST0672,Fall-2026,3,3,4,3,,neutral
+UF01236,ST0673,Fall-2023,3,3,2,3,Advising was fine.,neutral
+UF01237,ST0673,Fall-2025,4,3,4,4,The labs and study areas are well equipped.,positive
+UF01238,ST0673,Fall-2026,3,3,3,3,Registration was okay.,neutral
+UF01239,ST0673,Spring-2024,4,5,4,4,The registration system worked well.,positive
+UF01240,ST0674,Fall-2026,4,4,4,5,,positive
+UF01241,ST0674,Spring-2025,2,3,3,3,Advising was fine.,neutral
+UF01242,ST0674,Spring-2026,3,3,3,3,Advising was fine.,neutral
+UF01243,ST0675,Fall-2026,4,3,4,3,,neutral
+UF01244,ST0676,Fall-2024,2,4,3,3,,neutral
+UF01245,ST0676,Fall-2025,3,2,4,2,The registration system worked well.,negative
+UF01246,ST0676,Fall-2026,3,2,2,3,Hard to get an appointment with an advisor.,neutral
+UF01247,ST0676,Spring-2025,2,2,2,3,Hard to get an appointment with an advisor.,neutral
+UF01248,ST0676,Spring-2026,1,2,2,2,Advising was not helpful.,negative
+UF01249,ST0677,Fall-2026,2,3,4,3,The registration system worked well.,neutral
+UF01250,ST0678,Fall-2024,4,4,4,4,The labs and study areas are well equipped.,positive
+UF01251,ST0678,Fall-2026,3,5,5,4,Academic advising was helpful.,positive
+UF01252,ST0678,Spring-2025,4,4,3,3,The labs and study areas are well equipped.,neutral
+UF01253,ST0681,Fall-2025,4,4,4,5,The registration system worked well.,positive
+UF01254,ST0681,Fall-2026,4,3,3,3,,neutral
+UF01255,ST0681,Spring-2024,4,4,3,4,,positive
+UF01256,ST0681,Spring-2026,3,4,5,4,Academic advising was helpful.,positive
+UF01257,ST0683,Fall-2025,2,3,2,2,,negative
+UF01258,ST0683,Spring-2026,4,3,4,4,Course registration was smooth and easy.,positive
+UF01259,ST0684,Fall-2026,4,4,4,4,Academic advising was helpful.,positive
+UF01260,ST0685,Fall-2025,4,3,4,4,Advising was fine.,positive
+UF01261,ST0685,Fall-2026,3,3,3,3,Advising was fine.,neutral
+UF01262,ST0685,Spring-2026,3,3,3,3,Registration was okay.,neutral
+UF01263,ST0687,Spring-2026,4,3,3,3,Campus facilities are good.,neutral
+UF01264,ST0688,Fall-2026,4,4,4,4,,positive
+UF01265,ST0690,Fall-2024,4,5,5,5,Advisors answered my questions clearly.,positive
+UF01266,ST0690,Spring-2026,3,3,3,3,,neutral
+UF01267,ST0691,Fall-2026,4,5,5,5,Advisors answered my questions clearly.,positive
+UF01268,ST0692,Fall-2026,5,4,4,4,,positive
+UF01269,ST0694,Fall-2026,5,4,5,5,Academic advising was helpful.,positive
+UF01270,ST0695,Fall-2025,3,4,4,4,,positive
+UF01271,ST0695,Spring-2026,4,3,3,4,,positive
+UF01272,ST0696,Fall-2026,3,4,2,3,Academic advising was helpful.,neutral
+UF01273,ST0697,Fall-2023,3,3,3,3,Advising was fine.,neutral
+UF01274,ST0697,Fall-2025,3,3,4,4,,positive
+UF01275,ST0697,Fall-2026,5,3,4,4,Advising was fine.,positive
+UF01276,ST0697,Spring-2026,4,3,3,4,Advising was fine.,positive
+UF01277,ST0698,Fall-2023,4,2,4,2,Hard to get an appointment with an advisor.,negative
+UF01278,ST0698,Fall-2025,2,2,2,2,Advising was not helpful.,negative
+UF01279,ST0698,Fall-2026,3,3,4,3,,neutral
+UF01280,ST0698,Spring-2024,4,5,4,5,Academic advising was helpful.,positive
+UF01281,ST0699,Fall-2023,4,4,5,5,,positive
+UF01282,ST0699,Fall-2024,3,3,5,3,,neutral
+UF01283,ST0699,Fall-2025,4,4,3,4,,positive
+UF01284,ST0699,Spring-2024,3,4,3,3,Facilities are acceptable.,neutral
+UF01285,ST0699,Spring-2026,4,3,1,3,,neutral
+UF01286,ST0700,Fall-2023,2,3,2,2,Registration was confusing and I faced schedule conflicts.,negative
+UF01287,ST0700,Fall-2024,4,3,3,3,Registration was okay.,neutral
+UF01288,ST0700,Fall-2025,3,2,3,3,,neutral
+UF01289,ST0700,Spring-2025,3,4,3,4,Facilities are acceptable.,positive
+UF01290,ST0701,Fall-2024,4,3,3,4,,positive
+UF01291,ST0701,Spring-2025,4,4,5,4,Campus facilities are good.,positive
+UF01292,ST0701,Spring-2026,3,4,3,3,Advisors answered my questions clearly.,neutral
+UF01293,ST0702,Fall-2024,3,3,3,4,Registration was okay.,positive
+UF01294,ST0702,Fall-2025,3,4,3,3,,neutral
+UF01295,ST0702,Spring-2025,2,3,3,2,Not enough study spaces.,negative
+UF01296,ST0702,Spring-2026,1,2,2,2,,negative
+UF01297,ST0703,Fall-2026,2,3,3,3,Advising was fine.,neutral
+UF01298,ST0703,Spring-2026,3,3,3,4,Registration was okay.,positive
+UF01299,ST0704,Fall-2026,2,4,4,4,Academic advising was helpful.,positive
+UF01300,ST0705,Fall-2026,2,3,4,4,Course registration was smooth and easy.,positive
+UF01301,ST0706,Fall-2025,4,5,4,4,,positive
+UF01302,ST0706,Fall-2026,4,4,5,4,The registration system worked well.,positive
+UF01303,ST0707,Fall-2024,3,5,4,4,,positive
+UF01304,ST0707,Spring-2025,5,4,5,5,Campus facilities are good.,positive
+UF01305,ST0707,Spring-2026,2,2,1,2,,negative
+UF01306,ST0708,Fall-2026,5,4,3,4,,positive
+UF01307,ST0708,Spring-2026,4,5,4,5,,positive
+UF01308,ST0709,Fall-2026,3,3,4,3,,neutral
+UF01309,ST0710,Fall-2023,4,4,4,4,Academic advising was helpful.,positive
+UF01310,ST0710,Fall-2025,5,5,4,5,Campus facilities are good.,positive
+UF01311,ST0710,Fall-2026,5,3,5,5,Advising was fine.,positive
+UF01312,ST0710,Spring-2024,3,4,4,4,Course registration was smooth and easy.,positive
+UF01313,ST0711,Fall-2026,3,2,3,3,,neutral
+UF01314,ST0713,Fall-2025,3,3,4,3,Course registration was smooth and easy.,neutral
+UF01315,ST0713,Fall-2026,3,3,3,3,,neutral
+UF01316,ST0713,Spring-2024,3,4,4,4,Facilities are acceptable.,positive
+UF01317,ST0713,Spring-2025,4,4,1,3,Academic advising was helpful.,neutral
+UF01318,ST0714,Fall-2026,3,4,3,4,Facilities are acceptable.,positive
+UF01319,ST0715,Fall-2025,4,4,4,4,The registration system worked well.,positive
+UF01320,ST0715,Fall-2026,4,3,4,4,Advising was fine.,positive
+UF01321,ST0715,Spring-2026,2,3,3,2,Registration was okay.,negative
+UF01322,ST0717,Fall-2026,4,4,4,4,Campus facilities are good.,positive
+UF01323,ST0719,Fall-2026,3,4,3,3,Facilities are acceptable.,neutral
+UF01324,ST0720,Fall-2026,5,5,5,5,,positive
+UF01325,ST0720,Spring-2025,3,3,3,3,Advising was fine.,neutral
+UF01326,ST0721,Fall-2025,3,2,4,2,,negative
+UF01327,ST0721,Spring-2025,3,2,3,3,Facilities are acceptable.,neutral
+UF01328,ST0721,Spring-2026,2,2,2,2,,negative
+UF01329,ST0723,Fall-2025,3,3,2,3,Facilities are acceptable.,neutral
+UF01330,ST0723,Fall-2026,5,4,4,4,The labs and study areas are well equipped.,positive
+UF01331,ST0723,Spring-2026,2,2,2,2,Facilities are crowded and need maintenance.,negative
+UF01332,ST0724,Fall-2025,3,4,4,4,Facilities are acceptable.,positive
+UF01333,ST0724,Fall-2026,2,3,2,2,,negative
+UF01334,ST0724,Spring-2025,4,4,5,4,,positive
+UF01335,ST0725,Fall-2026,4,3,3,4,Registration was okay.,positive
+UF01336,ST0725,Spring-2026,3,3,3,3,,neutral
+UF01337,ST0726,Fall-2024,4,3,3,3,Advising was fine.,neutral
+UF01338,ST0726,Fall-2026,4,4,2,4,,positive
+UF01339,ST0726,Spring-2026,3,3,3,3,Registration was okay.,neutral
+UF01340,ST0727,Fall-2025,4,4,3,3,,neutral
+UF01341,ST0727,Fall-2026,4,4,4,4,The registration system worked well.,positive
+UF01342,ST0728,Fall-2026,3,3,4,3,,neutral
+UF01343,ST0729,Fall-2024,2,2,3,3,,neutral
+UF01344,ST0729,Spring-2025,4,3,3,4,,positive
+UF01345,ST0730,Spring-2025,3,3,3,2,,negative
+UF01346,ST0731,Fall-2024,3,1,3,2,,negative
+UF01347,ST0732,Fall-2026,4,4,5,5,,positive
+UF01348,ST0733,Fall-2024,4,4,4,4,Advisors answered my questions clearly.,positive
+UF01349,ST0733,Spring-2026,4,3,3,3,The labs and study areas are well equipped.,neutral
+UF01350,ST0734,Fall-2025,4,3,3,3,The labs and study areas are well equipped.,neutral
+UF01351,ST0735,Fall-2025,2,2,4,3,Facilities are crowded and need maintenance.,neutral
+UF01352,ST0735,Fall-2026,2,1,1,2,,negative
+UF01353,ST0736,Fall-2024,4,4,4,5,,positive
+UF01354,ST0736,Fall-2026,4,5,5,5,Academic advising was helpful.,positive
+UF01355,ST0737,Fall-2026,3,3,4,3,,neutral
+UF01356,ST0737,Spring-2025,4,5,3,4,,positive
+UF01357,ST0737,Spring-2026,5,4,4,4,,positive
+UF01358,ST0738,Fall-2025,3,3,3,3,Registration was okay.,neutral
+UF01359,ST0738,Fall-2026,4,3,2,3,I needed a better way to plan my courses.,neutral
+UF01360,ST0738,Spring-2026,3,4,5,4,Facilities are acceptable.,positive
+UF01361,ST0739,Fall-2026,2,4,3,3,,neutral
+UF01362,ST0740,Fall-2026,3,3,3,3,Registration was okay.,neutral
+UF01363,ST0742,Fall-2026,1,2,3,2,Facilities are crowded and need maintenance.,negative
+UF01364,ST0742,Spring-2026,4,3,5,4,Campus facilities are good.,positive
+UF01365,ST0743,Fall-2024,2,2,4,3,The registration system worked well.,neutral
+UF01366,ST0743,Spring-2026,4,4,4,4,The registration system worked well.,positive
+UF01367,ST0744,Fall-2025,4,4,5,5,,positive
+UF01368,ST0744,Fall-2026,5,4,5,5,Course registration was smooth and easy.,positive
+UF01369,ST0744,Spring-2026,4,5,4,4,The labs and study areas are well equipped.,positive
+UF01370,ST0745,Fall-2026,4,4,5,4,,positive
+UF01371,ST0746,Spring-2026,5,3,4,4,,positive
+UF01372,ST0748,Fall-2024,5,3,5,4,Course registration was smooth and easy.,positive
+UF01373,ST0748,Fall-2025,3,3,4,3,The registration system worked well.,neutral
+UF01374,ST0748,Spring-2024,5,4,4,4,Academic advising was helpful.,positive
+UF01375,ST0748,Spring-2025,4,4,4,4,Academic advising was helpful.,positive
+UF01376,ST0749,Fall-2026,5,3,5,5,The labs and study areas are well equipped.,positive
+UF01377,ST0749,Spring-2024,3,5,5,4,Facilities are acceptable.,positive
+UF01378,ST0749,Spring-2026,4,3,4,3,Campus facilities are good.,neutral
+UF01379,ST0750,Fall-2025,2,2,2,2,Registration was confusing and I faced schedule conflicts.,negative
+UF01380,ST0750,Spring-2025,2,3,2,2,Not enough study spaces.,negative
+UF01381,ST0751,Fall-2023,4,3,4,4,Advising was fine.,positive
+UF01382,ST0751,Fall-2024,3,3,4,4,,positive
+UF01383,ST0751,Spring-2024,3,3,3,3,Registration was okay.,neutral
+UF01384,ST0751,Spring-2025,3,2,3,3,Advising was not helpful.,neutral
+UF01385,ST0752,Fall-2025,4,3,4,3,Advising was fine.,neutral
+UF01386,ST0752,Spring-2025,5,4,4,4,,positive
+UF01387,ST0752,Spring-2026,4,4,4,4,Course registration was smooth and easy.,positive
+UF01388,ST0753,Fall-2026,3,3,3,3,Registration was okay.,neutral
+UF01389,ST0755,Fall-2024,3,4,4,4,Academic advising was helpful.,positive
+UF01390,ST0755,Fall-2025,5,5,4,5,Advisors answered my questions clearly.,positive
+UF01391,ST0755,Fall-2026,3,3,4,3,Course registration was smooth and easy.,neutral
+UF01392,ST0755,Spring-2025,2,3,3,3,Registration was okay.,neutral
+UF01393,ST0756,Fall-2024,3,3,3,3,Advising was fine.,neutral
+UF01394,ST0756,Fall-2025,2,2,2,2,I needed a better way to plan my courses.,negative
+UF01395,ST0756,Fall-2026,3,3,3,3,,neutral
+UF01396,ST0756,Spring-2024,3,2,2,2,,negative
+UF01397,ST0756,Spring-2025,3,3,3,3,Facilities are acceptable.,neutral
+UF01398,ST0757,Fall-2025,3,3,2,3,Registration was confusing and I faced schedule conflicts.,neutral
+UF01399,ST0757,Spring-2025,4,3,5,4,The registration system worked well.,positive
+UF01400,ST0758,Fall-2026,3,3,3,3,Registration was okay.,neutral
+UF01401,ST0759,Fall-2023,3,3,3,3,Advising was fine.,neutral
+UF01402,ST0759,Fall-2025,4,4,4,4,,positive
+UF01403,ST0759,Spring-2024,4,4,3,3,Academic advising was helpful.,neutral
+UF01404,ST0759,Spring-2025,3,3,1,2,,negative
+UF01405,ST0759,Spring-2026,2,4,5,4,The registration system worked well.,positive
+UF01406,ST0760,Fall-2026,3,4,3,4,Registration was okay.,positive
+UF01407,ST0761,Fall-2023,3,4,4,4,,positive
+UF01408,ST0761,Fall-2026,4,4,3,4,The labs and study areas are well equipped.,positive
+UF01409,ST0761,Spring-2025,4,3,3,3,,neutral
+UF01410,ST0761,Spring-2026,2,3,4,3,,neutral
+UF01411,ST0762,Fall-2025,2,4,3,3,Registration was okay.,neutral
+UF01412,ST0762,Fall-2026,3,4,4,4,Academic advising was helpful.,positive
+UF01413,ST0763,Spring-2024,4,3,5,5,Advising was fine.,positive
+UF01414,ST0763,Spring-2025,2,3,2,3,,neutral
+UF01415,ST0763,Spring-2026,3,3,4,4,Advising was fine.,positive
+UF01416,ST0764,Fall-2025,4,4,3,3,Registration was okay.,neutral
+UF01417,ST0764,Spring-2026,2,3,3,3,,neutral
+UF01418,ST0765,Fall-2026,3,2,2,3,,neutral
+UF01419,ST0766,Fall-2025,3,3,3,3,Facilities are acceptable.,neutral
+UF01420,ST0766,Spring-2026,3,5,3,4,,positive
+UF01421,ST0767,Fall-2024,2,4,2,3,Not enough study spaces.,neutral
+UF01422,ST0767,Fall-2026,3,3,4,3,Advising was fine.,neutral
+UF01423,ST0767,Spring-2024,3,3,3,3,Registration was okay.,neutral
+UF01424,ST0767,Spring-2025,2,2,4,3,Facilities are crowded and need maintenance.,neutral
+UF01425,ST0768,Fall-2024,4,5,3,5,Academic advising was helpful.,positive
+UF01426,ST0768,Fall-2025,4,3,4,3,Advising was fine.,neutral
+UF01427,ST0768,Spring-2024,4,4,4,4,Course registration was smooth and easy.,positive
+UF01428,ST0768,Spring-2025,2,5,4,3,The registration system worked well.,neutral
+UF01429,ST0768,Spring-2026,4,4,3,3,Advisors answered my questions clearly.,neutral
+UF01430,ST0769,Fall-2023,4,4,4,4,The labs and study areas are well equipped.,positive
+UF01431,ST0769,Fall-2024,4,4,5,4,Academic advising was helpful.,positive
+UF01432,ST0769,Spring-2024,4,4,4,4,The labs and study areas are well equipped.,positive
+UF01433,ST0769,Spring-2025,5,4,5,4,Advisors answered my questions clearly.,positive
+UF01434,ST0770,Fall-2025,4,4,3,4,Advisors answered my questions clearly.,positive
+UF01435,ST0770,Fall-2026,3,3,3,3,,neutral
+UF01436,ST0771,Spring-2026,5,5,3,4,Registration was okay.,positive
+UF01437,ST0772,Fall-2023,4,3,2,3,,neutral
+UF01438,ST0772,Fall-2024,5,5,4,5,Campus facilities are good.,positive
+UF01439,ST0772,Fall-2025,4,4,4,4,Course registration was smooth and easy.,positive
+UF01440,ST0772,Fall-2026,3,4,3,3,,neutral
+UF01441,ST0772,Spring-2024,4,5,4,4,Campus facilities are good.,positive
+UF01442,ST0772,Spring-2026,3,3,4,3,Facilities are acceptable.,neutral
+UF01443,ST0773,Fall-2024,3,3,3,3,Advising was fine.,neutral
+UF01444,ST0773,Fall-2025,3,4,4,4,Course registration was smooth and easy.,positive
+UF01445,ST0773,Fall-2026,5,4,5,5,,positive
+UF01446,ST0773,Spring-2026,3,3,4,3,,neutral
+UF01447,ST0774,Spring-2024,2,2,2,2,Advising was not helpful.,negative
+UF01448,ST0774,Spring-2025,2,3,1,2,,negative
+UF01449,ST0774,Spring-2026,3,2,2,3,Hard to get an appointment with an advisor.,neutral
+UF01450,ST0775,Fall-2026,3,4,4,3,,neutral
+UF01451,ST0776,Fall-2024,4,4,4,4,,positive
+UF01452,ST0776,Fall-2026,4,5,4,5,,positive
+UF01453,ST0776,Spring-2025,5,4,4,5,Campus facilities are good.,positive
+UF01454,ST0780,Fall-2024,3,3,3,3,,neutral
+UF01455,ST0780,Fall-2025,3,3,3,3,,neutral
+UF01456,ST0781,Fall-2026,3,3,4,3,,neutral
+UF01457,ST0782,Fall-2025,4,3,3,3,The labs and study areas are well equipped.,neutral
+UF01458,ST0782,Fall-2026,3,4,4,3,Advisors answered my questions clearly.,neutral
+UF01459,ST0782,Spring-2026,5,5,5,5,Advisors answered my questions clearly.,positive
+UF01460,ST0783,Fall-2025,4,3,3,3,The labs and study areas are well equipped.,neutral
+UF01461,ST0783,Spring-2026,3,2,2,3,Advising was not helpful.,neutral
+UF01462,ST0784,Fall-2024,3,4,3,4,,positive
+UF01463,ST0784,Fall-2025,3,2,4,3,Facilities are acceptable.,neutral
+UF01464,ST0784,Spring-2025,4,2,2,2,The labs and study areas are well equipped.,negative
+UF01465,ST0785,Fall-2026,5,5,4,4,Course registration was smooth and easy.,positive
+UF01466,ST0786,Fall-2023,4,3,1,2,Registration was confusing and I faced schedule conflicts.,negative
+UF01467,ST0786,Fall-2025,3,4,5,4,,positive
+UF01468,ST0786,Spring-2024,4,4,3,4,Campus facilities are good.,positive
+UF01469,ST0786,Spring-2026,4,5,4,5,Campus facilities are good.,positive
+UF01470,ST0787,Fall-2024,3,4,4,4,Course registration was smooth and easy.,positive
+UF01471,ST0787,Fall-2025,4,5,3,4,,positive
+UF01472,ST0788,Fall-2023,4,5,5,4,The labs and study areas are well equipped.,positive
+UF01473,ST0788,Fall-2026,4,5,4,4,,positive
+UF01474,ST0788,Spring-2026,5,4,4,3,The registration system worked well.,neutral
+UF01475,ST0789,Fall-2025,4,4,4,4,,positive
+UF01476,ST0790,Fall-2025,3,4,3,3,,neutral
+UF01477,ST0790,Spring-2026,4,3,4,4,,positive
+UF01478,ST0791,Fall-2026,3,4,4,4,Facilities are acceptable.,positive
+UF01479,ST0791,Spring-2026,4,3,3,3,,neutral
+UF01480,ST0792,Fall-2026,3,4,4,4,Course registration was smooth and easy.,positive
+UF01481,ST0792,Spring-2026,4,4,3,3,The labs and study areas are well equipped.,neutral
+UF01482,ST0793,Fall-2026,2,3,2,2,I needed a better way to plan my courses.,negative
+UF01483,ST0794,Fall-2024,2,4,3,3,Not enough study spaces.,neutral
+UF01484,ST0794,Fall-2025,4,4,3,4,Registration was okay.,positive
+UF01485,ST0794,Fall-2026,3,4,3,3,Facilities are acceptable.,neutral
+UF01486,ST0794,Spring-2025,3,4,3,4,,positive
+UF01487,ST0794,Spring-2026,3,4,2,3,Registration was confusing and I faced schedule conflicts.,neutral
+UF01488,ST0795,Fall-2023,2,2,2,2,,negative
+UF01489,ST0795,Fall-2024,4,2,4,3,The labs and study areas are well equipped.,neutral
+UF01490,ST0795,Fall-2026,3,3,3,3,Registration was okay.,neutral
+UF01491,ST0795,Spring-2026,3,4,4,4,The registration system worked well.,positive
+UF01492,ST0797,Fall-2025,4,2,4,4,The labs and study areas are well equipped.,positive
+UF01493,ST0797,Fall-2026,5,4,4,4,,positive
+UF01494,ST0798,Fall-2025,4,4,3,4,,positive
+UF01495,ST0799,Fall-2026,3,2,3,3,,neutral
+UF01496,ST0799,Spring-2026,2,3,3,3,Facilities are crowded and need maintenance.,neutral
+UF01497,ST0800,Fall-2026,3,2,4,3,,neutral
+UF01498,ST0802,Fall-2026,4,4,4,4,The registration system worked well.,positive
+UF01499,ST0802,Spring-2026,3,4,3,3,Facilities are acceptable.,neutral
+UF01500,ST0803,Spring-2025,3,3,3,3,Facilities are acceptable.,neutral
+UF01501,ST0803,Spring-2026,3,4,3,3,Registration was okay.,neutral
+UF01502,ST0804,Spring-2026,5,5,2,4,Advisors answered my questions clearly.,positive
+UF01503,ST0805,Fall-2024,3,3,5,3,Facilities are acceptable.,neutral
+UF01504,ST0805,Spring-2025,4,4,3,4,Campus facilities are good.,positive
+UF01505,ST0806,Spring-2025,3,3,3,3,Registration was okay.,neutral
+UF01506,ST0806,Spring-2026,4,4,5,4,Campus facilities are good.,positive
+UF01507,ST0807,Fall-2025,4,3,4,3,Advising was fine.,neutral
+UF01508,ST0807,Fall-2026,4,4,4,4,Campus facilities are good.,positive
+UF01509,ST0808,Fall-2025,3,3,4,3,Facilities are acceptable.,neutral
+UF01510,ST0808,Fall-2026,2,1,2,2,Advising was not helpful.,negative
+UF01511,ST0808,Spring-2026,4,4,5,4,Advisors answered my questions clearly.,positive
+UF01512,ST0809,Fall-2024,3,2,3,2,,negative
+UF01513,ST0809,Fall-2026,4,3,3,4,The labs and study areas are well equipped.,positive
+UF01514,ST0809,Spring-2026,2,3,4,3,Not enough study spaces.,neutral
+UF01515,ST0812,Fall-2023,4,3,4,4,,positive
+UF01516,ST0812,Fall-2024,5,4,3,4,Campus facilities are good.,positive
+UF01517,ST0812,Spring-2024,3,4,3,3,Registration was okay.,neutral
+UF01518,ST0812,Spring-2025,2,4,4,3,Advisors answered my questions clearly.,neutral
+UF01519,ST0813,Fall-2024,2,3,3,3,Advising was fine.,neutral
+UF01520,ST0813,Fall-2025,3,3,3,3,Advising was fine.,neutral
+UF01521,ST0813,Spring-2026,3,3,3,3,,neutral
+UF01522,ST0815,Spring-2026,4,3,4,4,,positive
+UF01523,ST0816,Fall-2026,5,5,4,4,The registration system worked well.,positive
+UF01524,ST0819,Spring-2026,3,3,4,3,Advising was fine.,neutral
+UF01525,ST0820,Fall-2024,4,3,4,4,Advising was fine.,positive
+UF01526,ST0821,Fall-2023,4,5,5,5,The labs and study areas are well equipped.,positive
+UF01527,ST0821,Fall-2024,3,3,4,3,The registration system worked well.,neutral
+UF01528,ST0821,Fall-2026,3,3,3,3,,neutral
+UF01529,ST0821,Spring-2024,3,2,4,3,Advising was not helpful.,neutral
+UF01530,ST0821,Spring-2025,4,4,5,4,,positive
+UF01531,ST0821,Spring-2026,4,3,5,4,The registration system worked well.,positive
+UF01532,ST0823,Fall-2025,3,3,4,3,Advising was fine.,neutral
+UF01533,ST0823,Fall-2026,2,3,3,3,Facilities are crowded and need maintenance.,neutral
+UF01534,ST0823,Spring-2025,4,4,4,4,Academic advising was helpful.,positive
+UF01535,ST0824,Fall-2026,4,3,4,4,,positive
+UF01536,ST0824,Spring-2026,4,4,4,4,Course registration was smooth and easy.,positive
+UF01537,ST0825,Fall-2026,4,3,3,4,Campus facilities are good.,positive
+UF01538,ST0825,Spring-2026,3,3,3,3,Registration was okay.,neutral
+UF01539,ST0826,Fall-2026,5,5,4,5,The registration system worked well.,positive
+UF01540,ST0827,Fall-2025,2,3,3,3,Facilities are crowded and need maintenance.,neutral
+UF01541,ST0827,Fall-2026,5,4,3,4,Advisors answered my questions clearly.,positive
+UF01542,ST0827,Spring-2026,4,3,4,4,The registration system worked well.,positive
+UF01543,ST0828,Fall-2026,4,5,5,5,,positive
+UF01544,ST0830,Fall-2023,4,3,4,4,,positive
+UF01545,ST0831,Fall-2024,4,3,3,4,Advising was fine.,positive
+UF01546,ST0831,Fall-2025,3,3,1,3,Facilities are acceptable.,neutral
+UF01547,ST0831,Fall-2026,4,4,3,4,Registration was okay.,positive
+UF01548,ST0831,Spring-2025,3,5,3,4,,positive
+UF01549,ST0831,Spring-2026,4,4,4,5,Campus facilities are good.,positive
+UF01550,ST0832,Fall-2023,3,4,3,3,,neutral
+UF01551,ST0832,Spring-2024,3,3,4,3,Facilities are acceptable.,neutral
+UF01552,ST0832,Spring-2025,3,3,4,4,,positive
+UF01553,ST0833,Fall-2026,4,4,4,4,,positive
+UF01554,ST0835,Fall-2023,3,4,5,4,Course registration was smooth and easy.,positive
+UF01555,ST0835,Fall-2025,4,4,3,4,Campus facilities are good.,positive
+UF01556,ST0835,Spring-2024,3,4,4,4,The registration system worked well.,positive
+UF01557,ST0835,Spring-2025,2,4,3,3,Not enough study spaces.,neutral
+UF01558,ST0835,Spring-2026,3,3,3,3,Registration was okay.,neutral
+UF01559,ST0837,Spring-2025,4,3,3,4,,positive
+UF01560,ST0839,Fall-2026,4,4,3,4,Advisors answered my questions clearly.,positive
+UF01561,ST0839,Spring-2026,3,4,4,4,Course registration was smooth and easy.,positive
+UF01562,ST0841,Fall-2024,3,2,2,2,Advising was not helpful.,negative
+UF01563,ST0841,Fall-2025,3,2,3,3,Registration was okay.,neutral
+UF01564,ST0841,Fall-2026,5,4,4,4,,positive
+UF01565,ST0841,Spring-2025,3,3,3,3,Registration was okay.,neutral
+UF01566,ST0841,Spring-2026,3,4,4,3,The registration system worked well.,neutral
+UF01567,ST0842,Fall-2026,4,5,5,5,The labs and study areas are well equipped.,positive
+UF01568,ST0842,Spring-2026,3,4,3,3,Facilities are acceptable.,neutral
+UF01569,ST0843,Fall-2025,3,2,2,3,Advising was not helpful.,neutral
+UF01570,ST0843,Fall-2026,3,4,4,3,,neutral
+UF01571,ST0843,Spring-2026,3,3,4,3,,neutral
+UF01572,ST0844,Fall-2023,4,2,3,3,Campus facilities are good.,neutral
+UF01573,ST0846,Spring-2025,4,4,4,4,,positive
+UF01574,ST0846,Spring-2026,3,2,3,2,Facilities are acceptable.,negative
+UF01575,ST0847,Fall-2024,2,3,4,3,Not enough study spaces.,neutral
+UF01576,ST0850,Fall-2025,2,4,3,3,Academic advising was helpful.,neutral
+UF01577,ST0850,Fall-2026,3,3,3,4,,positive
+UF01578,ST0850,Spring-2026,3,3,2,3,Advising was fine.,neutral
+UF01579,ST0851,Fall-2023,3,3,2,3,Advising was fine.,neutral
+UF01580,ST0851,Fall-2025,3,4,3,3,Academic advising was helpful.,neutral
+UF01581,ST0851,Spring-2025,2,2,3,2,Advising was not helpful.,negative
+UF01582,ST0851,Spring-2026,3,1,3,2,Facilities are acceptable.,negative
+UF01583,ST0852,Fall-2026,4,5,4,4,Advisors answered my questions clearly.,positive
+UF01584,ST0853,Fall-2025,4,3,3,3,,neutral
+UF01585,ST0854,Fall-2024,3,3,3,3,Facilities are acceptable.,neutral
+UF01586,ST0854,Fall-2026,4,4,4,4,The registration system worked well.,positive
+UF01587,ST0854,Spring-2026,4,3,2,3,Campus facilities are good.,neutral
+UF01588,ST0855,Fall-2026,3,3,3,3,Facilities are acceptable.,neutral
+UF01589,ST0856,Fall-2024,3,2,2,3,,neutral
+UF01590,ST0856,Spring-2024,3,2,2,2,,negative
+UF01591,ST0856,Spring-2025,4,2,3,3,Campus facilities are good.,neutral
+UF01592,ST0857,Fall-2025,3,3,4,3,,neutral
+UF01593,ST0858,Fall-2025,4,3,4,4,,positive
+UF01594,ST0858,Spring-2024,3,5,2,4,Registration was confusing and I faced schedule conflicts.,positive
+UF01595,ST0859,Fall-2026,5,4,3,4,Registration was okay.,positive
+UF01596,ST0860,Fall-2024,4,4,3,4,,positive
+UF01597,ST0860,Spring-2025,3,4,3,3,Facilities are acceptable.,neutral
+UF01598,ST0861,Fall-2026,5,5,5,5,Advisors answered my questions clearly.,positive
+UF01599,ST0862,Fall-2025,3,2,2,2,,negative
+UF01600,ST0862,Fall-2026,3,4,3,3,,neutral
+UF01601,ST0864,Fall-2024,4,4,3,3,Registration was okay.,neutral
+UF01602,ST0864,Fall-2026,4,5,4,4,,positive
+UF01603,ST0864,Spring-2026,4,5,4,4,The registration system worked well.,positive
+UF01604,ST0865,Fall-2023,4,4,4,4,,positive
+UF01605,ST0865,Fall-2024,3,2,4,3,The registration system worked well.,neutral
+UF01606,ST0865,Fall-2025,3,2,2,2,I needed a better way to plan my courses.,negative
+UF01607,ST0865,Spring-2024,4,4,4,5,,positive
+UF01608,ST0866,Spring-2026,3,3,3,3,,neutral
+UF01609,ST0867,Fall-2025,3,3,4,4,,positive
+UF01610,ST0867,Fall-2026,2,2,2,1,Facilities are crowded and need maintenance.,negative
+UF01611,ST0867,Spring-2025,4,5,5,5,,positive
+UF01612,ST0867,Spring-2026,4,4,3,3,Campus facilities are good.,neutral
+UF01613,ST0869,Fall-2024,3,5,5,4,,positive
+UF01614,ST0869,Spring-2025,5,3,4,5,,positive
+UF01615,ST0869,Spring-2026,5,5,5,5,Campus facilities are good.,positive
+UF01616,ST0870,Fall-2026,4,3,4,4,Advising was fine.,positive
+UF01617,ST0870,Spring-2024,3,4,4,4,Advisors answered my questions clearly.,positive
+UF01618,ST0870,Spring-2026,3,4,4,3,The registration system worked well.,neutral
+UF01619,ST0871,Fall-2026,5,4,4,4,Academic advising was helpful.,positive
+UF01620,ST0872,Fall-2024,5,5,5,5,Course registration was smooth and easy.,positive
+UF01621,ST0872,Fall-2026,5,4,4,5,,positive
+UF01622,ST0873,Fall-2026,3,4,4,5,,positive
+UF01623,ST0874,Fall-2025,3,3,3,3,Facilities are acceptable.,neutral
+UF01624,ST0874,Spring-2026,3,3,3,3,,neutral
+UF01625,ST0876,Fall-2025,2,3,3,3,Not enough study spaces.,neutral
+UF01626,ST0877,Fall-2026,5,2,3,3,Registration was okay.,neutral
+UF01627,ST0878,Fall-2023,3,4,3,3,,neutral
+UF01628,ST0878,Fall-2026,2,3,5,3,Course registration was smooth and easy.,neutral
+UF01629,ST0878,Spring-2024,3,4,2,4,Academic advising was helpful.,positive
+UF01630,ST0878,Spring-2026,3,2,3,2,Advising was not helpful.,negative
+UF01631,ST0879,Fall-2025,3,3,3,3,,neutral
+UF01632,ST0879,Fall-2026,1,1,2,1,Advising was not helpful.,negative
+UF01633,ST0879,Spring-2026,3,2,1,2,Registration was confusing and I faced schedule conflicts.,negative
+UF01634,ST0880,Fall-2024,4,2,4,4,The registration system worked well.,positive
+UF01635,ST0880,Fall-2025,2,2,2,2,,negative
+UF01636,ST0880,Spring-2026,1,2,1,1,,negative
+UF01637,ST0881,Fall-2023,4,4,4,4,Course registration was smooth and easy.,positive
+UF01638,ST0881,Fall-2026,2,3,3,3,Registration was okay.,neutral
+UF01639,ST0881,Spring-2024,4,4,3,4,,positive
+UF01640,ST0881,Spring-2025,5,3,4,4,Advising was fine.,positive
+UF01641,ST0881,Spring-2026,4,4,4,4,The registration system worked well.,positive
+UF01642,ST0882,Fall-2025,4,3,3,4,Advising was fine.,positive
+UF01643,ST0882,Fall-2026,3,2,3,3,Advising was not helpful.,neutral
+UF01644,ST0882,Spring-2026,4,3,3,3,,neutral
+UF01645,ST0883,Fall-2025,5,3,4,4,,positive
+UF01646,ST0887,Fall-2025,4,3,3,4,,positive
+UF01647,ST0887,Fall-2026,3,2,4,3,,neutral
+UF01648,ST0887,Spring-2025,2,3,5,3,,neutral
+UF01649,ST0888,Fall-2025,3,3,3,3,,neutral
+UF01650,ST0888,Fall-2026,5,5,5,5,,positive
+UF01651,ST0889,Fall-2026,3,3,3,3,Facilities are acceptable.,neutral
+UF01652,ST0890,Spring-2025,3,4,3,3,Registration was okay.,neutral
+UF01653,ST0891,Fall-2024,2,1,3,2,Not enough study spaces.,negative
+UF01654,ST0891,Fall-2025,3,3,4,4,The registration system worked well.,positive
+UF01655,ST0891,Fall-2026,3,2,3,2,Advising was not helpful.,negative
+UF01656,ST0891,Spring-2025,4,5,3,4,Campus facilities are good.,positive
+UF01657,ST0891,Spring-2026,3,3,3,3,Registration was okay.,neutral
+UF01658,ST0892,Fall-2025,3,3,4,3,Course registration was smooth and easy.,neutral
+UF01659,ST0892,Fall-2026,5,4,3,4,,positive
+UF01660,ST0893,Fall-2025,4,4,3,3,The labs and study areas are well equipped.,neutral
+UF01661,ST0893,Spring-2025,3,3,4,3,Facilities are acceptable.,neutral
+UF01662,ST0893,Spring-2026,4,4,4,4,Academic advising was helpful.,positive
+UF01663,ST0894,Fall-2026,4,4,4,4,,positive
+UF01664,ST0894,Spring-2025,2,3,1,2,,negative
+UF01665,ST0894,Spring-2026,3,4,3,4,Academic advising was helpful.,positive
+UF01666,ST0895,Fall-2026,4,5,3,4,Academic advising was helpful.,positive
+UF01667,ST0896,Fall-2025,3,3,3,3,Registration was okay.,neutral
+UF01668,ST0896,Fall-2026,4,4,5,4,,positive
+UF01669,ST0897,Fall-2026,3,4,3,3,Facilities are acceptable.,neutral
+UF01670,ST0898,Fall-2025,2,3,4,3,,neutral
+UF01671,ST0898,Spring-2026,5,4,5,4,Advisors answered my questions clearly.,positive
+UF01672,ST0899,Fall-2026,4,3,3,3,Advising was fine.,neutral
+UF01673,ST0899,Spring-2026,4,3,4,3,Advising was fine.,neutral
+UF01674,ST0901,Fall-2024,3,4,3,4,,positive
+UF01675,ST0901,Fall-2026,4,4,4,4,Course registration was smooth and easy.,positive
+UF01676,ST0901,Spring-2025,3,3,3,3,Registration was okay.,neutral
+UF01677,ST0902,Fall-2024,3,4,3,3,Facilities are acceptable.,neutral
+UF01678,ST0902,Spring-2024,5,5,3,4,Advisors answered my questions clearly.,positive
+UF01679,ST0902,Spring-2025,4,4,3,4,Advisors answered my questions clearly.,positive
+UF01680,ST0903,Fall-2026,2,2,2,2,I needed a better way to plan my courses.,negative
+UF01681,ST0904,Fall-2026,4,4,5,4,Course registration was smooth and easy.,positive
+UF01682,ST0905,Fall-2023,3,3,4,4,Facilities are acceptable.,positive
+UF01683,ST0905,Fall-2024,4,3,3,3,Advising was fine.,neutral
+UF01684,ST0905,Fall-2025,3,3,2,3,,neutral
+UF01685,ST0905,Spring-2025,5,4,5,5,The registration system worked well.,positive
+UF01686,ST0905,Spring-2026,3,2,2,2,Facilities are acceptable.,negative
+UF01687,ST0907,Fall-2023,5,4,4,5,The registration system worked well.,positive
+UF01688,ST0907,Fall-2025,3,4,5,4,Advisors answered my questions clearly.,positive
+UF01689,ST0907,Fall-2026,4,3,3,3,The labs and study areas are well equipped.,neutral
+UF01690,ST0907,Spring-2026,4,4,3,4,Academic advising was helpful.,positive
+UF01691,ST0908,Fall-2024,4,3,3,3,,neutral
+UF01692,ST0908,Fall-2026,4,4,4,4,The registration system worked well.,positive
+UF01693,ST0910,Fall-2025,3,3,3,3,Advising was fine.,neutral
+UF01694,ST0910,Fall-2026,2,4,3,3,Registration was okay.,neutral
+UF01695,ST0911,Spring-2026,3,3,5,4,,positive
+UF01696,ST0912,Fall-2024,2,3,4,3,Advising was fine.,neutral
+UF01697,ST0912,Fall-2025,5,3,2,3,Registration was confusing and I faced schedule conflicts.,neutral
+UF01698,ST0912,Fall-2026,3,3,4,3,The registration system worked well.,neutral
+UF01699,ST0913,Fall-2024,3,4,3,3,Advisors answered my questions clearly.,neutral
+UF01700,ST0913,Fall-2026,2,3,4,3,,neutral
+UF01701,ST0913,Spring-2025,3,3,5,4,The registration system worked well.,positive
+UF01702,ST0913,Spring-2026,3,4,3,4,Facilities are acceptable.,positive
+UF01703,ST0915,Fall-2025,2,3,1,2,,negative
+UF01704,ST0916,Fall-2026,2,3,3,4,Advising was fine.,positive
+UF01705,ST0916,Spring-2026,4,4,2,3,Academic advising was helpful.,neutral
+UF01706,ST0917,Fall-2026,3,3,4,3,Advising was fine.,neutral
+UF01707,ST0918,Fall-2026,2,3,3,3,,neutral
+UF01708,ST0919,Fall-2024,4,4,3,4,Registration was okay.,positive
+UF01709,ST0919,Fall-2026,3,3,4,3,Course registration was smooth and easy.,neutral
+UF01710,ST0919,Spring-2025,3,3,2,3,Registration was confusing and I faced schedule conflicts.,neutral
+UF01711,ST0921,Fall-2025,3,4,4,3,Facilities are acceptable.,neutral
+UF01712,ST0921,Fall-2026,4,3,3,4,Registration was okay.,positive
+UF01713,ST0922,Fall-2026,3,4,4,4,Advisors answered my questions clearly.,positive
+UF01714,ST0923,Fall-2026,3,4,4,4,Advisors answered my questions clearly.,positive
+UF01715,ST0923,Spring-2026,2,2,2,2,Hard to get an appointment with an advisor.,negative
+UF01716,ST0925,Fall-2026,2,4,3,3,Registration was okay.,neutral
+UF01717,ST0926,Fall-2023,2,2,3,3,Facilities are crowded and need maintenance.,neutral
+UF01718,ST0926,Spring-2024,2,3,3,3,,neutral
+UF01719,ST0926,Spring-2025,2,3,3,3,Registration was okay.,neutral
+UF01720,ST0926,Spring-2026,3,4,3,3,,neutral
+UF01721,ST0927,Fall-2026,4,4,4,4,,positive
+UF01722,ST0928,Fall-2025,4,4,4,4,Academic advising was helpful.,positive
+UF01723,ST0928,Fall-2026,3,4,5,4,Academic advising was helpful.,positive
+UF01724,ST0928,Spring-2026,5,3,4,4,Advising was fine.,positive
+UF01725,ST0930,Fall-2025,5,4,4,4,Advisors answered my questions clearly.,positive
+UF01726,ST0930,Fall-2026,3,4,4,4,,positive
+UF01727,ST0931,Fall-2024,2,3,3,2,,negative
+UF01728,ST0931,Fall-2025,3,3,3,3,,neutral
+UF01729,ST0931,Spring-2026,4,5,3,4,,positive
+UF01730,ST0932,Spring-2026,4,3,3,3,The labs and study areas are well equipped.,neutral
+UF01731,ST0933,Fall-2025,3,3,3,3,,neutral
+UF01732,ST0933,Spring-2026,2,2,3,2,Facilities are crowded and need maintenance.,negative
+UF01733,ST0934,Fall-2026,3,2,2,2,Registration was confusing and I faced schedule conflicts.,negative
+UF01734,ST0935,Fall-2025,2,2,3,2,,negative
+UF01735,ST0935,Fall-2026,4,5,4,4,Course registration was smooth and easy.,positive
+UF01736,ST0936,Fall-2024,3,4,2,3,I needed a better way to plan my courses.,neutral
+UF01737,ST0937,Fall-2025,4,4,4,4,The labs and study areas are well equipped.,positive
+UF01738,ST0939,Fall-2023,3,4,3,3,Academic advising was helpful.,neutral
+UF01739,ST0939,Fall-2026,2,3,3,3,Advising was fine.,neutral
+UF01740,ST0941,Fall-2026,3,3,2,3,,neutral
+UF01741,ST0942,Fall-2025,4,3,4,3,Course registration was smooth and easy.,neutral
+UF01742,ST0942,Fall-2026,4,3,4,4,,positive
+UF01743,ST0944,Fall-2024,3,4,3,3,Academic advising was helpful.,neutral
+UF01744,ST0944,Spring-2025,4,3,3,3,,neutral
+UF01745,ST0944,Spring-2026,4,4,4,4,The registration system worked well.,positive
+UF01746,ST0945,Fall-2026,2,1,2,2,Facilities are crowded and need maintenance.,negative
+UF01747,ST0946,Fall-2025,3,5,4,4,,positive
+UF01748,ST0946,Spring-2024,3,4,3,3,,neutral
+UF01749,ST0946,Spring-2025,2,1,3,2,,negative
+UF01750,ST0947,Fall-2026,4,2,3,3,Hard to get an appointment with an advisor.,neutral
+UF01751,ST0947,Spring-2026,3,3,4,3,Course registration was smooth and easy.,neutral
+UF01752,ST0948,Fall-2024,4,3,5,4,Advising was fine.,positive
+UF01753,ST0948,Fall-2025,5,4,3,3,Registration was okay.,neutral
+UF01754,ST0948,Spring-2025,4,4,3,4,Advisors answered my questions clearly.,positive
+UF01755,ST0949,Fall-2026,4,2,4,3,The registration system worked well.,neutral
+UF01756,ST0950,Fall-2025,3,3,2,3,Advising was fine.,neutral
+UF01757,ST0950,Fall-2026,3,3,2,3,Advising was fine.,neutral
+UF01758,ST0950,Spring-2025,3,2,3,3,Hard to get an appointment with an advisor.,neutral
+UF01759,ST0951,Fall-2025,3,3,3,4,Registration was okay.,positive
+UF01760,ST0954,Fall-2026,4,4,4,4,Course registration was smooth and easy.,positive
+UF01761,ST0954,Spring-2026,4,4,4,4,Academic advising was helpful.,positive
+UF01762,ST0955,Fall-2024,4,4,4,4,,positive
+UF01763,ST0955,Fall-2026,3,4,5,5,Academic advising was helpful.,positive
+UF01764,ST0956,Fall-2024,4,2,4,4,,positive
+UF01765,ST0956,Fall-2025,4,5,4,4,The labs and study areas are well equipped.,positive
+UF01766,ST0956,Fall-2026,4,3,4,4,Advising was fine.,positive
+UF01767,ST0956,Spring-2025,3,3,3,3,Registration was okay.,neutral
+UF01768,ST0957,Fall-2026,3,4,3,3,Academic advising was helpful.,neutral
+UF01769,ST0958,Spring-2026,1,1,2,1,Facilities are crowded and need maintenance.,negative
+UF01770,ST0959,Fall-2024,1,2,2,2,,negative
+UF01771,ST0959,Fall-2026,3,2,2,3,,neutral
+UF01772,ST0959,Spring-2025,4,4,4,4,Advisors answered my questions clearly.,positive
+UF01773,ST0959,Spring-2026,4,2,2,2,The labs and study areas are well equipped.,negative
+UF01774,ST0960,Fall-2025,4,4,4,4,Campus facilities are good.,positive
+UF01775,ST0960,Fall-2026,3,3,4,3,The registration system worked well.,neutral
+UF01776,ST0961,Fall-2026,4,5,4,5,,positive
+UF01777,ST0962,Fall-2024,3,5,3,4,,positive
+UF01778,ST0962,Fall-2025,3,3,4,3,The registration system worked well.,neutral
+UF01779,ST0962,Spring-2025,5,5,3,5,Registration was okay.,positive
+UF01780,ST0962,Spring-2026,3,4,3,3,Academic advising was helpful.,neutral
+UF01781,ST0964,Fall-2025,3,4,4,3,Course registration was smooth and easy.,neutral
+UF01782,ST0964,Fall-2026,4,5,4,5,Campus facilities are good.,positive
+UF01783,ST0964,Spring-2026,3,3,2,3,Advising was fine.,neutral
+UF01784,ST0965,Fall-2026,5,3,5,4,,positive
+UF01785,ST0966,Fall-2026,3,3,2,3,Advising was fine.,neutral
+UF01786,ST0966,Spring-2025,3,3,2,3,Facilities are acceptable.,neutral
+UF01787,ST0966,Spring-2026,3,4,4,4,The registration system worked well.,positive
+UF01788,ST0967,Fall-2024,2,3,3,3,Facilities are crowded and need maintenance.,neutral
+UF01789,ST0967,Spring-2026,3,2,1,2,Hard to get an appointment with an advisor.,negative
+UF01790,ST0968,Fall-2024,3,3,4,4,Course registration was smooth and easy.,positive
+UF01791,ST0968,Fall-2025,5,5,5,5,,positive
+UF01792,ST0968,Spring-2024,5,4,5,4,,positive
+UF01793,ST0968,Spring-2025,4,3,3,3,Registration was okay.,neutral
+UF01794,ST0968,Spring-2026,4,5,4,5,,positive
+UF01795,ST0969,Fall-2023,2,3,3,3,Advising was fine.,neutral
+UF01796,ST0969,Fall-2024,3,3,3,3,Registration was okay.,neutral
+UF01797,ST0969,Spring-2026,1,2,2,1,I needed a better way to plan my courses.,negative
+UF01798,ST0970,Fall-2024,4,2,4,3,Hard to get an appointment with an advisor.,neutral
+UF01799,ST0970,Fall-2025,4,3,3,3,Advising was fine.,neutral
+UF01800,ST0970,Fall-2026,2,1,2,2,I needed a better way to plan my courses.,negative
+UF01801,ST0970,Spring-2025,3,3,4,3,,neutral
+UF01802,ST0970,Spring-2026,3,3,3,3,Advising was fine.,neutral
+UF01803,ST0971,Fall-2026,4,2,3,3,The labs and study areas are well equipped.,neutral
+UF01804,ST0972,Fall-2024,2,4,3,3,Registration was okay.,neutral
+UF01805,ST0972,Fall-2025,5,4,4,4,Course registration was smooth and easy.,positive
+UF01806,ST0972,Spring-2024,2,3,3,2,Registration was okay.,negative
+UF01807,ST0972,Spring-2025,1,2,3,2,Registration was okay.,negative
+UF01808,ST0972,Spring-2026,4,3,5,4,Campus facilities are good.,positive
+UF01809,ST0973,Fall-2024,5,4,5,5,,positive
+UF01810,ST0973,Fall-2026,3,4,4,4,Facilities are acceptable.,positive
+UF01811,ST0973,Spring-2024,2,2,4,3,,neutral
+UF01812,ST0974,Fall-2023,3,2,3,3,Facilities are acceptable.,neutral
+UF01813,ST0974,Spring-2024,3,3,4,3,,neutral
+UF01814,ST0974,Spring-2025,3,3,2,2,Facilities are acceptable.,negative
+UF01815,ST0975,Spring-2026,3,3,3,3,Registration was okay.,neutral
+UF01816,ST0976,Fall-2023,3,3,2,2,,negative
+UF01817,ST0976,Fall-2026,4,4,5,4,Campus facilities are good.,positive
+UF01818,ST0976,Spring-2025,4,2,3,3,,neutral
+UF01819,ST0976,Spring-2026,2,4,3,2,,negative
+UF01820,ST0977,Fall-2025,3,4,4,4,,positive
+UF01821,ST0977,Fall-2026,3,4,5,4,,positive
+UF01822,ST0977,Spring-2024,4,3,3,4,Advising was fine.,positive
+UF01823,ST0977,Spring-2026,5,4,4,5,The registration system worked well.,positive
+UF01824,ST0978,Fall-2025,4,4,3,4,The labs and study areas are well equipped.,positive
+UF01825,ST0978,Spring-2025,4,4,4,4,The labs and study areas are well equipped.,positive
+UF01826,ST0979,Fall-2025,3,5,5,4,The registration system worked well.,positive
+UF01827,ST0979,Spring-2026,3,5,4,4,Advisors answered my questions clearly.,positive
+UF01828,ST0980,Fall-2026,2,3,2,2,Advising was fine.,negative
+UF01829,ST0982,Fall-2025,2,3,4,3,Advising was fine.,neutral
+UF01830,ST0983,Fall-2025,3,3,4,3,Facilities are acceptable.,neutral
+UF01831,ST0986,Fall-2024,3,3,3,3,Advising was fine.,neutral
+UF01832,ST0986,Fall-2025,4,4,4,4,,positive
+UF01833,ST0986,Spring-2025,3,3,3,3,,neutral
+UF01834,ST0987,Spring-2026,2,4,4,3,The registration system worked well.,neutral
+UF01835,ST0988,Spring-2025,4,3,3,3,Advising was fine.,neutral
+UF01836,ST0989,Fall-2023,3,3,3,2,Registration was okay.,negative
+UF01837,ST0989,Fall-2024,3,3,3,3,Registration was okay.,neutral
+UF01838,ST0989,Spring-2024,4,3,4,3,Advising was fine.,neutral
+UF01839,ST0990,Spring-2025,3,4,4,4,Facilities are acceptable.,positive
+UF01840,ST0990,Spring-2026,3,4,4,3,Academic advising was helpful.,neutral
+UF01841,ST0991,Fall-2026,2,5,3,3,,neutral
+UF01842,ST0992,Fall-2025,4,4,4,4,The labs and study areas are well equipped.,positive
+UF01843,ST0992,Spring-2026,3,4,4,4,,positive
+UF01844,ST0994,Fall-2026,3,3,4,3,Course registration was smooth and easy.,neutral
+UF01845,ST0994,Spring-2026,3,4,3,3,Registration was okay.,neutral
+UF01846,ST0995,Fall-2023,3,4,2,3,Facilities are acceptable.,neutral
+UF01847,ST0995,Fall-2024,3,3,3,3,Advising was fine.,neutral
+UF01848,ST0995,Fall-2025,3,3,2,3,Facilities are acceptable.,neutral
+UF01849,ST0995,Spring-2026,3,3,3,3,Registration was okay.,neutral
+UF01850,ST0996,Fall-2023,4,4,3,4,The labs and study areas are well equipped.,positive
+UF01851,ST0997,Fall-2026,5,3,4,4,Course registration was smooth and easy.,positive
+UF01852,ST0997,Spring-2024,3,4,4,4,Academic advising was helpful.,positive
+UF01853,ST0997,Spring-2025,5,5,5,5,The registration system worked well.,positive
+UF01854,ST0998,Fall-2024,5,4,5,4,Course registration was smooth and easy.,positive
+UF01855,ST0998,Fall-2025,4,4,3,4,Campus facilities are good.,positive
+UF01856,ST0998,Spring-2025,2,3,4,3,,neutral
+UF01857,ST0999,Fall-2024,3,3,4,3,Course registration was smooth and easy.,neutral
+UF01858,ST0999,Fall-2025,3,3,3,3,,neutral
+UF01859,ST1000,Spring-2026,4,3,2,3,Advising was fine.,neutral
+UF01860,ST1001,Fall-2025,3,4,3,3,Registration was okay.,neutral
+UF01861,ST1001,Fall-2026,4,3,3,3,Registration was okay.,neutral
+UF01862,ST1001,Spring-2026,2,3,5,3,Advising was fine.,neutral
+UF01863,ST1002,Fall-2024,3,2,3,3,,neutral
+UF01864,ST1002,Spring-2025,4,2,4,3,Hard to get an appointment with an advisor.,neutral
+UF01865,ST1003,Fall-2025,4,4,2,3,The labs and study areas are well equipped.,neutral
+UF01866,ST1003,Fall-2026,2,3,2,2,Facilities are crowded and need maintenance.,negative
+UF01867,ST1003,Spring-2026,4,3,3,3,,neutral
+UF01868,ST1004,Fall-2026,3,4,4,4,Advisors answered my questions clearly.,positive
+UF01869,ST1005,Fall-2024,3,2,3,2,,negative
+UF01870,ST1005,Fall-2025,2,1,1,1,Registration was confusing and I faced schedule conflicts.,negative
+UF01871,ST1005,Spring-2026,4,3,3,3,Registration was okay.,neutral
+UF01872,ST1006,Fall-2026,1,4,2,2,Registration was confusing and I faced schedule conflicts.,negative
+UF01873,ST1008,Fall-2024,3,2,3,2,Advising was not helpful.,negative
+UF01874,ST1008,Fall-2025,4,5,5,4,The registration system worked well.,positive
+UF01875,ST1008,Spring-2025,3,3,3,3,Facilities are acceptable.,neutral
+UF01876,ST1008,Spring-2026,3,4,4,4,,positive
+UF01877,ST1009,Spring-2024,5,3,4,4,The registration system worked well.,positive
+UF01878,ST1009,Spring-2025,2,2,3,2,Facilities are crowded and need maintenance.,negative
+UF01879,ST1009,Spring-2026,4,3,4,3,The labs and study areas are well equipped.,neutral
+UF01880,ST1010,Fall-2025,4,4,4,4,Campus facilities are good.,positive
+UF01881,ST1010,Fall-2026,4,2,3,3,The labs and study areas are well equipped.,neutral
+UF01882,ST1010,Spring-2026,4,3,3,3,Advising was fine.,neutral
+UF01883,ST1011,Fall-2024,3,4,4,4,The registration system worked well.,positive
+UF01884,ST1011,Fall-2025,3,2,2,2,Hard to get an appointment with an advisor.,negative
+UF01885,ST1011,Fall-2026,3,4,4,4,Course registration was smooth and easy.,positive
+UF01886,ST1011,Spring-2026,4,4,4,4,Academic advising was helpful.,positive
+UF01887,ST1012,Fall-2026,3,4,2,3,Facilities are acceptable.,neutral
+UF01888,ST1013,Spring-2026,3,2,3,2,,negative
+UF01889,ST1014,Fall-2025,3,3,3,3,Registration was okay.,neutral
+UF01890,ST1014,Fall-2026,4,3,4,4,,positive
+UF01891,ST1014,Spring-2026,4,4,4,4,,positive
+UF01892,ST1015,Fall-2025,2,3,3,2,Registration was okay.,negative
+UF01893,ST1015,Fall-2026,3,3,3,3,Facilities are acceptable.,neutral
+UF01894,ST1016,Fall-2023,4,4,5,4,,positive
+UF01895,ST1016,Fall-2025,2,3,3,3,Advising was fine.,neutral
+UF01896,ST1016,Spring-2025,3,3,3,3,Registration was okay.,neutral
+UF01897,ST1016,Spring-2026,4,2,4,3,,neutral
+UF01898,ST1017,Fall-2025,2,5,5,5,Advisors answered my questions clearly.,positive
+UF01899,ST1018,Fall-2025,4,4,3,4,Registration was okay.,positive
+UF01900,ST1018,Spring-2026,2,3,3,3,,neutral
+UF01901,ST1019,Fall-2025,4,3,5,4,Advising was fine.,positive
+UF01902,ST1020,Fall-2026,3,4,3,3,,neutral
+UF01903,ST1020,Spring-2025,4,3,4,4,The labs and study areas are well equipped.,positive
+UF01904,ST1021,Fall-2026,4,3,4,4,Course registration was smooth and easy.,positive
+UF01905,ST1022,Fall-2023,2,3,3,3,Not enough study spaces.,neutral
+UF01906,ST1022,Fall-2024,3,2,3,2,,negative
+UF01907,ST1022,Fall-2025,3,3,4,3,The registration system worked well.,neutral
+UF01908,ST1022,Fall-2026,2,1,3,2,Not enough study spaces.,negative
+UF01909,ST1022,Spring-2024,3,2,2,2,Facilities are acceptable.,negative
+UF01910,ST1022,Spring-2025,2,3,2,2,,negative
+UF01911,ST1022,Spring-2026,4,4,4,4,Advisors answered my questions clearly.,positive
+UF01912,ST1023,Fall-2025,5,5,4,4,The registration system worked well.,positive
+UF01913,ST1023,Fall-2026,4,3,5,4,,positive
+UF01914,ST1023,Spring-2026,4,3,5,4,,positive
+UF01915,ST1024,Spring-2026,4,4,2,3,The labs and study areas are well equipped.,neutral
+UF01916,ST1026,Fall-2024,3,3,3,3,,neutral
+UF01917,ST1026,Fall-2026,3,4,4,4,,positive
+UF01918,ST1026,Spring-2025,3,3,3,3,Advising was fine.,neutral
+UF01919,ST1027,Fall-2026,3,3,1,3,Facilities are acceptable.,neutral
+UF01920,ST1028,Fall-2025,3,4,4,4,Facilities are acceptable.,positive
+UF01921,ST1028,Fall-2026,4,4,3,4,Registration was okay.,positive
+UF01922,ST1029,Fall-2023,3,3,2,2,Facilities are acceptable.,negative
+UF01923,ST1029,Fall-2024,3,4,2,3,Registration was confusing and I faced schedule conflicts.,neutral
+UF01924,ST1029,Fall-2025,4,4,3,4,Registration was okay.,positive
+UF01925,ST1029,Fall-2026,4,4,4,4,Course registration was smooth and easy.,positive
+UF01926,ST1029,Spring-2024,4,4,4,3,The registration system worked well.,neutral
+UF01927,ST1029,Spring-2026,2,3,3,2,,negative
+UF01928,ST1030,Fall-2023,3,3,2,3,Advising was fine.,neutral
+UF01929,ST1030,Fall-2024,3,4,4,4,,positive
+UF01930,ST1030,Fall-2026,2,3,3,3,Registration was okay.,neutral
+UF01931,ST1030,Spring-2025,4,4,3,3,The labs and study areas are well equipped.,neutral
+UF01932,ST1030,Spring-2026,4,4,4,4,The labs and study areas are well equipped.,positive
+UF01933,ST1032,Spring-2025,4,3,4,3,Campus facilities are good.,neutral
+UF01934,ST1032,Spring-2026,4,2,3,3,Registration was okay.,neutral
+UF01935,ST1033,Fall-2026,3,3,3,3,Advising was fine.,neutral
+UF01936,ST1033,Spring-2026,3,3,3,3,,neutral
+UF01937,ST1034,Fall-2025,3,3,4,3,,neutral
+UF01938,ST1034,Fall-2026,3,3,1,2,,negative
+UF01939,ST1034,Spring-2026,4,3,4,3,The registration system worked well.,neutral
+UF01940,ST1035,Spring-2026,4,3,4,4,Campus facilities are good.,positive
+UF01941,ST1036,Fall-2025,4,3,5,4,,positive
+UF01942,ST1036,Fall-2026,3,4,3,3,Facilities are acceptable.,neutral
+UF01943,ST1036,Spring-2025,3,3,3,2,Facilities are acceptable.,negative
+UF01944,ST1036,Spring-2026,3,3,3,3,,neutral
+UF01945,ST1037,Fall-2025,4,3,4,3,Advising was fine.,neutral
+UF01946,ST1037,Spring-2025,4,3,2,3,I needed a better way to plan my courses.,neutral
+UF01947,ST1037,Spring-2026,3,3,2,3,I needed a better way to plan my courses.,neutral
+UF01948,ST1038,Fall-2026,3,3,2,2,Facilities are acceptable.,negative
+UF01949,ST1039,Fall-2025,4,2,3,3,The labs and study areas are well equipped.,neutral
+UF01950,ST1039,Spring-2026,4,5,3,4,,positive
+UF01951,ST1040,Fall-2024,3,2,2,3,Hard to get an appointment with an advisor.,neutral
+UF01952,ST1040,Fall-2025,4,4,4,4,,positive
+UF01953,ST1040,Spring-2026,3,5,4,4,,positive
+UF01954,ST1041,Fall-2026,4,5,3,4,Registration was okay.,positive
+UF01955,ST1041,Spring-2026,3,4,4,3,,neutral
+UF01956,ST1042,Fall-2023,3,3,3,3,Registration was okay.,neutral
+UF01957,ST1042,Spring-2025,5,4,5,5,The labs and study areas are well equipped.,positive
+UF01958,ST1043,Fall-2023,5,5,5,5,The labs and study areas are well equipped.,positive
+UF01959,ST1043,Fall-2024,4,4,3,4,,positive
+UF01960,ST1043,Fall-2025,4,3,3,4,,positive
+UF01961,ST1043,Fall-2026,2,4,4,3,Academic advising was helpful.,neutral
+UF01962,ST1043,Spring-2024,4,2,4,4,The registration system worked well.,positive
+UF01963,ST1044,Fall-2026,2,3,4,3,,neutral
+UF01964,ST1045,Fall-2026,4,3,3,3,,neutral
+UF01965,ST1046,Fall-2025,3,3,3,3,Advising was fine.,neutral
+UF01966,ST1047,Fall-2026,3,3,4,4,Advising was fine.,positive
+UF01967,ST1050,Fall-2025,2,4,4,4,Course registration was smooth and easy.,positive
+UF01968,ST1050,Spring-2026,4,3,3,3,The labs and study areas are well equipped.,neutral
+UF01969,ST1051,Fall-2025,4,3,3,4,Registration was okay.,positive
+UF01970,ST1051,Spring-2026,5,3,3,4,,positive
+UF01971,ST1052,Fall-2024,2,2,3,2,Not enough study spaces.,negative
+UF01972,ST1052,Fall-2025,4,4,4,4,The registration system worked well.,positive
+UF01973,ST1052,Spring-2026,4,3,5,4,Advising was fine.,positive
+UF01974,ST1053,Fall-2025,3,4,3,4,,positive
+UF01975,ST1053,Spring-2026,4,3,4,3,The labs and study areas are well equipped.,neutral
+UF01976,ST1054,Fall-2025,2,3,3,3,Facilities are crowded and need maintenance.,neutral
+UF01977,ST1054,Fall-2026,3,4,2,3,,neutral
+UF01978,ST1054,Spring-2026,3,3,3,3,,neutral
+UF01979,ST1055,Fall-2025,3,3,3,3,Facilities are acceptable.,neutral
+UF01980,ST1055,Fall-2026,4,4,3,4,Advisors answered my questions clearly.,positive
+UF01981,ST1055,Spring-2025,4,4,3,3,,neutral
+UF01982,ST1055,Spring-2026,4,4,3,4,Advisors answered my questions clearly.,positive
+UF01983,ST1056,Fall-2026,5,4,4,4,The labs and study areas are well equipped.,positive
+UF01984,ST1057,Fall-2024,5,4,4,4,,positive
+UF01985,ST1057,Fall-2025,4,2,3,3,,neutral
+UF01986,ST1057,Fall-2026,4,5,3,4,Campus facilities are good.,positive
+UF01987,ST1057,Spring-2025,4,2,4,3,Course registration was smooth and easy.,neutral
+UF01988,ST1058,Fall-2024,4,3,3,3,Advising was fine.,neutral
+UF01989,ST1058,Fall-2025,4,5,5,5,,positive
+UF01990,ST1059,Fall-2024,4,3,4,4,,positive
+UF01991,ST1059,Spring-2025,3,2,3,3,Registration was okay.,neutral
+UF01992,ST1060,Fall-2026,3,4,3,4,Facilities are acceptable.,positive
+UF01993,ST1060,Spring-2026,2,3,3,2,Not enough study spaces.,negative
+UF01994,ST1062,Fall-2026,2,3,4,3,Advising was fine.,neutral
+UF01995,ST1064,Spring-2026,4,5,3,4,Registration was okay.,positive
+UF01996,ST1065,Fall-2026,3,3,4,4,Advising was fine.,positive
+UF01997,ST1067,Fall-2026,3,3,4,4,Facilities are acceptable.,positive
+UF01998,ST1068,Fall-2025,3,3,3,4,,positive
+UF01999,ST1068,Fall-2026,3,4,3,3,Registration was okay.,neutral
+UF02000,ST1069,Fall-2026,3,4,2,3,,neutral
+UF02001,ST1071,Fall-2025,4,1,4,3,,neutral
+UF02002,ST1072,Fall-2024,4,4,4,4,The registration system worked well.,positive
+UF02003,ST1072,Fall-2025,3,3,3,3,Registration was okay.,neutral
+UF02004,ST1072,Fall-2026,3,3,3,3,Registration was okay.,neutral
+UF02005,ST1072,Spring-2025,4,2,3,3,Hard to get an appointment with an advisor.,neutral
+UF02006,ST1072,Spring-2026,2,4,3,4,Not enough study spaces.,positive
+UF02007,ST1073,Fall-2025,4,4,3,4,,positive
+UF02008,ST1073,Fall-2026,4,4,5,4,Campus facilities are good.,positive
+UF02009,ST1073,Spring-2025,4,5,5,5,,positive
+UF02010,ST1074,Fall-2025,3,3,3,3,,neutral
+UF02011,ST1074,Spring-2026,3,2,3,3,Registration was okay.,neutral
+UF02012,ST1075,Fall-2024,3,3,3,4,Registration was okay.,positive
+UF02013,ST1075,Fall-2026,4,4,4,4,Campus facilities are good.,positive
+UF02014,ST1075,Spring-2025,3,4,2,3,,neutral
+UF02015,ST1076,Fall-2024,3,3,4,4,,positive
+UF02016,ST1076,Fall-2025,2,3,3,2,Registration was okay.,negative
+UF02017,ST1076,Spring-2025,3,2,2,2,I needed a better way to plan my courses.,negative
+UF02018,ST1076,Spring-2026,3,3,3,3,,neutral
+UF02019,ST1077,Fall-2025,2,2,2,2,,negative
+UF02020,ST1077,Spring-2026,2,2,4,3,,neutral
+UF02021,ST1078,Fall-2026,3,3,2,3,,neutral
+UF02022,ST1078,Spring-2026,3,3,3,3,Facilities are acceptable.,neutral
+UF02023,ST1079,Fall-2025,4,3,4,4,The labs and study areas are well equipped.,positive
+UF02024,ST1079,Spring-2026,4,3,3,3,Advising was fine.,neutral
+UF02025,ST1080,Fall-2024,3,4,2,4,Facilities are acceptable.,positive
+UF02026,ST1080,Fall-2025,2,2,3,3,Registration was okay.,neutral
+UF02027,ST1080,Fall-2026,3,4,3,3,,neutral
+UF02028,ST1080,Spring-2025,2,3,3,3,Registration was okay.,neutral
+UF02029,ST1082,Spring-2024,4,4,3,4,Academic advising was helpful.,positive
+UF02030,ST1082,Spring-2026,3,4,4,4,Course registration was smooth and easy.,positive
+UF02031,ST1083,Fall-2025,5,5,3,4,Campus facilities are good.,positive
+UF02032,ST1083,Fall-2026,3,2,4,3,Facilities are acceptable.,neutral
+UF02033,ST1083,Spring-2025,4,3,4,4,,positive
+UF02034,ST1084,Fall-2026,3,3,3,3,,neutral
+UF02035,ST1085,Fall-2023,5,5,5,5,Advisors answered my questions clearly.,positive
+UF02036,ST1085,Spring-2026,4,4,3,4,Campus facilities are good.,positive
+UF02037,ST1086,Fall-2024,4,3,4,3,Campus facilities are good.,neutral
+UF02038,ST1086,Spring-2026,3,3,2,3,Registration was confusing and I faced schedule conflicts.,neutral
+UF02039,ST1087,Fall-2025,3,4,3,3,Facilities are acceptable.,neutral
+UF02040,ST1087,Fall-2026,4,5,4,4,Course registration was smooth and easy.,positive
+UF02041,ST1087,Spring-2025,4,4,5,4,The labs and study areas are well equipped.,positive
+UF02042,ST1088,Fall-2023,2,2,2,3,Advising was not helpful.,neutral
+UF02043,ST1089,Fall-2026,4,4,5,4,Campus facilities are good.,positive
+UF02044,ST1090,Fall-2026,3,3,4,3,Advising was fine.,neutral
+UF02045,ST1091,Fall-2025,3,2,3,2,,negative
+UF02046,ST1091,Fall-2026,2,2,4,3,The registration system worked well.,neutral
+UF02047,ST1091,Spring-2026,3,3,3,3,Registration was okay.,neutral
+UF02048,ST1092,Fall-2026,3,3,2,3,,neutral
+UF02049,ST1092,Spring-2026,4,4,3,3,Academic advising was helpful.,neutral
+UF02050,ST1093,Fall-2025,5,4,3,5,The labs and study areas are well equipped.,positive
+UF02051,ST1093,Spring-2026,3,2,2,3,,neutral
+UF02052,ST1094,Fall-2026,2,3,2,2,,negative
+UF02053,ST1095,Fall-2026,3,3,5,4,,positive
+UF02054,ST1095,Spring-2026,2,3,3,2,,negative
+UF02055,ST1096,Fall-2025,4,3,1,2,I needed a better way to plan my courses.,negative
+UF02056,ST1096,Fall-2026,3,1,3,2,Facilities are acceptable.,negative
+UF02057,ST1097,Fall-2025,4,4,2,4,Advisors answered my questions clearly.,positive
+UF02058,ST1097,Spring-2026,4,3,4,4,Campus facilities are good.,positive
+UF02059,ST1098,Fall-2023,4,4,4,4,,positive
+UF02060,ST1098,Spring-2024,2,3,4,3,,neutral
+UF02061,ST1099,Fall-2023,5,3,5,5,,positive
+UF02062,ST1099,Fall-2024,3,2,3,2,Advising was not helpful.,negative
+UF02063,ST1099,Fall-2026,5,5,4,5,,positive
+UF02064,ST1099,Spring-2024,5,5,5,5,The registration system worked well.,positive
+UF02065,ST1100,Spring-2026,1,3,3,2,Advising was fine.,negative
+UF02066,ST1101,Fall-2023,4,3,3,3,Registration was okay.,neutral
+UF02067,ST1101,Fall-2024,3,4,2,3,Facilities are acceptable.,neutral
+UF02068,ST1101,Fall-2025,2,2,2,2,Advising was not helpful.,negative
+UF02069,ST1101,Spring-2024,2,4,4,4,,positive
+UF02070,ST1102,Fall-2024,4,3,5,4,Advising was fine.,positive
+UF02071,ST1102,Fall-2026,5,3,4,4,Advising was fine.,positive
+UF02072,ST1102,Spring-2025,4,2,4,3,Course registration was smooth and easy.,neutral
+UF02073,ST1102,Spring-2026,3,3,3,3,Facilities are acceptable.,neutral
+UF02074,ST1103,Fall-2025,4,4,4,4,,positive
+UF02075,ST1103,Fall-2026,4,4,3,4,Campus facilities are good.,positive
+UF02076,ST1103,Spring-2026,4,4,5,4,,positive
+UF02077,ST1104,Fall-2025,3,3,3,3,,neutral
+UF02078,ST1104,Fall-2026,5,3,4,4,Campus facilities are good.,positive
+UF02079,ST1104,Spring-2026,4,2,4,3,,neutral
+UF02080,ST1106,Fall-2025,3,3,2,3,,neutral
+UF02081,ST1107,Fall-2024,4,3,3,4,Registration was okay.,positive
+UF02082,ST1107,Fall-2025,4,4,3,3,,neutral
+UF02083,ST1107,Spring-2025,3,3,4,3,Facilities are acceptable.,neutral
+UF02084,ST1107,Spring-2026,4,3,3,3,,neutral
+UF02085,ST1108,Fall-2025,5,4,3,4,,positive
+UF02086,ST1108,Spring-2026,4,3,4,4,Advising was fine.,positive
+UF02087,ST1111,Fall-2026,3,3,1,2,,negative
+UF02088,ST1112,Fall-2025,2,3,3,3,Advising was fine.,neutral
+UF02089,ST1112,Fall-2026,3,2,3,3,Facilities are acceptable.,neutral
+UF02090,ST1112,Spring-2025,3,3,3,3,Advising was fine.,neutral
+UF02091,ST1113,Spring-2025,3,4,3,3,,neutral
+UF02092,ST1115,Fall-2026,2,2,4,2,Not enough study spaces.,negative
+UF02093,ST1116,Fall-2025,3,2,4,3,Advising was not helpful.,neutral
+UF02094,ST1116,Fall-2026,3,2,2,3,Advising was not helpful.,neutral
+UF02095,ST1117,Fall-2025,4,5,5,5,The registration system worked well.,positive
+UF02096,ST1117,Fall-2026,4,3,5,4,Campus facilities are good.,positive
+UF02097,ST1117,Spring-2026,4,4,4,4,Campus facilities are good.,positive
+UF02098,ST1118,Fall-2023,4,4,4,4,Academic advising was helpful.,positive
+UF02099,ST1118,Fall-2024,3,4,2,3,Facilities are acceptable.,neutral
+UF02100,ST1118,Fall-2025,2,5,3,3,,neutral
+UF02101,ST1118,Fall-2026,4,5,4,4,Advisors answered my questions clearly.,positive
+UF02102,ST1118,Spring-2025,2,3,4,3,Not enough study spaces.,neutral
+UF02103,ST1118,Spring-2026,5,4,5,5,The labs and study areas are well equipped.,positive
+UF02104,ST1119,Fall-2024,2,4,4,3,The registration system worked well.,neutral
+UF02105,ST1119,Fall-2026,4,4,5,4,,positive
+UF02106,ST1119,Spring-2026,4,3,3,4,Advising was fine.,positive
+UF02107,ST1120,Fall-2025,4,3,3,3,Advising was fine.,neutral
+UF02108,ST1120,Fall-2026,5,4,3,4,Advisors answered my questions clearly.,positive
+UF02109,ST1122,Fall-2026,4,5,4,4,Academic advising was helpful.,positive
+UF02110,ST1122,Spring-2025,3,5,5,4,Academic advising was helpful.,positive
+UF02111,ST1124,Fall-2025,2,3,3,3,,neutral
+UF02112,ST1126,Fall-2023,4,4,4,4,The registration system worked well.,positive
+UF02113,ST1126,Fall-2024,3,4,4,4,Facilities are acceptable.,positive
+UF02114,ST1126,Fall-2025,4,4,3,3,The labs and study areas are well equipped.,neutral
+UF02115,ST1126,Spring-2025,5,4,4,4,,positive
+UF02116,ST1126,Spring-2026,4,4,4,4,Academic advising was helpful.,positive
+UF02117,ST1128,Fall-2026,5,4,4,4,,positive
+UF02118,ST1129,Fall-2025,4,3,5,5,Campus facilities are good.,positive
+UF02119,ST1133,Fall-2026,3,4,3,3,Registration was okay.,neutral
+UF02120,ST1134,Fall-2026,5,5,4,5,,positive
+UF02121,ST1135,Fall-2025,3,3,4,3,,neutral
+UF02122,ST1136,Spring-2026,3,3,2,3,,neutral
+UF02123,ST1137,Fall-2025,5,4,4,4,,positive
+UF02124,ST1137,Fall-2026,3,4,4,4,Facilities are acceptable.,positive
+UF02125,ST1138,Spring-2025,3,5,4,3,,neutral
+UF02126,ST1138,Spring-2026,3,5,4,4,Course registration was smooth and easy.,positive
+UF02127,ST1140,Fall-2026,4,4,4,3,The registration system worked well.,neutral
+UF02128,ST1141,Fall-2025,4,3,3,4,Advising was fine.,positive
+UF02129,ST1141,Fall-2026,2,3,3,3,,neutral
+UF02130,ST1142,Fall-2025,3,3,3,3,Facilities are acceptable.,neutral
+UF02131,ST1142,Spring-2025,2,3,2,2,,negative
+UF02132,ST1143,Fall-2023,3,4,4,4,Academic advising was helpful.,positive
+UF02133,ST1143,Fall-2026,4,4,4,4,Campus facilities are good.,positive
+UF02134,ST1143,Spring-2024,4,3,4,4,,positive
+UF02135,ST1143,Spring-2025,2,2,2,2,,negative
+UF02136,ST1145,Fall-2025,4,2,3,3,Hard to get an appointment with an advisor.,neutral
+UF02137,ST1145,Fall-2026,5,5,3,5,Academic advising was helpful.,positive
+UF02138,ST1146,Fall-2024,3,3,2,3,Facilities are acceptable.,neutral
+UF02139,ST1146,Fall-2025,4,3,4,3,Advising was fine.,neutral
+UF02140,ST1146,Spring-2026,4,5,5,5,,positive
+UF02141,ST1148,Fall-2026,2,3,2,3,Not enough study spaces.,neutral
+UF02142,ST1151,Fall-2026,4,5,4,4,The labs and study areas are well equipped.,positive
+UF02143,ST1151,Spring-2026,3,3,2,3,Facilities are acceptable.,neutral
+UF02144,ST1152,Fall-2024,2,4,3,3,Registration was okay.,neutral
+UF02145,ST1152,Fall-2025,3,3,3,3,Registration was okay.,neutral
+UF02146,ST1152,Fall-2026,4,2,3,3,,neutral
+UF02147,ST1152,Spring-2025,3,4,4,3,Facilities are acceptable.,neutral
+UF02148,ST1153,Fall-2026,4,4,4,4,The registration system worked well.,positive
+UF02149,ST1153,Spring-2026,4,2,4,3,Course registration was smooth and easy.,neutral
+UF02150,ST1154,Fall-2024,3,4,3,4,,positive
+UF02151,ST1154,Spring-2025,4,3,3,3,Advising was fine.,neutral
+UF02152,ST1155,Fall-2023,2,2,2,2,I needed a better way to plan my courses.,negative
+UF02153,ST1155,Spring-2026,4,3,4,3,Course registration was smooth and easy.,neutral
+UF02154,ST1156,Fall-2025,4,4,3,4,Advisors answered my questions clearly.,positive
+UF02155,ST1157,Fall-2023,3,3,3,2,Registration was okay.,negative
+UF02156,ST1157,Spring-2026,2,2,2,2,Facilities are crowded and need maintenance.,negative
+UF02157,ST1159,Fall-2026,2,3,4,3,,neutral
+UF02158,ST1160,Fall-2025,3,4,2,4,,positive
+UF02159,ST1160,Fall-2026,4,4,4,4,Academic advising was helpful.,positive
+UF02160,ST1160,Spring-2025,4,2,2,2,Campus facilities are good.,negative
+UF02161,ST1161,Fall-2026,4,4,2,3,,neutral
+UF02162,ST1162,Fall-2025,5,4,4,4,Campus facilities are good.,positive
+UF02163,ST1163,Fall-2025,2,3,4,3,Not enough study spaces.,neutral
+UF02164,ST1164,Fall-2025,4,3,3,3,Campus facilities are good.,neutral
+UF02165,ST1164,Spring-2026,4,3,4,3,Course registration was smooth and easy.,neutral
+UF02166,ST1165,Fall-2023,3,3,3,3,Registration was okay.,neutral
+UF02167,ST1165,Fall-2026,3,4,3,3,Academic advising was helpful.,neutral
+UF02168,ST1165,Spring-2026,3,2,2,2,Facilities are acceptable.,negative
+UF02169,ST1166,Fall-2025,3,3,4,4,The registration system worked well.,positive
+UF02170,ST1166,Fall-2026,4,3,3,3,,neutral
+UF02171,ST1166,Spring-2026,3,2,2,3,Facilities are acceptable.,neutral
+UF02172,ST1167,Fall-2026,4,5,5,4,,positive
+UF02173,ST1168,Fall-2025,4,3,5,4,,positive
+UF02174,ST1168,Fall-2026,3,3,4,4,,positive
+UF02175,ST1169,Fall-2025,2,1,2,1,,negative
+UF02176,ST1170,Fall-2024,3,3,4,3,Course registration was smooth and easy.,neutral
+UF02177,ST1170,Fall-2026,4,4,3,4,Registration was okay.,positive
+UF02178,ST1170,Spring-2025,4,4,5,4,,positive
+UF02179,ST1171,Fall-2024,2,3,4,3,Advising was fine.,neutral
+UF02180,ST1171,Fall-2026,3,4,2,3,Academic advising was helpful.,neutral
+UF02181,ST1171,Spring-2026,1,2,3,2,Advising was not helpful.,negative
+UF02182,ST1173,Fall-2025,2,2,4,3,Hard to get an appointment with an advisor.,neutral
+UF02183,ST1173,Spring-2026,3,3,5,4,Advising was fine.,positive
+UF02184,ST1174,Fall-2025,4,4,4,4,The labs and study areas are well equipped.,positive
+UF02185,ST1174,Spring-2026,5,4,4,4,,positive
+UF02186,ST1178,Fall-2026,3,3,4,4,Facilities are acceptable.,positive
+UF02187,ST1179,Fall-2025,3,3,2,3,,neutral
+UF02188,ST1180,Fall-2024,3,3,4,3,Facilities are acceptable.,neutral
+UF02189,ST1180,Fall-2025,4,4,4,4,Academic advising was helpful.,positive
+UF02190,ST1180,Spring-2026,3,4,3,4,,positive
+UF02191,ST1181,Fall-2024,4,3,3,3,Campus facilities are good.,neutral
+UF02192,ST1181,Fall-2025,5,4,3,4,The labs and study areas are well equipped.,positive
+UF02193,ST1181,Spring-2025,5,4,4,4,,positive
+UF02194,ST1183,Fall-2026,3,3,4,3,,neutral
+UF02195,ST1183,Spring-2026,3,3,3,3,Registration was okay.,neutral
+UF02196,ST1185,Fall-2026,4,3,3,3,,neutral
+UF02197,ST1186,Fall-2025,4,4,3,4,Registration was okay.,positive
+UF02198,ST1186,Fall-2026,3,4,3,3,Registration was okay.,neutral
+UF02199,ST1186,Spring-2026,2,1,2,2,,negative
+UF02200,ST1187,Fall-2025,4,4,3,3,Registration was okay.,neutral
+UF02201,ST1187,Fall-2026,4,3,3,4,Campus facilities are good.,positive
+UF02202,ST1187,Spring-2025,3,3,3,3,Facilities are acceptable.,neutral
+UF02203,ST1187,Spring-2026,4,2,1,2,Hard to get an appointment with an advisor.,negative
+UF02204,ST1190,Fall-2024,4,4,3,4,Registration was okay.,positive
+UF02205,ST1190,Fall-2025,4,3,3,4,The labs and study areas are well equipped.,positive
+UF02206,ST1190,Spring-2025,5,5,5,5,Course registration was smooth and easy.,positive
+UF02207,ST1191,Fall-2025,4,4,4,4,The registration system worked well.,positive
+UF02208,ST1191,Fall-2026,4,5,5,4,The registration system worked well.,positive
+UF02209,ST1191,Spring-2025,3,3,4,4,Facilities are acceptable.,positive
+UF02210,ST1192,Fall-2026,3,4,3,3,Advisors answered my questions clearly.,neutral
+UF02211,ST1194,Fall-2026,3,4,3,3,Registration was okay.,neutral
+UF02212,ST1195,Fall-2025,4,2,4,4,Course registration was smooth and easy.,positive
+UF02213,ST1195,Spring-2026,1,3,2,2,Facilities are crowded and need maintenance.,negative
+UF02214,ST1196,Fall-2026,4,5,3,4,,positive
+UF02215,ST1197,Fall-2024,3,4,2,3,,neutral
+UF02216,ST1197,Fall-2026,3,3,4,3,,neutral
+UF02217,ST1197,Spring-2026,1,3,2,2,,negative
+UF02218,ST1198,Fall-2023,4,3,3,3,,neutral
+UF02219,ST1198,Fall-2026,3,5,4,4,Facilities are acceptable.,positive
+UF02220,ST1198,Spring-2025,3,3,3,3,Advising was fine.,neutral
+UF02221,ST1198,Spring-2026,2,3,3,3,,neutral
+UF02222,ST1200,Fall-2024,5,4,4,4,,positive
+UF02223,ST1200,Spring-2024,5,5,3,4,,positive
+UF02224,ST1200,Spring-2025,3,4,4,4,Facilities are acceptable.,positive
+UF02225,ST1200,Spring-2026,2,3,3,3,,neutral
+UF02226,ST1201,Spring-2026,3,5,3,3,Registration was okay.,neutral
+UF02227,ST1202,Fall-2026,3,4,3,4,Registration was okay.,positive
+UF02228,ST1203,Fall-2026,5,4,4,5,Academic advising was helpful.,positive
+UF02229,ST1203,Spring-2026,3,3,5,3,,neutral
+UF02230,ST1205,Fall-2023,4,2,3,3,Advising was not helpful.,neutral
+UF02231,ST1205,Fall-2024,4,3,3,4,Registration was okay.,positive
+UF02232,ST1205,Fall-2026,4,4,3,4,Academic advising was helpful.,positive
+UF02233,ST1205,Spring-2026,2,2,2,1,Hard to get an appointment with an advisor.,negative
+UF02234,ST1207,Fall-2026,3,3,3,3,Advising was fine.,neutral
+UF02235,ST1209,Spring-2026,4,3,4,4,Campus facilities are good.,positive
+UF02236,ST1210,Fall-2026,4,5,3,4,Registration was okay.,positive
+UF02237,ST1210,Spring-2026,4,4,4,4,The labs and study areas are well equipped.,positive
+UF02238,ST1211,Fall-2026,4,5,4,4,Campus facilities are good.,positive
+UF02239,ST1212,Fall-2025,4,5,5,4,Course registration was smooth and easy.,positive
+UF02240,ST1212,Fall-2026,3,2,3,3,Facilities are acceptable.,neutral
+UF02241,ST1212,Spring-2026,4,3,3,3,Advising was fine.,neutral
+UF02242,ST1213,Fall-2026,4,3,2,3,,neutral
+UF02243,ST1214,Fall-2023,4,4,4,4,Academic advising was helpful.,positive
+UF02244,ST1214,Fall-2024,3,5,5,4,,positive
+UF02245,ST1214,Spring-2026,4,4,4,4,Course registration was smooth and easy.,positive
+UF02246,ST1215,Fall-2026,3,4,4,4,,positive
+UF02247,ST1216,Spring-2025,4,3,3,3,Advising was fine.,neutral
+UF02248,ST1216,Spring-2026,3,2,4,3,Course registration was smooth and easy.,neutral
+UF02249,ST1217,Fall-2026,3,4,5,4,,positive
+UF02250,ST1218,Fall-2025,4,3,3,3,Advising was fine.,neutral
+UF02251,ST1218,Fall-2026,2,4,4,3,Not enough study spaces.,neutral
+UF02252,ST1219,Fall-2024,2,3,2,3,,neutral
+UF02253,ST1219,Fall-2025,4,3,2,4,,positive
+UF02254,ST1219,Spring-2024,2,3,2,2,,negative
+UF02255,ST1219,Spring-2025,4,4,2,3,Registration was confusing and I faced schedule conflicts.,neutral
+UF02256,ST1220,Fall-2025,4,3,3,3,,neutral
+UF02257,ST1220,Fall-2026,4,3,3,3,,neutral
+UF02258,ST1220,Spring-2026,3,4,3,3,,neutral
+UF02259,ST1221,Fall-2026,3,3,3,4,Advising was fine.,positive
+UF02260,ST1222,Fall-2025,3,3,4,3,Facilities are acceptable.,neutral
+UF02261,ST1222,Spring-2026,2,1,2,2,Registration was confusing and I faced schedule conflicts.,negative
+UF02262,ST1223,Fall-2023,3,2,3,3,,neutral
+UF02263,ST1223,Spring-2026,3,3,4,3,,neutral
+UF02264,ST1224,Fall-2024,4,4,4,4,,positive
+UF02265,ST1224,Spring-2025,4,4,2,4,,positive
+UF02266,ST1225,Fall-2025,4,4,3,4,The labs and study areas are well equipped.,positive
+UF02267,ST1225,Spring-2026,3,2,4,3,,neutral
+UF02268,ST1226,Fall-2025,1,2,4,3,,neutral
+UF02269,ST1226,Spring-2026,3,2,3,3,Registration was okay.,neutral
+UF02270,ST1228,Fall-2024,2,3,2,2,Not enough study spaces.,negative
+UF02271,ST1228,Fall-2025,2,3,2,2,,negative
+UF02272,ST1228,Fall-2026,2,2,2,2,,negative
+UF02273,ST1228,Spring-2025,4,2,4,3,,neutral
+UF02274,ST1228,Spring-2026,2,2,1,2,Registration was confusing and I faced schedule conflicts.,negative
+UF02275,ST1229,Fall-2026,5,4,5,4,The registration system worked well.,positive
+UF02276,ST1230,Fall-2026,5,4,4,4,Academic advising was helpful.,positive
+UF02277,ST1230,Spring-2026,3,2,2,2,,negative
+UF02278,ST1231,Fall-2024,3,3,3,3,,neutral
+UF02279,ST1232,Fall-2025,3,3,3,3,,neutral
+UF02280,ST1232,Fall-2026,3,4,3,4,Advisors answered my questions clearly.,positive
+UF02281,ST1232,Spring-2026,1,2,2,2,Registration was confusing and I faced schedule conflicts.,negative
+UF02282,ST1233,Fall-2024,3,2,3,3,Facilities are acceptable.,neutral
+UF02283,ST1233,Fall-2025,3,3,3,3,Facilities are acceptable.,neutral
+UF02284,ST1233,Fall-2026,2,1,2,1,I needed a better way to plan my courses.,negative
+UF02285,ST1233,Spring-2026,3,1,1,2,Facilities are acceptable.,negative
+UF02286,ST1234,Fall-2026,3,3,3,3,,neutral
+UF02287,ST1236,Fall-2024,2,3,3,3,Not enough study spaces.,neutral
+UF02288,ST1237,Fall-2024,4,5,5,5,The labs and study areas are well equipped.,positive
+UF02289,ST1237,Fall-2025,4,3,3,3,Registration was okay.,neutral
+UF02290,ST1237,Fall-2026,3,4,3,3,,neutral
+UF02291,ST1237,Spring-2026,3,3,3,3,Registration was okay.,neutral
+UF02292,ST1238,Spring-2026,4,4,3,3,Registration was okay.,neutral
+UF02293,ST1241,Fall-2026,3,3,4,4,The registration system worked well.,positive
+UF02294,ST1242,Fall-2025,5,3,4,4,Advising was fine.,positive
+UF02295,ST1242,Fall-2026,4,5,4,5,Advisors answered my questions clearly.,positive
+UF02296,ST1243,Fall-2026,4,3,5,4,,positive
+UF02297,ST1245,Fall-2026,3,3,3,3,Facilities are acceptable.,neutral
+UF02298,ST1246,Fall-2026,4,5,3,4,Academic advising was helpful.,positive
+UF02299,ST1247,Fall-2026,4,3,3,3,Registration was okay.,neutral
+UF02300,ST1247,Spring-2025,4,2,4,3,Advising was not helpful.,neutral
+UF02301,ST1247,Spring-2026,3,3,3,3,Registration was okay.,neutral
+UF02302,ST1248,Fall-2025,4,5,4,4,Course registration was smooth and easy.,positive
+UF02303,ST1248,Fall-2026,4,4,4,4,Campus facilities are good.,positive
+UF02304,ST1249,Spring-2026,3,4,3,4,,positive
+UF02305,ST1250,Fall-2026,2,4,3,4,Registration was okay.,positive
+UF02306,ST1251,Fall-2024,4,5,5,5,Campus facilities are good.,positive
+UF02307,ST1251,Fall-2026,5,5,5,5,The registration system worked well.,positive
+UF02308,ST1251,Spring-2025,5,5,5,5,Course registration was smooth and easy.,positive
+UF02309,ST1251,Spring-2026,4,5,4,4,The labs and study areas are well equipped.,positive
+UF02310,ST1253,Fall-2025,3,1,4,2,,negative
+UF02311,ST1253,Spring-2025,4,4,4,4,Course registration was smooth and easy.,positive
+UF02312,ST1254,Fall-2025,3,3,2,3,,neutral
+UF02313,ST1254,Fall-2026,3,3,2,3,Advising was fine.,neutral
+UF02314,ST1255,Fall-2023,3,4,4,4,,positive
+UF02315,ST1255,Fall-2024,4,3,3,3,Registration was okay.,neutral
+UF02316,ST1255,Fall-2025,4,4,4,4,,positive
+UF02317,ST1255,Fall-2026,3,4,4,4,Advisors answered my questions clearly.,positive
+UF02318,ST1255,Spring-2025,4,4,5,4,,positive
+UF02319,ST1255,Spring-2026,4,4,3,3,Registration was okay.,neutral
+UF02320,ST1256,Fall-2026,3,4,3,3,Academic advising was helpful.,neutral
+UF02321,ST1257,Fall-2026,5,3,4,4,The registration system worked well.,positive
+UF02322,ST1258,Fall-2025,4,4,4,4,The labs and study areas are well equipped.,positive
+UF02323,ST1258,Fall-2026,4,3,3,3,Campus facilities are good.,neutral
+UF02324,ST1258,Spring-2026,3,5,5,5,,positive
+UF02325,ST1259,Fall-2024,4,5,4,4,Course registration was smooth and easy.,positive
+UF02326,ST1259,Fall-2025,2,2,2,2,Registration was confusing and I faced schedule conflicts.,negative
+UF02327,ST1259,Spring-2024,3,2,2,2,I needed a better way to plan my courses.,negative
+UF02328,ST1259,Spring-2026,3,3,4,3,Advising was fine.,neutral
+UF02329,ST1261,Fall-2026,3,4,4,4,Advisors answered my questions clearly.,positive
+UF02330,ST1262,Spring-2026,2,2,3,2,Registration was okay.,negative
+UF02331,ST1263,Fall-2026,5,5,5,5,,positive
+UF02332,ST1264,Fall-2024,3,3,4,4,Advising was fine.,positive
+UF02333,ST1264,Fall-2026,4,4,5,4,Course registration was smooth and easy.,positive
+UF02334,ST1267,Spring-2024,2,2,3,3,Advising was not helpful.,neutral
+UF02335,ST1268,Fall-2025,4,2,4,4,Hard to get an appointment with an advisor.,positive
+UF02336,ST1268,Spring-2026,3,2,2,2,Facilities are acceptable.,negative
+UF02337,ST1269,Fall-2024,3,5,4,4,,positive
+UF02338,ST1269,Fall-2025,4,5,5,5,The registration system worked well.,positive
+UF02339,ST1269,Fall-2026,4,2,4,3,,neutral
+UF02340,ST1269,Spring-2026,4,3,3,4,,positive
+UF02341,ST1270,Fall-2026,2,2,1,1,,negative
+UF02342,ST1272,Fall-2024,2,3,3,2,Not enough study spaces.,negative
+UF02343,ST1272,Fall-2025,4,4,4,4,The registration system worked well.,positive
+UF02344,ST1272,Spring-2025,4,3,3,3,Advising was fine.,neutral
+UF02345,ST1272,Spring-2026,4,4,4,5,,positive
+UF02346,ST1273,Fall-2025,3,2,4,3,,neutral
+UF02347,ST1273,Fall-2026,2,3,3,2,Advising was fine.,negative
+UF02348,ST1273,Spring-2026,3,5,3,4,Facilities are acceptable.,positive
+UF02349,ST1275,Fall-2024,4,4,3,3,Academic advising was helpful.,neutral
+UF02350,ST1275,Fall-2025,2,3,2,3,Registration was confusing and I faced schedule conflicts.,neutral
+UF02351,ST1275,Spring-2025,3,4,3,3,Registration was okay.,neutral
+UF02352,ST1276,Fall-2025,4,3,2,3,,neutral
+UF02353,ST1276,Fall-2026,3,2,4,3,Facilities are acceptable.,neutral
+UF02354,ST1276,Spring-2026,4,5,5,5,Academic advising was helpful.,positive
+UF02355,ST1277,Fall-2024,4,3,5,4,Advising was fine.,positive
+UF02356,ST1277,Fall-2025,3,3,4,3,,neutral
+UF02357,ST1277,Fall-2026,4,3,3,3,The labs and study areas are well equipped.,neutral
+UF02358,ST1277,Spring-2025,3,4,3,4,Registration was okay.,positive
+UF02359,ST1277,Spring-2026,4,3,4,3,,neutral
+UF02360,ST1278,Spring-2026,3,2,2,2,Registration was confusing and I faced schedule conflicts.,negative
+UF02361,ST1279,Fall-2026,3,4,3,4,Facilities are acceptable.,positive
+UF02362,ST1280,Fall-2025,5,4,3,4,The labs and study areas are well equipped.,positive
+UF02363,ST1280,Spring-2026,2,3,2,3,,neutral
+UF02364,ST1281,Fall-2026,4,4,4,4,,positive
+UF02365,ST1282,Fall-2023,3,3,4,3,,neutral
+UF02366,ST1282,Spring-2024,3,3,3,3,,neutral
+UF02367,ST1283,Fall-2024,2,2,2,2,,negative
+UF02368,ST1283,Spring-2025,3,2,1,2,I needed a better way to plan my courses.,negative
+UF02369,ST1283,Spring-2026,3,3,5,3,,neutral
+UF02370,ST1284,Fall-2023,4,4,5,4,Course registration was smooth and easy.,positive
+UF02371,ST1284,Spring-2025,4,4,5,4,Academic advising was helpful.,positive
+UF02372,ST1284,Spring-2026,4,4,4,4,Campus facilities are good.,positive
+UF02373,ST1285,Fall-2026,4,3,4,3,Campus facilities are good.,neutral
+UF02374,ST1286,Fall-2024,4,4,3,4,,positive
+UF02375,ST1286,Fall-2026,4,3,3,3,Registration was okay.,neutral
+UF02376,ST1286,Spring-2026,4,5,5,5,Advisors answered my questions clearly.,positive
+UF02377,ST1287,Fall-2026,4,3,3,4,,positive
+UF02378,ST1288,Fall-2026,4,3,4,4,,positive
+UF02379,ST1289,Fall-2026,4,3,4,3,Course registration was smooth and easy.,neutral
+UF02380,ST1289,Spring-2026,3,4,2,3,Academic advising was helpful.,neutral
+UF02381,ST1290,Fall-2026,4,4,3,3,Registration was okay.,neutral
+UF02382,ST1291,Fall-2024,3,3,3,2,Facilities are acceptable.,negative
+UF02383,ST1291,Fall-2025,2,3,3,3,Registration was okay.,neutral
+UF02384,ST1291,Fall-2026,3,2,3,3,,neutral
+UF02385,ST1291,Spring-2026,3,4,2,4,,positive
+UF02386,ST1292,Fall-2025,3,2,4,3,,neutral
+UF02387,ST1292,Fall-2026,3,4,2,3,Facilities are acceptable.,neutral
+UF02388,ST1292,Spring-2025,4,2,2,2,Advising was not helpful.,negative
+UF02389,ST1292,Spring-2026,4,4,4,4,Academic advising was helpful.,positive
+UF02390,ST1295,Fall-2025,4,3,5,4,Advising was fine.,positive
+UF02391,ST1295,Fall-2026,4,4,5,5,Advisors answered my questions clearly.,positive
+UF02392,ST1295,Spring-2025,4,3,4,4,,positive
+UF02393,ST1295,Spring-2026,4,4,3,4,Registration was okay.,positive
+UF02394,ST1296,Fall-2025,4,4,3,4,,positive
+UF02395,ST1296,Fall-2026,3,3,3,2,Registration was okay.,negative
+UF02396,ST1297,Fall-2026,3,3,4,3,Facilities are acceptable.,neutral
+UF02397,ST1298,Fall-2025,3,2,2,3,Advising was not helpful.,neutral
+UF02398,ST1299,Fall-2023,3,3,3,3,Registration was okay.,neutral
+UF02399,ST1299,Fall-2024,2,2,2,2,Not enough study spaces.,negative
+UF02400,ST1299,Fall-2025,2,1,3,2,Registration was okay.,negative
+UF02401,ST1299,Fall-2026,2,3,1,2,,negative
+UF02402,ST1299,Spring-2024,3,4,3,3,,neutral
+UF02403,ST1301,Fall-2024,4,5,2,4,I needed a better way to plan my courses.,positive
+UF02404,ST1301,Fall-2025,4,4,4,4,,positive
+UF02405,ST1301,Spring-2025,3,3,3,3,Facilities are acceptable.,neutral
+UF02406,ST1302,Fall-2025,4,5,5,5,Academic advising was helpful.,positive
+UF02407,ST1302,Fall-2026,4,3,4,4,The labs and study areas are well equipped.,positive
+UF02408,ST1302,Spring-2025,4,3,3,4,Advising was fine.,positive
+UF02409,ST1303,Fall-2026,2,2,3,3,Registration was okay.,neutral
+UF02410,ST1305,Fall-2023,5,5,5,4,Campus facilities are good.,positive
+UF02411,ST1305,Fall-2025,3,3,4,4,Advising was fine.,positive
+UF02412,ST1305,Spring-2025,5,5,5,5,Advisors answered my questions clearly.,positive
+UF02413,ST1305,Spring-2026,5,5,5,5,Campus facilities are good.,positive
+UF02414,ST1306,Fall-2024,5,4,4,4,,positive
+UF02415,ST1306,Fall-2025,5,3,4,4,,positive
+UF02416,ST1306,Spring-2026,4,3,3,4,Registration was okay.,positive
+UF02417,ST1307,Fall-2026,4,3,2,3,Campus facilities are good.,neutral
+UF02418,ST1307,Spring-2024,4,3,4,4,The registration system worked well.,positive
+UF02419,ST1307,Spring-2025,3,4,3,4,Facilities are acceptable.,positive
+UF02420,ST1307,Spring-2026,3,4,4,4,Facilities are acceptable.,positive
+UF02421,ST1309,Fall-2025,3,3,3,4,,positive
+UF02422,ST1309,Fall-2026,2,2,2,2,Not enough study spaces.,negative
+UF02423,ST1309,Spring-2026,2,3,3,2,Registration was okay.,negative
+UF02424,ST1310,Fall-2025,5,4,5,5,The labs and study areas are well equipped.,positive
+UF02425,ST1310,Fall-2026,4,4,3,4,Registration was okay.,positive
+UF02426,ST1310,Spring-2026,3,5,3,4,,positive
+UF02427,ST1311,Fall-2026,4,3,4,4,Campus facilities are good.,positive
+UF02428,ST1312,Fall-2025,3,3,4,4,,positive
+UF02429,ST1312,Fall-2026,3,3,3,3,Advising was fine.,neutral
+UF02430,ST1313,Fall-2024,3,3,2,3,Advising was fine.,neutral
+UF02431,ST1313,Fall-2025,3,1,2,3,I needed a better way to plan my courses.,neutral
+UF02432,ST1313,Spring-2024,2,3,2,2,,negative
+UF02433,ST1313,Spring-2025,3,2,2,2,,negative
+UF02434,ST1314,Fall-2024,3,2,3,3,Hard to get an appointment with an advisor.,neutral
+UF02435,ST1316,Fall-2025,1,4,3,3,,neutral
+UF02436,ST1316,Fall-2026,2,4,3,3,Not enough study spaces.,neutral
+UF02437,ST1316,Spring-2026,4,4,4,5,The registration system worked well.,positive
+UF02438,ST1317,Fall-2025,4,2,4,4,The registration system worked well.,positive
+UF02439,ST1317,Fall-2026,4,2,3,3,Campus facilities are good.,neutral
+UF02440,ST1317,Spring-2026,3,4,3,3,,neutral
+UF02441,ST1318,Fall-2026,3,4,3,3,,neutral
+UF02442,ST1319,Fall-2023,5,4,3,4,The labs and study areas are well equipped.,positive
+UF02443,ST1319,Fall-2024,4,2,3,3,The labs and study areas are well equipped.,neutral
+UF02444,ST1319,Fall-2025,5,3,5,4,Advising was fine.,positive
+UF02445,ST1319,Spring-2024,4,3,3,4,Campus facilities are good.,positive
+UF02446,ST1319,Spring-2025,3,3,3,3,,neutral
+UF02447,ST1320,Fall-2025,2,2,2,1,Not enough study spaces.,negative
+UF02448,ST1320,Spring-2025,3,4,4,4,Advisors answered my questions clearly.,positive
+UF02449,ST1320,Spring-2026,4,4,3,4,Advisors answered my questions clearly.,positive
+UF02450,ST1321,Fall-2025,5,5,5,5,The labs and study areas are well equipped.,positive
+UF02451,ST1321,Spring-2026,4,5,5,5,Advisors answered my questions clearly.,positive
+UF02452,ST1322,Fall-2026,5,5,5,5,Campus facilities are good.,positive
+UF02453,ST1323,Fall-2026,3,4,3,3,,neutral
+UF02454,ST1323,Spring-2026,2,4,3,3,,neutral
+UF02455,ST1324,Spring-2025,2,4,4,4,,positive
+UF02456,ST1325,Fall-2023,4,4,3,4,Academic advising was helpful.,positive
+UF02457,ST1325,Fall-2024,4,4,5,4,The registration system worked well.,positive
+UF02458,ST1325,Fall-2026,3,3,4,4,Advising was fine.,positive
+UF02459,ST1325,Spring-2025,5,3,3,4,Registration was okay.,positive
+UF02460,ST1325,Spring-2026,3,3,4,3,Course registration was smooth and easy.,neutral
+UF02461,ST1326,Fall-2026,3,4,4,4,,positive
+UF02462,ST1327,Fall-2024,4,4,3,3,Advisors answered my questions clearly.,neutral
+UF02463,ST1327,Fall-2025,3,4,5,4,,positive
+UF02464,ST1327,Spring-2026,4,4,3,3,The labs and study areas are well equipped.,neutral
+UF02465,ST1328,Fall-2026,3,4,3,3,,neutral
+UF02466,ST1329,Fall-2024,4,5,5,4,Course registration was smooth and easy.,positive
+UF02467,ST1329,Fall-2025,3,5,4,4,Academic advising was helpful.,positive
+UF02468,ST1329,Fall-2026,3,4,3,4,Academic advising was helpful.,positive
+UF02469,ST1329,Spring-2026,4,5,5,5,Advisors answered my questions clearly.,positive
+UF02470,ST1331,Fall-2025,5,4,5,5,The labs and study areas are well equipped.,positive
+UF02471,ST1332,Fall-2024,5,4,5,5,Academic advising was helpful.,positive
+UF02472,ST1332,Spring-2025,3,2,2,2,Advising was not helpful.,negative
+UF02473,ST1332,Spring-2026,2,3,2,2,Advising was fine.,negative
+UF02474,ST1333,Fall-2025,4,4,5,5,,positive
+UF02475,ST1333,Spring-2026,3,4,4,3,Academic advising was helpful.,neutral
+UF02476,ST1334,Fall-2026,4,3,4,4,,positive
+UF02477,ST1335,Fall-2023,4,3,4,3,Advising was fine.,neutral
+UF02478,ST1336,Fall-2024,2,2,3,2,,negative
+UF02479,ST1336,Fall-2026,4,3,2,3,,neutral
+UF02480,ST1336,Spring-2025,3,4,3,3,,neutral
+UF02481,ST1336,Spring-2026,4,4,4,4,,positive
+UF02482,ST1337,Fall-2023,2,3,3,2,Registration was okay.,negative
+UF02483,ST1337,Fall-2026,5,4,4,4,,positive
+UF02484,ST1338,Fall-2024,4,4,4,4,Academic advising was helpful.,positive
+UF02485,ST1338,Fall-2026,4,3,3,4,Campus facilities are good.,positive
+UF02486,ST1338,Spring-2025,3,4,4,4,Facilities are acceptable.,positive
+UF02487,ST1338,Spring-2026,3,5,5,4,,positive
+UF02488,ST1339,Fall-2024,5,5,4,5,Advisors answered my questions clearly.,positive
+UF02489,ST1339,Fall-2025,3,5,4,4,Advisors answered my questions clearly.,positive
+UF02490,ST1340,Fall-2026,4,4,4,4,,positive
+UF02491,ST1341,Fall-2026,4,5,5,5,Academic advising was helpful.,positive
+UF02492,ST1342,Fall-2026,3,3,3,3,Advising was fine.,neutral
+UF02493,ST1342,Spring-2026,3,3,3,3,,neutral
+UF02494,ST1343,Fall-2026,4,3,4,4,,positive
+UF02495,ST1343,Spring-2026,4,2,4,4,Hard to get an appointment with an advisor.,positive
+UF02496,ST1344,Fall-2026,1,2,3,2,Advising was not helpful.,negative
+UF02497,ST1344,Spring-2026,3,4,4,4,Advisors answered my questions clearly.,positive
+UF02498,ST1345,Fall-2026,5,4,5,4,,positive
+UF02499,ST1346,Fall-2026,4,4,5,4,Academic advising was helpful.,positive
+UF02500,ST1347,Fall-2025,3,4,4,4,,positive
+UF02501,ST1347,Fall-2026,5,4,4,4,The registration system worked well.,positive
+UF02502,ST1347,Spring-2026,3,4,3,3,Advisors answered my questions clearly.,neutral
+UF02503,ST1349,Spring-2024,2,3,3,3,Facilities are crowded and need maintenance.,neutral
+UF02504,ST1349,Spring-2025,3,4,4,4,,positive
+UF02505,ST1351,Fall-2026,3,3,3,3,,neutral
+UF02506,ST1353,Fall-2025,2,2,2,2,I needed a better way to plan my courses.,negative
+UF02507,ST1353,Fall-2026,4,3,3,3,Registration was okay.,neutral
+UF02508,ST1353,Spring-2026,3,3,3,3,,neutral
+UF02509,ST1354,Fall-2025,4,4,3,4,,positive
+UF02510,ST1355,Spring-2026,3,3,3,3,,neutral
+UF02511,ST1356,Fall-2026,2,3,4,3,,neutral
+UF02512,ST1356,Spring-2025,4,4,2,4,Campus facilities are good.,positive
+UF02513,ST1356,Spring-2026,3,3,3,3,,neutral
+UF02514,ST1357,Fall-2024,4,3,3,4,,positive
+UF02515,ST1357,Fall-2025,3,3,3,3,,neutral
+UF02516,ST1357,Fall-2026,3,4,4,4,Academic advising was helpful.,positive
+UF02517,ST1357,Spring-2026,2,4,3,3,,neutral
+UF02518,ST1358,Fall-2025,4,3,4,4,Advising was fine.,positive
+UF02519,ST1359,Fall-2026,4,4,4,4,,positive
+UF02520,ST1360,Fall-2026,4,3,3,4,Registration was okay.,positive
+UF02521,ST1361,Spring-2025,3,2,3,2,Registration was okay.,negative
+UF02522,ST1363,Fall-2025,3,4,3,3,,neutral
+UF02523,ST1363,Fall-2026,4,3,4,4,,positive
+UF02524,ST1363,Spring-2024,3,4,5,4,Advisors answered my questions clearly.,positive
+UF02525,ST1364,Fall-2025,4,3,4,3,Advising was fine.,neutral
+UF02526,ST1364,Fall-2026,3,3,3,3,Advising was fine.,neutral
+UF02527,ST1364,Spring-2026,4,4,4,5,The registration system worked well.,positive
+UF02528,ST1365,Fall-2024,3,3,3,2,Facilities are acceptable.,negative
+UF02529,ST1365,Fall-2025,4,3,4,4,Course registration was smooth and easy.,positive
+UF02530,ST1365,Fall-2026,2,2,3,2,,negative
+UF02531,ST1365,Spring-2024,3,4,3,3,Registration was okay.,neutral
+UF02532,ST1366,Fall-2024,4,3,3,4,Advising was fine.,positive
+UF02533,ST1366,Fall-2026,3,3,3,4,Registration was okay.,positive
+UF02534,ST1366,Spring-2024,5,5,4,4,The labs and study areas are well equipped.,positive
+UF02535,ST1366,Spring-2025,4,4,4,4,Course registration was smooth and easy.,positive
+UF02536,ST1366,Spring-2026,3,4,4,3,The registration system worked well.,neutral
+UF02537,ST1367,Fall-2025,3,3,2,3,Registration was confusing and I faced schedule conflicts.,neutral
+UF02538,ST1367,Fall-2026,3,2,3,3,Registration was okay.,neutral
+UF02539,ST1368,Fall-2025,4,4,3,4,Registration was okay.,positive
+UF02540,ST1368,Spring-2025,3,4,4,3,Advisors answered my questions clearly.,neutral
+UF02541,ST1368,Spring-2026,3,4,4,4,Academic advising was helpful.,positive
+UF02542,ST1369,Fall-2024,4,3,4,4,,positive
+UF02543,ST1369,Fall-2026,2,4,4,4,Academic advising was helpful.,positive
+UF02544,ST1369,Spring-2025,5,4,3,4,,positive
+UF02545,ST1369,Spring-2026,3,2,4,3,Hard to get an appointment with an advisor.,neutral
+UF02546,ST1370,Fall-2023,4,3,3,3,Advising was fine.,neutral
+UF02547,ST1370,Fall-2025,3,4,4,3,Facilities are acceptable.,neutral
+UF02548,ST1370,Fall-2026,4,2,4,4,,positive
+UF02549,ST1371,Fall-2024,5,5,4,5,,positive
+UF02550,ST1371,Fall-2025,3,4,4,4,,positive
+UF02551,ST1371,Fall-2026,4,4,4,4,Academic advising was helpful.,positive
+UF02552,ST1371,Spring-2024,4,3,4,4,The labs and study areas are well equipped.,positive
+UF02553,ST1375,Fall-2023,2,3,4,3,Advising was fine.,neutral
+UF02554,ST1375,Fall-2025,3,2,2,2,Facilities are acceptable.,negative
+UF02555,ST1375,Spring-2026,3,3,3,3,Facilities are acceptable.,neutral
+UF02556,ST1376,Fall-2025,5,4,3,4,,positive
+UF02557,ST1376,Spring-2026,2,3,2,2,,negative
+UF02558,ST1378,Fall-2026,4,5,3,4,Campus facilities are good.,positive
+UF02559,ST1380,Fall-2023,3,2,3,3,,neutral
+UF02560,ST1380,Spring-2024,2,2,4,3,,neutral
+UF02561,ST1380,Spring-2025,3,4,2,3,,neutral
+UF02562,ST1382,Fall-2026,4,3,4,4,The labs and study areas are well equipped.,positive
+UF02563,ST1382,Spring-2026,3,5,4,4,Course registration was smooth and easy.,positive
+UF02564,ST1383,Fall-2025,5,4,5,5,Advisors answered my questions clearly.,positive
+UF02565,ST1385,Fall-2023,3,4,4,4,Course registration was smooth and easy.,positive
+UF02566,ST1385,Fall-2024,3,4,4,3,,neutral
+UF02567,ST1385,Spring-2026,3,5,3,4,Facilities are acceptable.,positive
+UF02568,ST1386,Fall-2025,3,3,4,3,Advising was fine.,neutral
+UF02569,ST1386,Fall-2026,3,3,2,3,,neutral
+UF02570,ST1387,Fall-2026,4,2,3,3,Campus facilities are good.,neutral
+UF02571,ST1388,Fall-2026,1,3,3,2,Not enough study spaces.,negative
+UF02572,ST1389,Fall-2026,3,4,5,4,Course registration was smooth and easy.,positive
+UF02573,ST1390,Fall-2024,3,3,3,3,Facilities are acceptable.,neutral
+UF02574,ST1390,Fall-2025,3,4,4,4,,positive
+UF02575,ST1390,Fall-2026,4,3,5,4,Campus facilities are good.,positive
+UF02576,ST1390,Spring-2025,4,3,5,4,,positive
+UF02577,ST1391,Fall-2025,4,4,4,4,Campus facilities are good.,positive
+UF02578,ST1391,Spring-2024,4,4,4,4,The labs and study areas are well equipped.,positive
+UF02579,ST1392,Fall-2026,3,2,2,3,Facilities are acceptable.,neutral
+UF02580,ST1392,Spring-2026,2,2,2,2,Not enough study spaces.,negative
+UF02581,ST1393,Fall-2025,3,4,3,3,,neutral
+UF02582,ST1393,Spring-2026,2,3,3,3,Registration was okay.,neutral
+UF02583,ST1395,Fall-2023,4,5,4,4,,positive
+UF02584,ST1395,Fall-2026,4,5,5,5,The registration system worked well.,positive
+UF02585,ST1395,Spring-2024,5,2,3,3,,neutral
+UF02586,ST1395,Spring-2025,3,3,3,3,Registration was okay.,neutral
+UF02587,ST1396,Fall-2025,3,3,3,4,Registration was okay.,positive
+UF02588,ST1396,Fall-2026,1,2,3,2,Advising was not helpful.,negative
+UF02589,ST1396,Spring-2026,3,4,1,3,,neutral
+UF02590,ST1397,Spring-2026,3,3,3,3,Advising was fine.,neutral
+UF02591,ST1398,Fall-2023,3,3,4,3,,neutral
+UF02592,ST1398,Fall-2025,3,4,4,4,,positive
+UF02593,ST1398,Fall-2026,5,5,4,5,Campus facilities are good.,positive
+UF02594,ST1398,Spring-2025,5,3,5,4,,positive
+UF02595,ST1399,Fall-2023,3,3,3,3,,neutral
+UF02596,ST1399,Fall-2025,5,5,4,4,Campus facilities are good.,positive
+UF02597,ST1399,Fall-2026,4,5,5,5,,positive
