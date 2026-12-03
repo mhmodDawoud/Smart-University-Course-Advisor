@@ -1,4 +1,4 @@
-# Smart University Course Advisor
+# Smart University Course Advis
 
 > An intelligent course-registration assistant that recommends eligible courses, builds the best
 > conflict-free timetable, and predicts student performance.
