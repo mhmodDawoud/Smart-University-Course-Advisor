@@ -26,4 +26,6 @@ Thumbs.db
 # Large or generated files (keep small sample data in data/ if needed)
 *.pkl
 *.joblib
+!models/
+!models/course_advisor_model.joblib
 *.h5

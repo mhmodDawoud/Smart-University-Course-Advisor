@@ -71,8 +71,21 @@ Each folder has its own `README.md` explaining what belongs there.
 
 ## 4. Getting started
 
-_To be completed by the team once the code exists (environment setup, how to run each component,
-how to launch the app)._
+Install the pinned dependencies from the project root:
+
+```powershell
+python -m pip install -r requirements.txt
+```
+
+Open `notebooks/course_advisor_ml.ipynb` and run it through **Save the model for the local app**. This records the Fall-2026 holdout score, refits the selected model on all records before the configured recommendation term, and saves `models/course_advisor_model.joblib`.
+
+Then launch the local app:
+
+```powershell
+python -m streamlit run src/app/streamlit_app.py
+```
+
+The app reads CSV files from `data/raw/` and displays a conflict-free schedule, predicted course grade points, instructor feedback ratings, predicted term GPA, and projected cumulative GPA. It runs locally and does not send data to a cloud service.
 
 Team workflow (branches, pull requests, reviews): see [`docs/TEAM_WORKFLOW.md`](docs/TEAM_WORKFLOW.md).
 
