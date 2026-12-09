@@ -1,7 +1,10 @@
-# src/learning/ : Learning component
+# Learning component
 
-Predict student performance using historical academic data.
+Grade feature engineering, model training, and inference live here.
 
-- Input: student history and course features.
-- Output: predicted performance (e.g. grade or pass probability) per student and candidate course.
-- Document the model, features, train/test split and metrics in `docs/` and `results/`.
+- features.py builds the joined grade frame and point-in-time history features.
+- training.py defines model families, preprocessing, hyperparameter candidates, validation selection, and fitting.
+- inference.py loads the saved model bundle and predicts grades for candidate sections.
+- The target is grade_points on a 0-4 scale. Prior statistics use strictly earlier terms.
+
+The notebooks explain and display the workflow while calling these shared modules.

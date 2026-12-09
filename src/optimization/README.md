@@ -1,8 +1,5 @@
-# src/optimization/ : Optimization component
+# Optimization component
 
-Generate the best conflict-free schedule based on credit hours, predicted performance and timetable
-preferences.
+Schedule scoring and construction live in scheduler.py.
 
-- Input: valid combinations (from search), predicted performance (from learning), student preferences.
-- Output: the best schedule and its score.
-- Document the objective function, constraints and algorithm choice in `docs/`.
+The current algorithm ranks sections using predicted grades, prior instructor ratings, and preferred days. It filters disfavored times, then greedily selects one section per course while avoiding overlaps and the maximum-credit limit. It is a heuristic: it does not guarantee the global best schedule or the minimum credit target. Section capacity is not enforced because live enrollment counts are not in the data.
