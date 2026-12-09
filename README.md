@@ -1,6 +1,6 @@
 # Smart University Course Advisor
 
-> An intelligent course-registration assistant that recommends eligible courses, builds the best
+> An intelligent course-registration assistant that recommends eligible courses, builds a recommended
 > conflict-free timetable, and predicts student performance.
 > Artificial Intelligence course project (group of 10).
 
@@ -16,9 +16,9 @@ Doing this by hand is slow and error-prone.
 
 | Required component | What it does in this project |
 |---|---|
-| **Searching** | Explores valid course combinations based on prerequisites and timetable availability. |
+| **Searching** | Finds courses offered this term that are not passed and have all prerequisites passed. |
 | **Learning** | Predicts student performance from historical academic data. |
-| **Optimization** | Generates the best conflict-free schedule based on credit hours, predicted performance and timetable preferences. |
+| **Optimization** | Greedily builds a conflict-free schedule from predicted grades and student preferences. |
 
 **Expected outcomes:** eligible course recommendations, optimized schedules, and predicted academic performance.
 
@@ -30,44 +30,45 @@ flowchart LR
     C[Course catalog, prerequisites, timetable] --> B
     D[Historical academic data] --> E[Learning: predicted performance]
     A --> E
-    B --> F[Optimization: best conflict-free schedule]
+    B --> F[Optimization: recommended conflict-free schedule]
     E --> F
     F --> G[Recommended schedule and predicted grades]
 ```
 
-1. **Search** filters the catalog down to courses the student may take and enumerates combinations
-   that do not conflict in time.
+1. **Search** filters this term's sections to courses the student may take and checks prerequisites.
 2. **Learning** estimates how well the student is likely to do in each candidate course.
-3. **Optimization** picks the best combination under the credit-hour limit and preferences, using the
-   predictions as part of its objective.
+3. **Optimization** ranks sections and greedily selects a schedule under conflict and maximum-credit constraints. It does not guarantee a globally best schedule or the minimum credit target.
 4. The **app** shows the recommended schedule and the predicted performance.
 
 > The exact algorithms (for example CSP/backtracking, a regression or classification model, a genetic
 > algorithm) are decided by the team and documented in `docs/`.
 
+## Results: Fall-2026 holdout
+
+The project data is synthetic. On the 7,208-row Fall-2026 holdout, HistGradientBoosting achieved MAE 0.5675 and R-squared 0.4139. It reduced MAE by about 9.5% versus the student's point-in-time past-average baseline.
+
+| Method | MAE | RMSE | R-squared | Within 0.5 grade points |
+|---|---:|---:|---:|---:|
+| HistGradientBoosting | 0.5675 | 0.7154 | 0.4139 | 51.72% |
+| Training mean | 0.7595 | 0.9351 | -0.0013 | 39.10% |
+| Course prior mean | 0.7412 | 0.9159 | 0.0395 | 40.26% |
+| Student past mean | 0.6269 | 0.7910 | 0.2836 | 48.49% |
+
+The selected model and baselines are in results/model_metrics.csv. Validation, ablation, feature-importance, and error-analysis tables are also in results/. The XGBoost family was not evaluated in the local run because XGBoost was unavailable.
+
 ## 3. Repository structure
 
-```
-smart-university-course-advisor/
-├── README.md            # this file (English)
-├── README.ar.md         # Arabic explanation
-├── requirements.txt     # Python dependencies (the team fills this in)
-├── data/                # datasets (raw / processed)
-├── notebooks/           # exploration and experiments
-├── src/
-│   ├── data/            # loading, cleaning, (synthetic) data generation
-│   ├── search/          # Searching component
-│   ├── learning/        # Learning component
-│   ├── optimization/    # Optimization component
-│   ├── evaluation/      # baselines, metrics, experiments
-│   └── app/             # user interface / demo
-├── tests/               # automated tests
-├── results/             # figures and result tables used in the report
-├── docs/                # plan, data schema, team workflow, report, presentation
-└── .github/             # pull request and issue templates
-```
+Core Python code is grouped by the course component it implements:
 
-Each folder has its own `README.md` explaining what belongs there.
+- src/learning: point-in-time features, model training, validation, and prediction.
+- src/search: course eligibility and prerequisite checks.
+- src/optimization: section scoring and conflict-aware greedy scheduling.
+- src/evaluation: model metrics, baselines, and GPA calculations.
+- src/app: Streamlit UI and orchestration across the core components.
+- notebooks: teaching walkthroughs that use the shared Python modules.
+- data, models, results, docs: project inputs, saved model, outputs, and documentation.
+
+See src/README.md for the module map and each component README for its files.
 
 ## 4. Getting started
 

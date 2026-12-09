@@ -1,0 +1,5 @@
+check,result,evidence
+CSV headers match schema.sql,12/12,PRAGMA table_info compared with every raw CSV header
+SQLite insert using schema.sql,12/12 tables loaded,Python csv values normalized to numeric booleans before insert
+PRAGMA foreign_key_check,0 violations,empty result set
+PRAGMA integrity_check,ok,SQLite returned ok

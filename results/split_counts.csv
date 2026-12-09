@@ -1,0 +1,7 @@
+partition,rule,rows
+train,semester_key < Spring-2026,14739
+validation,semester = Spring-2026,5322
+final_test_training,semester_key < Fall-2026,20061
+test,semester = Fall-2026,7208
+train_vs_test_enrollment_id_overlap,none,0
+final_training_vs_test_enrollment_id_overlap,none,0

@@ -1,0 +1,6 @@
+table,column,missing_count,missing_percent
+course_activity,lms_logins,1114,4.085
+course_activity,forum_posts,1114,4.085
+assessments,days_late,115714,53.043
+feedback_instructor,comment,5415,25.130
+feedback_university,comment,826,31.806
