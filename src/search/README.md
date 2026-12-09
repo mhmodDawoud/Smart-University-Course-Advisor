@@ -1,7 +1,5 @@
-# src/search/ : Searching component
+# Search component
 
-Explore valid course combinations based on prerequisites and timetable availability.
+Eligibility search lives in eligibility.py.
 
-- Input: student record (completed courses, level), course catalog, prerequisites, sections/timetable.
-- Output: the set of eligible courses and the valid, conflict-free combinations.
-- Document the chosen search approach and its constraints in `docs/`.
+It limits sections to the requested term, excludes courses the student has passed, and requires every listed prerequisite to be passed. It returns eligible course IDs or eligible sections. Timetable conflicts are handled by optimization.

@@ -1,15 +1,11 @@
-# src/
+# Project code map
 
-All project code lives here, split by component:
+The notebooks are teaching and reporting entry points. Reusable project behavior lives in the Python packages below.
 
-| Folder | Component |
-|---|---|
-| `data/` | loading, cleaning, (synthetic) data generation |
-| `search/` | **Searching** |
-| `learning/` | **Learning** |
-| `optimization/` | **Optimization** |
-| `evaluation/` | baselines, metrics, experiments |
-| `app/` | user interface / demo |
+- evaluation contains regression metrics, baselines, and GPA calculations.
+- learning contains point-in-time features, model training and validation, bundle loading, and inference.
+- search contains offered-course, pass-history, and prerequisite eligibility.
+- optimization contains preference scoring, time-conflict checks, and greedy schedule construction.
+- app connects the components to CSV inputs and the Streamlit interface.
 
-Agree on the inputs and outputs between components first (see `docs/DATA_SCHEMA.md`, section
-"Interfaces between components") so people can work in parallel.
+Main flow: app data -> search eligibility -> learning predictions -> optimization schedule -> evaluation summaries.

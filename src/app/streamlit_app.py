@@ -70,8 +70,8 @@ else:
     pref_left, pref_middle, pref_right = st.columns(3)
     min_credits = pref_left.number_input("Minimum credits", min_value=1, max_value=30, value=12, step=1)
     max_credits = pref_middle.number_input("Maximum credits", min_value=1, max_value=30, value=18, step=1)
-    avoid_early = pref_right.checkbox("Avoid classes before 9 AM")
-    avoid_late = st.checkbox("Avoid classes ending at or after 6 PM")
+    avoid_early = pref_right.checkbox("Avoid classes starting before 10:00")
+    avoid_late = st.checkbox("Avoid classes ending after 16:00")
     manual_profile = {"admission_year": admission_year, "high_school_score": high_school_score, "study_hours_per_week": study_hours}
     manual_preferences = {
         "preferred_days": ";".join(preferred_days), "min_credit_hours": min_credits,
