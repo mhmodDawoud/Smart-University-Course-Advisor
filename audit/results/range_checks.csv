@@ -1,0 +1,15 @@
+column,min,max,invalid_count,allowed_range
+grades.grade_points,0,4,0,0..4
+course_activity.attendance_rate,0.357,1.0,0,0..1
+course_activity.attendance_rate_wk6,0.167,1.0,0,0..1
+course_activity.assignments_submitted_ratio,0,1.0,0,0..1
+feedback_instructor.instructor_rating,1,5,0,1..5
+feedback_instructor.teaching_clarity,1,5,0,1..5
+feedback_instructor.support_availability,1,5,0,1..5
+feedback_instructor.grading_fairness,1,5,0,1..5
+feedback_instructor.course_rating,1,5,0,1..5
+feedback_instructor.perceived_difficulty,1,5,0,1..5
+feedback_university.facilities_rating,1,5,0,1..5
+feedback_university.advising_rating,1,5,0,1..5
+feedback_university.registration_system_rating,1,5,0,1..5
+feedback_university.overall_satisfaction,1,5,0,1..5

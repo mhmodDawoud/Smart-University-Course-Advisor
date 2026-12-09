@@ -1,0 +1,2 @@
+population_students_with_candidates,changed_schedules,unchanged_schedules,changed_share,comparison
+1400,295,1105,0.21071428571428572,legacy 09:00/18:00 behavior vs documented start<10:00/end>16:00

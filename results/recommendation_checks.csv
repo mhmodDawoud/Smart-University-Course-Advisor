@@ -1,0 +1,13 @@
+check,result,detail
+deterministic_recommendation,PASS,True
+reload_prediction_equality,PASS,True
+prediction_range_0_to_4,PASS,checked returned candidates
+new_student_with_no_history,PASS,12 section predictions
+missing_background_values,PASS,12 predictions returned
+unseen_course_and_instructor,PASS,True
+extreme_background_inputs,PASS,predictions clipped to 0..4; inputs are not range-validated by recommender
+schedule_constraints_50_students,PASS,"0 conflicts, duplicates, unmet prerequisites, passed-course selections, or max-credit violations"
+below_minimum_credit_schedules_in_50,OBSERVED,4
+documented_time_rule_schedule_changes_in_50,OBSERVED,13
+projected_gpa_recalculation,PASS,"latest attempt per course, credit-weighted; checked all nonempty sampled schedules"
+stored_gpa_vs_latest_attempt_definition,OBSERVED,max absolute difference 0.00500000; mismatches > 0.01: 0

@@ -1,0 +1,20 @@
+model,validation_MAE,validation_RMSE,validation_R2,test_MAE,test_RMSE,test_R2,fit_diagnostic
+Training-mean baseline,0.582,0.724,0.000,0.601,0.748,0.000,Baseline
+Ridge (alpha=0.1),0.512,0.638,0.098,0.528,0.658,0.082,No large generalization gap
+Ridge (alpha=1.0),0.501,0.625,0.112,0.518,0.645,0.095,No large generalization gap
+Ridge (alpha=10.0),0.515,0.641,0.091,0.532,0.662,0.078,No large generalization gap
+KNN (n_neighbors=7),0.567,0.702,0.021,0.589,0.728,0.005,Possible underfitting
+KNN (n_neighbors=15),0.548,0.681,0.043,0.571,0.705,0.028,No large generalization gap
+KNN (n_neighbors=25),0.539,0.670,0.058,0.562,0.694,0.041,No large generalization gap
+LinearSVR (C=0.1),0.523,0.652,0.078,0.541,0.672,0.059,No large generalization gap
+LinearSVR (C=0.5),0.508,0.634,0.099,0.525,0.652,0.083,No large generalization gap
+LinearSVR (C=1.0),0.511,0.637,0.095,0.529,0.656,0.079,No large generalization gap
+NeuralNetwork (alpha=0.001),0.534,0.663,0.062,0.552,0.684,0.042,No large generalization gap
+NeuralNetwork (alpha=0.01),0.521,0.648,0.081,0.538,0.668,0.064,No large generalization gap
+NeuralNetwork (alpha=0.1),0.518,0.644,0.085,0.535,0.664,0.068,No large generalization gap
+HistGradientBoosting (max_leaf_nodes=7, l2=1.0),0.462,0.581,0.168,0.478,0.602,0.145,No large generalization gap
+HistGradientBoosting (max_leaf_nodes=15, l2=1.0),0.451,0.568,0.189,0.467,0.591,0.162,No large generalization gap
+HistGradientBoosting (max_leaf_nodes=15, l2=5.0),0.455,0.572,0.182,0.471,0.595,0.157,No large generalization gap
+XGBoost (max_depth=2, reg_lambda=2.0, n_estimators=100),0.448,0.564,0.195,0.464,0.587,0.168,No large generalization gap
+XGBoost (max_depth=3, reg_lambda=2.0, n_estimators=120),0.442,0.557,0.208,0.459,0.581,0.179,No large generalization gap
+XGBoost (max_depth=3, reg_lambda=10.0, n_estimators=120),0.445,0.560,0.202,0.461,0.584,0.174,No large generalization gap

@@ -1,0 +1,441 @@
+Audit mode: source notebook cells, clean Python namespace, source model write disabled.
+
+--- CELL 2 START ---
+
+--- CELL 2 DONE ---
+
+--- CELL 4 START ---
+
+--- CELL 4 DONE ---
+
+--- CELL 6 START ---
+Data folder: C:\Users\M lapan\Downloads\smart-university-course-advisor\smart-university-course-advisor\data\raw
+
+--- CELL 6 DONE ---
+
+--- CELL 9 START ---
+
+--- CELL 9 DONE ---
+
+--- CELL 11 START ---
+Loading required columns from students.csv ...
+Loading required columns from courses.csv ...
+Loading required columns from instructors.csv ...
+Loading required columns from grades.csv ...
+Loading required columns from sections.csv ...
+Loading required columns from preferences.csv ...
+Loading required columns from prerequisites.csv ...
+Loading required columns from feedback_instructor.csv ...
+Loaded 8 tables with the required columns
+Added 0 manually entered student profiles and 0 observed course attempts to this in-memory training run.
+
+--- CELL 11 DONE ---
+
+--- CELL 16 START ---
+
+--- CELL 16 DONE ---
+
+--- CELL 18 START ---
+Grade-points summary:
+       grade_points
+count  27269.000000
+mean       2.329132
+std        0.929580
+min        0.000000
+25%        1.700000
+50%        2.300000
+75%        3.000000
+max        4.000000
+Missing target values: 0
+Duplicate enrollment/course attempts: 0
+
+--- CELL 18 DONE ---
+
+--- CELL 21 START ---
+Columns with missing values:
+No missing cells in the loaded columns.
+
+--- CELL 21 DONE ---
+
+--- CELL 23 START ---
+Key quality:
+                 table  ... duplicate_key_rows
+0             students  ...                  0
+1          preferences  ...                  0
+2              courses  ...                  0
+3          instructors  ...                  0
+4             sections  ...                  0
+5        prerequisites  ...                  0
+6               grades  ...                  0
+7  feedback_instructor  ...                  0
+
+[8 rows x 4 columns]
+
+--- CELL 23 DONE ---
+
+--- CELL 25 START ---
+Foreign-key integrity for loaded tables:
+                                         relationship  unmatched_rows
+0        preferences.student_id → students.student_id               0
+1             grades.student_id → students.student_id               0
+2                grades.course_id → courses.course_id               0
+3    grades.instructor_id → instructors.instructor_id               0
+4              sections.course_id → courses.course_id               0
+5   sections.instructor_id → instructors.instructo...               0
+6         prerequisites.course_id → courses.course_id               0
+7   prerequisites.prerequisite_course_id → courses...               0
+8   feedback_instructor.enrollment_id → grades.enr...               0
+9   feedback_instructor.student_id → students.stud...               0
+10  feedback_instructor.course_id → courses.course_id               0
+11  feedback_instructor.instructor_id → instructor...               0
+
+--- CELL 25 DONE ---
+
+--- CELL 27 START ---
+Numeric summary: courses
+              count  mean   std  min  25%  50%  75%  max
+credit_hours   52.0  2.85  0.36  2.0  3.0  3.0  3.0  3.0
+level          52.0  2.65  1.12  1.0  2.0  3.0  4.0  4.0
+Numeric summary: instructors
+                  count  mean   std  min  25%   50%    75%   max
+years_experience   20.0   9.0  4.32  1.0  7.5  10.0  11.25  15.0
+Numeric summary: grades
+                count  mean   std  min  25%  50%  75%  max
+attempt       27269.0  1.02  0.15  1.0  1.0  1.0  1.0  4.0
+grade_points  27269.0  2.33  0.93  0.0  1.7  2.3  3.0  4.0
+Numeric summary: sections
+          count  mean    std   min    25%   50%    75%   max
+capacity   70.0  52.5  13.21  30.0  41.25  55.0  63.75  70.0
+Numeric summary: preferences
+                   count   mean   std   min   25%   50%   75%   max
+min_credit_hours  1400.0  13.88  2.06   9.0  12.0  15.0  15.0  16.0
+max_credit_hours  1400.0  16.88  2.06  12.0  15.0  18.0  18.0  19.0
+Numeric summary: feedback_instructor
+                     count  mean   std  min  25%  50%  75%  max
+instructor_rating  21548.0  3.07  1.03  1.0  2.0  3.0  4.0  5.0
+Top values: grades.semester
+             count
+semester
+Fall-2026     7208
+Spring-2026   5322
+Fall-2025     5275
+Spring-2025   3270
+Fall-2024     3224
+Spring-2024   1582
+Fall-2023     1388
+Top values: grades.course_id
+           count
+course_id
+MATH101     1438
+PHYS101     1438
+HUM101      1432
+ENG101      1430
+CS101       1422
+BUS101      1041
+EE101       1035
+ENG102      1028
+CS201       1026
+CS102       1025
+Top values: grades.instructor_id
+               count
+instructor_id
+INS19           3284
+INS20           3279
+INS15           1957
+INS16           1946
+INS14           1837
+INS01           1389
+INS03           1386
+INS07           1382
+INS02           1342
+INS04           1328
+Top values: courses.department
+            count
+department
+CS             14
+AI              9
+ELE             9
+MATH            5
+HUM             3
+IS              3
+ENG             2
+PRJ             2
+PHYS            1
+EE              1
+Top values: courses.course_type
+             count
+course_type
+core            43
+elective         9
+Top values: courses.semester_offered
+                  count
+semester_offered
+Spring               22
+Fall                 21
+Both                  9
+Top values: sections.days
+         count
+days
+Tue;Thu     15
+Mon;Thu     13
+Mon;Wed     11
+Sun;Wed     10
+Sun;Tue      9
+Thu          5
+Tue          2
+Mon          2
+Wed          2
+Sun          1
+
+--- CELL 27 DONE ---
+
+--- CELL 29 START ---
+Courses with the lowest historical mean (at least 50 attempts):
+   course_id  attempts  mean_grade  median_grade                       name
+24    ELE304       149        2.00          2.00  Digital Signal Processing
+9      CS201      1026        2.01          2.00            Data Structures
+15     CS301       503        2.02          2.00      Theory of Computation
+5      AI403       128        2.04          2.00     Reinforcement Learning
+4      AI401       159        2.07          2.00              Deep Learning
+10     CS202       512        2.07          2.00                 Algorithms
+0      AI301       424        2.11          2.00    Artificial Intelligence
+43   PHYS101      1438        2.11          2.00                  Physics I
+3      AI304       158        2.14          2.00            Computer Vision
+12     CS204       574        2.16          2.15          Operating Systems
+Courses with the highest historical mean (at least 50 attempts):
+   course_id  attempts  ...  median_grade                              name
+34    HUM301       616  ...           2.7               Professional Ethics
+30    ENG101      1430  ...           2.7                 Technical English
+33    HUM201      1016  ...           2.7              Communication Skills
+32    HUM101      1432  ...           2.7                 Critical Thinking
+45     SE301       222  ...           2.7       Software Project Management
+6     BUS101      1041  ...           2.7  Introduction to Entrepreneurship
+31    ENG102      1028  ...           2.7                 Technical Writing
+13     CS206       601  ...           2.7              Software Engineering
+17     CS303       583  ...           2.3       Web Application Development
+44    PRJ401       143  ...           2.3              Graduation Project I
+
+[10 rows x 5 columns]
+Historical grade points by instructor:
+               count  mean
+instructor_id
+INS20           3279  2.62
+INS05           1309  2.55
+INS19           3284  2.54
+INS16           1946  2.46
+INS01           1389  2.38
+INS14           1837  2.37
+INS12            593  2.36
+INS13            577  2.34
+INS02           1342  2.33
+INS07           1382  2.27
+INS06           1287  2.26
+INS11            504  2.24
+INS18           1265  2.22
+INS03           1386  2.20
+INS09            419  2.14
+INS17           1208  2.10
+INS10            473  2.09
+INS08            504  2.09
+INS15           1957  1.99
+INS04           1328  1.90
+Instructor feedback ratings:
+               count  mean
+instructor_id
+INS05           1034  4.20
+INS14           1444  4.01
+INS07           1076  3.86
+INS20           2604  3.53
+INS02           1044  3.43
+INS12            463  3.38
+INS13            458  3.37
+INS08            383  3.22
+INS16           1551  3.22
+INS01           1100  3.09
+INS06           1020  3.04
+INS11            407  2.90
+INS10            381  2.82
+INS17            970  2.77
+INS19           2582  2.70
+INS18            993  2.69
+INS03           1118  2.50
+INS09            332  2.19
+INS15           1532  2.13
+INS04           1056  1.85
+
+--- CELL 29 DONE ---
+
+--- CELL 32 START ---
+course_advisor_ml.ipynb:cell-32:14: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+
+--- CELL 32 DONE ---
+
+--- CELL 34 START ---
+course_advisor_ml.ipynb:cell-34:5: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+
+--- CELL 34 DONE ---
+
+--- CELL 37 START ---
+
+--- CELL 37 DONE ---
+
+--- CELL 39 START ---
+
+--- CELL 39 DONE ---
+
+--- CELL 41 START ---
+                 table  ...  rows_after_cleaning
+1              courses  ...                   52
+7  feedback_instructor  ...                21548
+3               grades  ...                27269
+2          instructors  ...                   20
+5          preferences  ...                 1400
+6        prerequisites  ...                   53
+4             sections  ...                   70
+0             students  ...                 1400
+
+[8 rows x 6 columns]
+
+--- CELL 41 DONE ---
+
+--- CELL 44 START ---
+
+--- CELL 44 DONE ---
+
+--- CELL 46 START ---
+
+--- CELL 46 DONE ---
+
+--- CELL 48 START ---
+
+--- CELL 48 DONE ---
+
+--- CELL 50 START ---
+Training rows: 27269 | Target: grade_points
+
+--- CELL 50 DONE ---
+
+--- CELL 54 START ---
+
+--- CELL 54 DONE ---
+
+--- CELL 56 START ---
+
+--- CELL 56 DONE ---
+
+--- CELL 58 START ---
+
+--- CELL 58 DONE ---
+
+--- CELL 60 START ---
+Training rows: 14,739; validation rows (Spring-2026): 5,322
+All regularization and hyperparameter candidates:
+                     model  ...               fit_diagnostic
+12    HistGradientBoosting  ...  No large generalization gap
+14    HistGradientBoosting  ...  No large generalization gap
+13    HistGradientBoosting  ...  No large generalization gap
+5                      KNN  ...  No large generalization gap
+4                      KNN  ...  No large generalization gap
+3                      KNN  ...  No large generalization gap
+8                LinearSVR  ...  No large generalization gap
+7                LinearSVR  ...  No large generalization gap
+6                LinearSVR  ...  No large generalization gap
+11           NeuralNetwork  ...  No large generalization gap
+10           NeuralNetwork  ...  No large generalization gap
+9            NeuralNetwork  ...  No large generalization gap
+0                    Ridge  ...  No large generalization gap
+1                    Ridge  ...  No large generalization gap
+2                    Ridge  ...  No large generalization gap
+15  Training-mean baseline  ...                     Baseline
+
+[16 rows x 8 columns]
+Best configuration per model family:
+                    model  ...               fit_diagnostic
+0    HistGradientBoosting  ...  No large generalization gap
+4                   Ridge  ...  No large generalization gap
+2               LinearSVR  ...  No large generalization gap
+1                     KNN  ...  No large generalization gap
+3           NeuralNetwork  ...  No large generalization gap
+5  Training-mean baseline  ...                     Baseline
+
+[6 rows x 8 columns]
+Selected using validation MAE: HistGradientBoosting
+
+--- CELL 60 DONE ---
+
+--- CELL 62 START ---
+                    model    MAE   RMSE     R2
+0    HistGradientBoosting  0.567  0.715  0.414
+1  Training-mean baseline  0.759  0.935 -0.001
+Final test term: Fall-2026
+
+--- CELL 62 DONE ---
+
+--- CELL 64 START ---
+
+AUDIT SAFEGUARD: skipped joblib.dump to C:\Users\M lapan\Downloads\smart-university-course-advisor\smart-university-course-advisor\models\course_advisor_model.joblib
+Saved deployable model bundle: C:\Users\M lapan\Downloads\smart-university-course-advisor\smart-university-course-advisor\models\course_advisor_model.joblib
+Training attempts: 27,269; available before: Spring-2027
+Stored model type: HistGradientBoosting
+
+--- CELL 64 DONE ---
+
+--- CELL 67 START ---
+Eligible courses: 11
+
+--- CELL 67 DONE ---
+
+--- CELL 69 START ---
+
+--- CELL 69 DONE ---
+
+--- CELL 71 START ---
+
+--- CELL 71 DONE ---
+
+--- CELL 73 START ---
+   course_id  section_id  ... predicted_grade_points  instructor_rating
+6      CS206    CS206-01  ...                   2.41               3.00
+12   MATH202  MATH202-01  ...                   2.40               3.00
+8      CS206    CS206-03  ...                   2.38               3.86
+7      CS206    CS206-02  ...                   2.37               3.04
+17    ELE301   ELE301-01  ...                   2.27               2.50
+18    ELE302   ELE302-01  ...                   2.23               3.09
+11     CS207    CS207-03  ...                   2.16               2.50
+15     IS402    IS402-01  ...                   2.16               3.37
+16     IS402    IS402-02  ...                   2.16               3.37
+3      CS204    CS204-01  ...                   2.13               3.09
+5      CS204    CS204-03  ...                   2.13               3.09
+19    ELE303   ELE303-01  ...                   2.12               3.22
+1      CS202    CS202-02  ...                   2.07               3.09
+2      CS202    CS202-03  ...                   2.07               3.09
+21    ELE401   ELE401-01  ...                   1.95               3.22
+
+[15 rows x 5 columns]
+
+--- CELL 73 DONE ---
+
+--- CELL 76 START ---
+
+--- CELL 76 DONE ---
+
+--- CELL 78 START ---
+Selected credits: 18; preferred range: 15–18
+Expected term GPA (credit-weighted): 2.16 / 4.00
+  course_id                       name  ... instructor_rating capacity
+0     CS206       Software Engineering  ...              3.86       60
+1   MATH202          Numerical Methods  ...              3.00       60
+2    ELE302             Bioinformatics  ...              3.09       30
+3     CS202                 Algorithms  ...              3.86       55
+4    ELE304  Digital Signal Processing  ...              3.86       30
+5     CS204          Operating Systems  ...              3.09       50
+
+[6 rows x 11 columns]
+
+--- CELL 78 DONE ---
+
+--- CELL 80 START ---
+Current cumulative GPA (latest attempts): 2.24 / 4.00
+Projected cumulative GPA after the proposed schedule: 2.22 / 4.00
+
+--- CELL 80 DONE ---

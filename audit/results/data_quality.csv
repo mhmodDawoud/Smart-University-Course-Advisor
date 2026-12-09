@@ -1,0 +1,13 @@
+table,rows,headers_match_schema_sql,missing_cells
+instructors,20,True,0
+courses,52,True,0
+prerequisites,53,True,0
+students,1400,True,0
+preferences,1400,True,0
+sections,70,True,0
+grades,27269,True,0
+course_activity,27269,True,2228
+assessments,218152,True,115714
+attendance,668542,True,0
+feedback_instructor,21548,True,5415
+feedback_university,2597,True,826

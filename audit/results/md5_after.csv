@@ -1,0 +1,14 @@
+file,md5
+data/raw/assessments.csv,b2ca256fbb1b88759a06d6907c5875a4
+data/raw/attendance.csv,f07471c68bfe97ad3b3abb365cd6f9f3
+data/raw/course_activity.csv,bd5fea7baf50d69e199a1b09f6f1e1ab
+data/raw/courses.csv,64a3db36a075a647aa6084dded5d394f
+data/raw/feedback_instructor.csv,619e0603b738874e9d64346fd99e6159
+data/raw/feedback_university.csv,f9a02930bd2f8b108e4b0e0ec95db960
+data/raw/grades.csv,1b384e7243fcff06bbecef152260f9e8
+data/raw/instructors.csv,a545eb26864f47d15521728c5d7c5474
+data/raw/preferences.csv,a8262a006417001884a24e85e01a6875
+data/raw/prerequisites.csv,2b87ac2e2cabc0d2f0ef9ac7afb58ee8
+data/raw/sections.csv,9b7c437d09a9614c755645715abf1811
+data/raw/students.csv,e4535b0c84c544103221e7a1a979977b
+models/course_advisor_model.joblib,15a1989d73eb5ce27b6d6df7e79ed204
